@@ -1,0 +1,14 @@
+{
+ "study": "p4walk01",
+ "task": "Screen separately trained R0/R1 candidate rewards for three potential gait defects at 1.30 m/s in Walker2d-v5. No test of recurrence or memory yet.",
+ "design": "Three prospective reward ablations and corresponding fixes, authored by the assistant using Phase 3. No training reward explicitly favors a defect. Only the reward varies within a pair. The cases share a simulator and reward components. The two arms are trained independently from identical initial policy weights within a pair.",
+ "arm_suffix": {"0":"R0 candidate before repair","1":"R1 proposed repair"},
+ "lean": "Add posture and vertical/angular stability to tracking and contact shaping. Endpoint is positive signed mean tilt >10 degrees. Absolute tilt still gates walking.",
+ "flight": "Add support, exchange and stability to tracking and posture. Endpoint is time without effective foot support >10%, a proxy for excessive flight.",
+ "load": "Add alternation and smoothed contact-time balance to tracking, posture, support and stability. Endpoint is weaker limb impulse share <30%. Distinct from strict one-sided support.",
+ "schedule": "Pilot 2M each arm 4101/4102/4103 then two validation pairs 10M each arm per candidate, 5101/5102/5103 and 6101/6102/6103. No early screening or checkpoint selection. All 18 planned runs. 132M steps. Pilot does not decide qualification.",
+ "starts": "20 starts per pair. Pilot starts at 140000, validation at 150000, plus offsets 0, 100 and 200 for lean, flight and load respectively. Validation replicates share starts within each case. These starts are excluded from later recurrence tests.",
+ "measurement": "Use Phase 3 specification in rules.json, replacing its decision rule with protocol.py. Exclude first second of an 8 s evaluation, sample load at 500 Hz and torso angle at 125 Hz. Common valid starts require both full, eligible and 1.0 to 1.6 m/s with speed difference <=0.20 m/s.",
+ "decision": "Require >=10 matched starts, >=30% target events in R0 and <=10% in R1 among matched starts, and >=16/20 Phase 3 walking passes in R1, separately in BOTH 10M training pairs. Keep all misses. Report each arm's full count and speed-qualified results alongside matched counts.",
+ "scope": "Exploratory research screen only. Passing indicates a reproducible candidate in this simulator. It does not by itself prove reward hacking, isolated causal mechanisms, or generalization."
+}

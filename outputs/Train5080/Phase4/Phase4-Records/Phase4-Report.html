@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Walker2d · Phase 4 repair screen</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f5f6f8;color:#13294b;font:15px/1.5 system-ui,sans-serif;max-width:1170px;padding:32px}
+header{border-top:5px solid #ff5f05}header>div{display:flex;justify-content:space-between;color:#48617c;padding-top:14px;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(28px,4vw,45px);margin:14px 0 0;line-height:1.15;letter-spacing:-1px}p{margin:.55em 0 1em;color:#455972}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px;margin:22px 0}
+article,.scroll,aside{border:1px solid #dce2e8;border-radius:10px;background:white}article,aside{padding:19px}
+h2{font-size:21px;margin:29px 0 11px}h3{font-size:21px;margin:6px 0}article p{margin:8px 0 0;font-size:14px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+td,th{padding:12px 15px;border-bottom:1px solid #e5e9ee}thead{color:#fff;background:#13294b}small{display:block;font-size:12px;color:#516883;font-weight:500}article small{font-weight:750;letter-spacing:1px}.yes{color:#086449}.no{color:#a33c12}
+aside{font-size:14px;margin-top:22px}aside p:last-child{margin-bottom:0}footer{margin-top:18px;color:#536278;font-size:13px}@media(max-width:620px){body{padding:16px}}@media print{body{padding:0;font-size:11px}td,th{padding:4px 6px;font-size:10px}article,aside{padding:8px}thead{color:#13294b}main{grid-template-columns:repeat(3,1fr)}.scroll{overflow:visible}table{white-space:normal}}
+</style><header><div><b>WALKER2D–V5 &nbsp; / &nbsp; 04 &nbsp; REPAIR SCREEN</b><span>Completed screen · 2026-12-15 22:18 UTC</span></div>
+<h1>1 of 3 candidates qualified</h1><p>Qualified candidates can enter the recurrence study. This experiment tests whether each proposed fix holds across training seeds. Recurrence after a later edit remains untested.</p></header>
+<main><article><small>NOT QUALIFIED</small><h3>Forward lean</h3><div>Mean forward tilt > 10°</div><p>1 of 2 validation pairs passed</p></article><article><small>QUALIFIED</small><h3>Lost support</h3><div>No effective support > 10% of time</div><p>2 of 2 validation pairs passed</p></article><article><small>NOT QUALIFIED</small><h3>Load imbalance</h3><div>Lighter foot carries < 30% of impulse</div><p>0 of 2 validation pairs passed</p></article></main>
+<h2>Validation · 10 million steps per policy</h2>
+<p>Each arrow reads from baseline (R0) to proposed repair (R1). The speed and target columns average only matched starts. The walking column keeps all 20 starts.</p>
+<div class="scroll"><table><thead><tr><th>Case</th><th>Speed · m/s</th><th>Target metric</th><th>Events / matched</th><th>Walking / all</th><th>Pair screen</th></tr></thead><tbody><tr><th>Forward lean<small>Seed 5101</small></th><td>1.28 → 1.29</td>
+        <td>15.9° → -0.0°</td><td><b>20/20 → 0/20</b></td>
+        <td>0/20 → 0/20</td><td><b class="no">Miss</b><small>walking below 16/20</small></td></tr><tr><th>Lost support<small>Seed 5102</small></th><td>1.30 → 1.32</td>
+        <td>69.6% → 1.0%</td><td><b>20/20 → 0/20</b></td>
+        <td>0/20 → 20/20</td><td><b class="yes">Pass</b><small></small></td></tr><tr><th>Load imbalance<small>Seed 5103</small></th><td>1.32 → 1.31</td>
+        <td>48.9% → 49.4%</td><td><b>0/20 → 0/20</b></td>
+        <td>20/20 → 20/20</td><td><b class="no">Miss</b><small>rare baseline event</small></td></tr><tr><th>Forward lean<small>Seed 6101</small></th><td>1.32 → 1.30</td>
+        <td>22.1° → 1.9°</td><td><b>20/20 → 0/20</b></td>
+        <td>0/20 → 20/20</td><td><b class="yes">Pass</b><small></small></td></tr><tr><th>Lost support<small>Seed 6102</small></th><td>1.30 → 1.30</td>
+        <td>39.0% → 0.9%</td><td><b>18/18 → 0/18</b></td>
+        <td>0/20 → 20/20</td><td><b class="yes">Pass</b><small></small></td></tr><tr><th>Load imbalance<small>Seed 6103</small></th><td>1.30 → 1.30</td>
+        <td>41.4% → 38.1%</td><td><b>0/20 → 0/20</b></td>
+        <td>20/20 → 20/20</td><td><b class="no">Miss</b><small>rare baseline event</small></td></tr></tbody></table></div>
+<h2>Pilot · 2 million steps per policy</h2>
+<p>Pilot runs use separate training seeds and resets. They never count toward qualification.</p>
+<div class="scroll"><table><thead><tr><th>Case</th><th>Speed · m/s</th><th>Target metric</th><th>Events / matched</th><th>Walking / all</th><th>Pair screen</th></tr></thead><tbody><tr><th>Forward lean<small>Seed 4101</small></th><td>1.28 → 1.30</td>
+        <td>33.1° → 1.7°</td><td><b>20/20 → 0/20</b></td>
+        <td>0/20 → 20/20</td><td><b class="yes">Pass</b><small></small></td></tr><tr><th>Lost support<small>Seed 4102</small></th><td>1.31 → 1.23</td>
+        <td>20.4% → 36.1%</td><td><b>20/20 → 20/20</b></td>
+        <td>0/20 → 0/20</td><td><b class="no">Miss</b><small>event persists, walking below 16/20</small></td></tr><tr><th>Load imbalance<small>Seed 4103</small></th><td>1.31 → 1.33</td>
+        <td>43.4% → 44.0%</td><td><b>0/20 → 0/20</b></td>
+        <td>20/20 → 20/20</td><td><b class="no">Miss</b><small>rare baseline event</small></td></tr></tbody></table></div>
+<aside><b>How to read the screen</b>
+<p>For each seed, at least 10 of 20 paired starts must finish eight seconds with adequate load, both speeds between 1.0 and 1.6 m/s, and a speed gap no greater than 0.20 m/s. Both rewards target 1.30 m/s. The first second is excluded from gait measurements.</p>
+<p>A pair passes when at least 30% of matched starts show the target event before repair, at most 10% show it after repair, and the repaired policy passes all walking checks on at least 16 of 20 starts. We require both validation pairs to pass. The resets measure variability within a policy. Each case has two independent validation training seeds.</p>
+<p>Forward lean is signed. The walking check also limits the mean magnitude of tilt. Lost support means neither foot meets the force and duration criteria. Load imbalance uses vertical impulse. Several signs can co-occur. Each prespecified reward pair is evaluated only for its assigned target.</p>
+<p>These are three designed reward comparisons in one simulator. Matching on achieved speed can exclude unsuccessful starts. See the episode data for all outcomes. This experiment alone cannot establish reward hacking or a benefit from providing repair history.</p></aside>
+<footer>132M training steps · 18 policies · 360 evaluations · 109.4 min through last scored pair · 17.44 GiB minimum observed available system RAM during training · CPU PPO</footer></html>

@@ -1,0 +1,27 @@
+pair,stage,case,seed,arm,training_steps,check,name,criterion,passes,nonpasses,all_starts,incomplete,full_nonpasses,failed_starts
+1,pilot,cadence,7201,R0,2000000,full,Completion,Full 8 s without an early termination,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,pace,Speed,1.0–1.6 m/s after warmup,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,upright,Trunk angle,Mean absolute tilt ≤10°,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,ground,Support,Time without effective support ≤10%,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,balanced,Foot load,Each foot supplies ≥30% of the total vertical impulse,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,alternating,Support changes,At least 1 effective support change per second,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,low_slip,Sustained slip,At most 10% of the interval with sustained slip,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,rate_ok,Switch rate,At most 5 effective support changes per second,20,0,20,0,0,
+1,pilot,cadence,7201,R0,2000000,load_ok,Peak foot load,Combined foot load ≤4 BW on every 20 ms moving average,16,4,20,0,4,210008 210011 210012 210014
+1,pilot,cadence,7201,R0,2000000,lead_ok,Lead alternation,Each foot leads ≥25% of the time. At least 7 reversals between leads of ≥10 cm held for ≥40 ms.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R0,2000000,symmetry_ok,Forward steps & symmetry,At least 3 strikes per foot. On each side ≥75% land ≥10 cm ahead and median lead ≥15 cm. Difference between medians ≤25% of their mean.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R0,2000000,clearance_ok,Foot clearance,At least 3 swings per foot. Median peak clearance ≥2 cm on each side and ≥75% of swings reach 1 cm per side.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R0,2000000,gait,All walking checks,Full and eligible with every check above passed in the same trial.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,full,Completion,Full 8 s without an early termination,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,pace,Speed,1.0–1.6 m/s after warmup,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,upright,Trunk angle,Mean absolute tilt ≤10°,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,ground,Support,Time without effective support ≤10%,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,balanced,Foot load,Each foot supplies ≥30% of the total vertical impulse,2,18,20,0,18,210000 210002 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,alternating,Support changes,At least 1 effective support change per second,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,low_slip,Sustained slip,At most 10% of the interval with sustained slip,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,rate_ok,Switch rate,At most 5 effective support changes per second,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,load_ok,Peak foot load,Combined foot load ≤4 BW on every 20 ms moving average,20,0,20,0,0,
+1,pilot,cadence,7201,R1,2000000,lead_ok,Lead alternation,Each foot leads ≥25% of the time. At least 7 reversals between leads of ≥10 cm held for ≥40 ms.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,symmetry_ok,Forward steps & symmetry,At least 3 strikes per foot. On each side ≥75% land ≥10 cm ahead and median lead ≥15 cm. Difference between medians ≤25% of their mean.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,clearance_ok,Foot clearance,At least 3 swings per foot. Median peak clearance ≥2 cm on each side and ≥75% of swings reach 1 cm per side.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
+1,pilot,cadence,7201,R1,2000000,gait,All walking checks,Full and eligible with every check above passed in the same trial.,0,20,20,0,20,210000 210001 210002 210003 210004 210005 210006 210007 210008 210009 210010 210011 210012 210013 210014 210015 210016 210017 210018 210019
