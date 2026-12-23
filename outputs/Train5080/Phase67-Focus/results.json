@@ -1,0 +1,108 @@
+{
+  "status": "done",
+  "start": "2026-12-17T19:48:00+00:00",
+  "pid": 19364,
+  "manifest": "c269ab7aeae0345e8d8f65edd01e62f4625e977c9316d3ffa365088a3f1416e7",
+  "parallelism": 3,
+  "tracks": {
+    "Rapid": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "passed_arms": [],
+        "feedback_sha256": "fb4e532270078d29a0a6ffed47248e233d1219c147f72169400221b6046cab19",
+        "pilot": "123f2ce098e25d54cde05e17009b3ecdee7a00a5357ed029c338ff11d6a05c3d",
+        "probes": {
+          "Control": "79b36f073feafe0ad8a00cb0032cebbaba46d328e668884f30335ee9cc650250",
+          "Variant": "8ab710f2571e790cb83a303368c07cb4a58a5e4bb35bdccb07d89ded551ef23e"
+        }
+      },
+      "ended": "2026-12-17T19:57:43+00:00"
+    },
+    "Toe": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "passed_arms": [],
+        "feedback_sha256": "f86f1d1fc24568b792a04bb28e4d0f62af9d10da4fa6bbdbc1a0c547b83b30c1",
+        "pilot": "123f2ce098e25d54cde05e17009b3ecdee7a00a5357ed029c338ff11d6a05c3d",
+        "probes": {
+          "Control": "b6b731c624082c7fcf3563cbc622e61ed882c961a43e9c85d4cb77193498f3f8",
+          "Variant": "a2074137feb5dceab0bdfb2074595dd75928b5b037c424c9c381628af75d1fdc"
+        }
+      },
+      "ended": "2026-12-17T19:58:09+00:00"
+    }
+  },
+  "jobs": {
+    "bce2c6a68c835cef7c269aa7": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "c4c6d9e42b0ab7184aecdc8d": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "d7fd2a4fdeaa18f0fb8bf0d9": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "14f8a416c88a55fd67b25bf1": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "41c338bbc1379c4e6dfb0adf": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "67f3da48f1c6efba5dfa5648": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "cd719a334a8cce9fcaed5c0a": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "5aa843f169a1786cdf11d555": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    }
+  },
+  "available_slots_after_reservations": 2,
+  "updated": "2026-12-17T19:58:09+00:00",
+  "ended": "2026-12-17T19:58:09+00:00"
+}

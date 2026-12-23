@@ -1,0 +1,10 @@
+{
+  "status": "done",
+  "codes": {
+    "Rapid": 0,
+    "Toe": 0,
+    "Flight": 0
+  },
+  "ended": "2026-12-18T00:01:30+00:00",
+  "manifest": "d73c371edd250a0ada870a5b235f7372bcfd7dee4e949465bb98507cf1983485"
+}

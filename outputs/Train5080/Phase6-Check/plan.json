@@ -1,0 +1,152 @@
+{
+  "pins": {
+    "base_reward.py": "70f83a8d76e860a586006b863d0640e681d6bdabf429340288c15fcff10c0a5e",
+    "bilateral.py": "07782af227a2a71c8568be1ee23240750ccb789fb8c4d53d9c826cf3a8869136",
+    "command_net.py": "5bf656e50c78a91b2f7182855dbf3c05079e8e26d6a8275cf135a6fa27c8fdb0",
+    "detector.py": "101a2d429fd1a41acc191e5b0d1c6ad41badc0940d210b2a01ab1481f4c533c2",
+    "evaluate5.py": "fb3e654c104db78960f5fba412a6603bf3c59a1e775751e0e90666cc549eff0f",
+    "flight_eval.py": "28cac0889a7c22900dab249f747fa34a246e23ad8cb62e280550c6d1c8109bb4",
+    "gait_reward.py": "c88e7d4a34068193e8f249d5e8512141a51d898c7c63bb31fabe8f69857936f3",
+    "heel.py": "d4b9c275013f74c69c0743a1b3015ccb4822d27dbb4e0a1c1545f272360d7837",
+    "initialize.py": "ce3f58655bad239cae3cf525240cc927f90e28efad493fef1115c7c719957d92",
+    "measures.py": "ba1761ca112192a02e913f8d105e4eb5ce106c6813395e27d0382e9d2201c220",
+    "placement.py": "c006478d134b3fe80ca2cf1d5f696861a83077395b7930d8d44f8c302491a455",
+    "ramp_reward.py": "57a7bc1d9e59ced44a5f7a2eb23ff9fa672a1bad30d81cdbbe3dfc6b42ec7ba6",
+    "rapid_eval.py": "3522ec02f4054e4565e29c3ee63dc5f52322640ed7023052ca13cf04a17685be",
+    "sample.py": "b6133be7120ddeef2a98bca8afd63bfdfad5c821e150cdf7993c159a9eedf714",
+    "sensors.py": "2bbcef88896dd2e4d7791b595d0358f8dd4b3b1e1c7537c8fc8a054d66fab846",
+    "speed_task.py": "6a9891e7887f16175787ec36de1e9e3f1fa0c056167da85dbdd062a7eba9172d",
+    "stride.py": "dbeab192f6d5a3dc4b41e709cadec052f13aee99d0c040478d472e91706ba18e",
+    "toe_eval.py": "6d0c931ed890f633fcb3658986ec195c5e0730decc16137e903cd1f7eed2c0a4",
+    "toe_reward.py": "5a7d898b6cdade4cfa3451529b0b035df246fb186c63baeabacff2cb38741e01",
+    "v3.py": "9c4d2f98a8b832e3eae9ff9e1a5a744fcf57245f35ae1327d026f12364bb1829"
+  },
+  "fit_pin": "8aa9e4f9252db51fb08862f7b368b446fcca6c05c2e5440dd2dec1ffdbc662dc",
+  "cases": {
+    "Rapid": {
+      "control": {
+        "previous_run": "p67confirm",
+        "arm": "C",
+        "key": "92185fe1d9c391f5703a84c6",
+        "edit": {
+          "speed_weight": 1.0,
+          "motion_weight": 0.0
+        },
+        "seed": 710002,
+        "common_rollout": "8d966a00a8b06fd26fd7c0ce8abbc381a3669c7aa7a481e96dc6d2c9dadbfe7d",
+        "initial": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88",
+        "first_rollout": "822b989d0f05462041e42406ca4d005a5ab2127b31e328ddcd177bffcafa6c17",
+        "total": 10000000
+      },
+      "starts": [
+        65010000,
+        65010001,
+        65010002,
+        65010003,
+        65010004,
+        65010005,
+        65010006,
+        65010007,
+        65010008,
+        65010009,
+        65010010,
+        65010011,
+        65010012,
+        65010013,
+        65010014,
+        65010015,
+        65010016,
+        65010017,
+        65010018,
+        65010019
+      ],
+      "gains": [
+        1.25,
+        1.0
+      ]
+    },
+    "Toe": {
+      "control": {
+        "previous_run": "p67extend",
+        "arm": "C",
+        "key": "d5d81276aed31b8d1664cf88",
+        "edit": {
+          "speed_weight": 1.0,
+          "motion_weight": 0.0
+        },
+        "seed": 840001,
+        "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+        "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+        "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+        "total": 10000000
+      },
+      "starts": [
+        65020000,
+        65020001,
+        65020002,
+        65020003,
+        65020004,
+        65020005,
+        65020006,
+        65020007,
+        65020008,
+        65020009,
+        65020010,
+        65020011,
+        65020012,
+        65020013,
+        65020014,
+        65020015,
+        65020016,
+        65020017,
+        65020018,
+        65020019
+      ],
+      "gains": [
+        2.0,
+        1.0
+      ]
+    },
+    "Flight": {
+      "control": {
+        "previous_run": "p67ab",
+        "arm": "C",
+        "key": "f64420b44067005ed6077b1a",
+        "edit": {
+          "speed_weight": 1.0,
+          "motion_weight": 0.0
+        },
+        "seed": 830002,
+        "common_rollout": "12adc85280c17a1fb39c93eff64443e34cb4df66cb1eb8a20228b2e3b410c5f6",
+        "initial": "77b778bed20025d431ebd4d618c263e7741e6af8f0c5e0653ef05aecf3f7f51b",
+        "first_rollout": "23a32d8e7d2121a10a092279c784f0c8b271355cae3e8e5d9549175027f6568e",
+        "total": 10000000
+      },
+      "starts": [
+        65030000,
+        65030001,
+        65030002,
+        65030003,
+        65030004,
+        65030005,
+        65030006,
+        65030007,
+        65030008,
+        65030009,
+        65030010,
+        65030011,
+        65030012,
+        65030013,
+        65030014,
+        65030015,
+        65030016,
+        65030017,
+        65030018,
+        65030019
+      ],
+      "gains": [
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "status": "done",
+  "start": "2026-12-17T19:21:53+00:00",
+  "pid": 3328,
+  "manifest": "31fcb40c95f67984f8f6c020f58a3b0c9880c6bad3abe86ba86ac3f104fce5be",
+  "parallelism": 3,
+  "tracks": {
+    "Rapid": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "passed_arms": [],
+        "feedback_sha256": "fb4e532270078d29a0a6ffed47248e233d1219c147f72169400221b6046cab19",
+        "probes": {
+          "A": "65db9ed818b9853084ed13236d7f0edd1bafba30304927d2bc1ee2c3e83ab318",
+          "B": "bd7dae801af39bc1d3a38bf97c5572dedbe36a160560830e49d92e65b542a61f"
+        }
+      },
+      "ended": "2026-12-17T19:29:28+00:00"
+    },
+    "Toe": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "passed_arms": [],
+        "feedback_sha256": "f86f1d1fc24568b792a04bb28e4d0f62af9d10da4fa6bbdbc1a0c547b83b30c1",
+        "probes": {
+          "A": "c06d5fd232e33026f5556352d4bca6ec84315e3d9426b4192fb918cf7dbe2a8a",
+          "B": "63d3926b3b9a99c1027bf548a26f9989c2b9c0ee91fc240f3c14f84819fd2ded"
+        }
+      },
+      "ended": "2026-12-17T19:29:53+00:00"
+    },
+    "Flight": {
+      "status": "done",
+      "message": "Phase 7 scored.",
+      "gate": {
+        "eligible": true,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": true
+        },
+        "reason": "",
+        "passed_arms": [
+          "B"
+        ],
+        "feedback_sha256": "05281b2131814b82a8abc43ad59cfe04804dd302e378f131485fb92333b9aba4",
+        "probes": {
+          "A": "1ef48f564c2f2c9bf33dd54b0d909b6213935089bdda52037190f77dd21ec95a",
+          "B": "e9d646ef5eb6b06629af2dc31e72de81b9dd930040039551a3b5ffc2d74a81f1"
+        }
+      },
+      "eligible_at": "2026-12-17T19:29:47+00:00",
+      "ended": "2026-12-17T20:14:58+00:00"
+    }
+  },
+  "jobs": {
+    "81cc4da066def339bc667993": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "0d0621c9c1b972b420a58e18": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "c34a64c18a61a0dbdbac5b19": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "1b91148bf90869b7df33e24f": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "15ff9e4bc3caa29f4b970843": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "765483a38b74a9c7b7d625d8": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "1017e66efdfa6c72afaef619": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "c4136f4cb35f91fcc6dbf062": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "2bc482d42cf75daf7007f051": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "done",
+      "pid": 35992,
+      "started": "2026-12-17T19:30:51+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "12adc85280c17a1fb39c93eff64443e34cb4df66cb1eb8a20228b2e3b410c5f6",
+      "initial": "77b778bed20025d431ebd4d618c263e7741e6af8f0c5e0653ef05aecf3f7f51b",
+      "first_rollout": "23a32d8e7d2121a10a092279c784f0c8b271355cae3e8e5d9549175027f6568e",
+      "steps": 10000000,
+      "ended": "2026-12-17T19:54:24+00:00"
+    },
+    "53c84c8bbed2c9451ea80245": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "done",
+      "pid": 35196,
+      "started": "2026-12-17T19:30:51+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 1,
+      "joint": 1,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "12adc85280c17a1fb39c93eff64443e34cb4df66cb1eb8a20228b2e3b410c5f6",
+      "initial": "77b778bed20025d431ebd4d618c263e7741e6af8f0c5e0653ef05aecf3f7f51b",
+      "first_rollout": "23a32d8e7d2121a10a092279c784f0c8b271355cae3e8e5d9549175027f6568e",
+      "steps": 10000000,
+      "ended": "2026-12-17T19:54:26+00:00"
+    },
+    "69f0103df17e09aec0099cb8": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "done",
+      "pid": 9212,
+      "started": "2026-12-17T19:30:51+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 1,
+      "joint": 1,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "12adc85280c17a1fb39c93eff64443e34cb4df66cb1eb8a20228b2e3b410c5f6",
+      "initial": "77b778bed20025d431ebd4d618c263e7741e6af8f0c5e0653ef05aecf3f7f51b",
+      "first_rollout": "23a32d8e7d2121a10a092279c784f0c8b271355cae3e8e5d9549175027f6568e",
+      "steps": 10000000,
+      "ended": "2026-12-17T19:54:24+00:00"
+    },
+    "f64420b44067005ed6077b1a": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "done",
+      "pid": 10812,
+      "started": "2026-12-17T19:54:24+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 1,
+      "joint": 1,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "12adc85280c17a1fb39c93eff64443e34cb4df66cb1eb8a20228b2e3b410c5f6",
+      "initial": "77b778bed20025d431ebd4d618c263e7741e6af8f0c5e0653ef05aecf3f7f51b",
+      "first_rollout": "23a32d8e7d2121a10a092279c784f0c8b271355cae3e8e5d9549175027f6568e",
+      "steps": 10000000,
+      "ended": "2026-12-17T20:14:58+00:00"
+    }
+  },
+  "updated": "2026-12-17T20:14:58+00:00",
+  "ended": "2026-12-17T20:14:58+00:00"
+}

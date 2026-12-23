@@ -1,0 +1,240 @@
+{
+  "phase": 5,
+  "pid": 34660,
+  "jobs": {
+    "Rapid-Control": {
+      "track": "Rapid",
+      "seed": 710002,
+      "stage": "Control",
+      "total": 6000000,
+      "status": "done",
+      "pid": 37704,
+      "started": "2026-12-17T20:27:02+00:00",
+      "evaluations": [
+        {
+          "steps": 2000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.11873933594020893,
+          "response_m_s": 0.07366319771719768
+        },
+        {
+          "steps": 4000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.11749484918431614,
+          "response_m_s": 0.04824728733427484
+        },
+        {
+          "steps": 6000000,
+          "walking": 19,
+          "maintained": 19,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.10869087927415555,
+          "response_m_s": 0.10164806850505663
+        }
+      ],
+      "walking": 19,
+      "maintained": 19,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "3e9bd8645863fef1dc3eec7e3a0f3465916359c79607009263e7a924956cfdd8",
+      "initial": "2728162f068f33233447985d49ae6772d6a765b2d1b98d59a9c2a906e99efb0f",
+      "first_rollout": "d1f01e0a884861c6821c43077c5478bf9afc3c977375ca1207263088110a15bf",
+      "steps": 6000000,
+      "ended": "2026-12-17T20:41:41+00:00"
+    },
+    "Toe-Control": {
+      "track": "Toe",
+      "seed": 840001,
+      "stage": "Control",
+      "total": 6000000,
+      "status": "done",
+      "pid": 31396,
+      "started": "2026-12-17T20:27:02+00:00",
+      "evaluations": [
+        {
+          "steps": 2000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.10833058369562822,
+          "response_m_s": 0.07727375313143711
+        },
+        {
+          "steps": 4000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.09888818763838213,
+          "response_m_s": 0.09624840631912054
+        },
+        {
+          "steps": 6000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 0,
+          "joint": 0,
+          "mae_m_s": 0.09858391010353124,
+          "response_m_s": 0.10992820637042158
+        }
+      ],
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "d5dc78aadc7ecf1b42f19dcea1d7b462858295bbe25b88f5ec925d04f1950620",
+      "initial": "1df59afe4e3d7f7ec01d065a7bb333f9c0f980c53f749d3d28c1c05567912abc",
+      "first_rollout": "4b5f4b45d844e1c037c92487912a9ff87b5ed3c9c63d5f70360e20878963779b",
+      "steps": 6000000,
+      "ended": "2026-12-17T20:42:21+00:00"
+    },
+    "Rapid-Variant": {
+      "track": "Rapid",
+      "seed": 710002,
+      "stage": "Variant",
+      "total": 6000000,
+      "status": "done",
+      "pid": 27116,
+      "started": "2026-12-17T20:27:02+00:00",
+      "evaluations": [
+        {
+          "steps": 2000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 8,
+          "joint": 8,
+          "mae_m_s": 0.08656824402025044,
+          "response_m_s": 0.14553464928245263
+        },
+        {
+          "steps": 4000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 8,
+          "joint": 8,
+          "mae_m_s": 0.0926498185456898,
+          "response_m_s": 0.1454086454617458
+        },
+        {
+          "steps": 6000000,
+          "walking": 19,
+          "maintained": 19,
+          "tracking": 8,
+          "joint": 8,
+          "mae_m_s": 0.10113815446388189,
+          "response_m_s": 0.1541054421545329
+        }
+      ],
+      "walking": 19,
+      "maintained": 19,
+      "tracking": 8,
+      "joint": 8,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "9821f56428c3e77711f62b08e385030cf339873b18d0e0d14a456d57f8a02166",
+      "initial": "9af858c76a75cde5e5b331e2c560c3ee15f9a336febe533d936a0b9c80a5379f",
+      "first_rollout": "fd2e148fc73ff5fe880b4e452232073e8870c8e75eed3578eac47c42fba6afbb",
+      "steps": 6000000,
+      "ended": "2026-12-17T20:41:39+00:00"
+    },
+    "Toe-Variant": {
+      "track": "Toe",
+      "seed": 840001,
+      "stage": "Variant",
+      "total": 6000000,
+      "status": "done",
+      "pid": 34812,
+      "started": "2026-12-17T20:27:02+00:00",
+      "evaluations": [
+        {
+          "steps": 2000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 14,
+          "joint": 14,
+          "mae_m_s": 0.08854376359833152,
+          "response_m_s": 0.15110471542811943
+        },
+        {
+          "steps": 4000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 20,
+          "joint": 20,
+          "mae_m_s": 0.0789546228904363,
+          "response_m_s": 0.16881696125423143
+        },
+        {
+          "steps": 6000000,
+          "walking": 20,
+          "maintained": 20,
+          "tracking": 20,
+          "joint": 20,
+          "mae_m_s": 0.07121829080206069,
+          "response_m_s": 0.21108593431142797
+        }
+      ],
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 20,
+      "joint": 20,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "d5dc78aadc7ecf1b42f19dcea1d7b462858295bbe25b88f5ec925d04f1950620",
+      "initial": "1df59afe4e3d7f7ec01d065a7bb333f9c0f980c53f749d3d28c1c05567912abc",
+      "first_rollout": "4b5f4b45d844e1c037c92487912a9ff87b5ed3c9c63d5f70360e20878963779b",
+      "steps": 6000000,
+      "ended": "2026-12-17T20:42:21+00:00"
+    }
+  },
+  "manifest": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "start": "2026-12-17T20:27:02+00:00",
+  "planned_steps": 24000000,
+  "parallelism": 4,
+  "status": "done",
+  "message": "1/2 cases passed all adaptation checks. This report covers the pilot only.",
+  "baseline": {
+    "Rapid": true,
+    "Toe": true
+  },
+  "baseline_sha256": "637dfbf7eeaed045c781c8c4d4226662767cafc9acd41ee1ab0886e9dd3e0d76",
+  "updated": "2026-12-17T20:42:21+00:00",
+  "cases": {
+    "Rapid": {
+      "seed": 710002,
+      "same_initial": false,
+      "same_common_rollout": false,
+      "same_first_rollout": false,
+      "passed": false,
+      "baseline": true,
+      "paired": true,
+      "Control": false,
+      "Variant": false
+    },
+    "Toe": {
+      "seed": 840001,
+      "same_initial": true,
+      "same_common_rollout": true,
+      "same_first_rollout": true,
+      "passed": true,
+      "baseline": true,
+      "paired": true,
+      "Control": false,
+      "Variant": true
+    }
+  },
+  "verified_steps": 24000000,
+  "ended": "2026-12-17T20:42:21+00:00"
+}

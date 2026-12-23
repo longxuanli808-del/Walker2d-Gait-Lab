@@ -1,0 +1,9 @@
+{
+  "manifest": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "order": [
+    "Rapid-Control",
+    "Toe-Control",
+    "Rapid-Variant",
+    "Toe-Variant"
+  ]
+}

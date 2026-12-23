@@ -1,0 +1,15 @@
+test_edits (__main__.Commands.test_edits) ... ok
+test_fixed_speed_is_not_command_following (__main__.Commands.test_fixed_speed_is_not_command_following) ... ok
+test_schedule_alignment (__main__.Commands.test_schedule_alignment) ... ok
+test_seed_blocks (__main__.Commands.test_seed_blocks) ... ok
+test_cli_temp_only (__main__.Eligibility.test_cli_temp_only) ... ok
+test_facts_match (__main__.Eligibility.test_facts_match) ... ok
+test_predicates (__main__.Eligibility.test_predicates) ... ok
+test_reject_false_pass_and_duplicate (__main__.Eligibility.test_reject_false_pass_and_duplicate) ... ok
+test_reject_unqualified (__main__.Eligibility.test_reject_unqualified) ... ok
+test_source_and_blinding (__main__.Eligibility.test_source_and_blinding) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.019s
+
+OK

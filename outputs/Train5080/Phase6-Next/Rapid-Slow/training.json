@@ -1,0 +1,19 @@
+{
+  "steps": 10000000,
+  "stage": "Phase6-Next",
+  "track": "Rapid",
+  "seed": 710002,
+  "variant": "Slow",
+  "completed": "2026-12-18T00:35:21+00:00",
+  "checkpoint": {
+    "steps": 10000000,
+    "model": "0ba393481332aab102453fcc034ed7be30bdcb55cc803f915ec4dbc2c8140846",
+    "norm": "eef61ee8f7a1fadd0707df488d8f29e11185ebe2cd51f399ced8a03509b483f5",
+    "weights": "3425b8fefa49b3f418510382eb3f33d9ba096aad8a9f035e218d690634504925"
+  },
+  "training_only": true,
+  "matched_through": 4000000,
+  "cost_active_steps": 6000000,
+  "penalty_hits": 2582592,
+  "checkpoint_verified": true
+}

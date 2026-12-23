@@ -1,0 +1,19 @@
+{
+  "manifest": "70a1d1f31ede0eb78281bc2ef1cc0ea4cc0ebd54b72ce898624d703dda57e3b3",
+  "slots": {
+    "d33e16ad295af13537389e0e": "Rapid",
+    "e10a7416c5286626e368e0bb": "Rapid",
+    "92185fe1d9c391f5703a84c6": "Rapid",
+    "4c62f4289320ae665396d676": "Rapid"
+  },
+  "assignments": {
+    "Rapid": {
+      "U": "4c62f4289320ae665396d676",
+      "C": "92185fe1d9c391f5703a84c6",
+      "H": "e10a7416c5286626e368e0bb",
+      "F": "d33e16ad295af13537389e0e"
+    }
+  },
+  "pilot": "6005c7120e0972587088fc5e39e329eb05c632599e383efee2b5406d8b6e60e1",
+  "at": "2026-12-17T22:17:59+00:00"
+}

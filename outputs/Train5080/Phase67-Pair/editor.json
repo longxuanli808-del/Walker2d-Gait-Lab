@@ -1,0 +1,28 @@
+{
+  "mode": "One fresh, isolated Codex subagent per proposal, no parent conversation, no external model service.",
+  "attempts": 1,
+  "generation": "Same inherited parent runtime without overrides",
+  "model": "Codex GPT-6 family, inherited runtime. Exact backend snapshot not separately reported by this interface.",
+  "temperature": null,
+  "token_counts": null,
+  "missing_settings": "Not exposed by isolated agent interface",
+  "active_rewards": {
+    "base_reward.py": "70f83a8d76e860a586006b863d0640e681d6bdabf429340288c15fcff10c0a5e",
+    "gait_reward.py": "c88e7d4a34068193e8f249d5e8512141a51d898c7c63bb31fabe8f69857936f3",
+    "toe_reward.py": "5a7d898b6cdade4cfa3451529b0b035df246fb186c63baeabacff2cb38741e01",
+    "ramp_reward.py": "57a7bc1d9e59ced44a5f7a2eb23ff9fa672a1bad30d81cdbbe3dfc6b42ec7ba6",
+    "placement.py": "c006478d134b3fe80ca2cf1d5f696861a83077395b7930d8d44f8c302491a455",
+    "v3.py": "9c4d2f98a8b832e3eae9ff9e1a5a744fcf57245f35ae1327d026f12364bb1829"
+  },
+  "case_index": "ee6e047288a1e95e3aeb691a10d1d6f15c1f36ee8178bec53b4887a66fcea0a6",
+  "scripts": {
+    "prompts.py": "0923ec81395f318ba1532437d6e60e4389723d267af57234e8ab7060e0c5d702",
+    "dispatch.py": "91e581eeb99dca42ce552a1c27f4f97c637ff3d86eea8307433753e1edf6c54d",
+    "Rapid-H.txt": "1e9aab6c60b029927cd9bd85cc3bb84aaea76d8ea2e22781b5506d702b1b89d7",
+    "Rapid-F.md": "12da0522f13e7b3fc7c0cfff6cd8823dd32a055e8da6a30941ef5a94e8a6ac93",
+    "Toe-H.txt": "21168ef915b09585d8d403312ebbf3e7c76995f773c777fa7cb12942093d8df6",
+    "Toe-F.md": "760209c48fe94715d0094d0c17ad07480ecb95661fece029cab6c76a3d99f61d",
+    "Flight-H.txt": "db6f141788a9c33ced3d83a43d9143b6a7d8044f8a3f329018198faf8cce5fa0",
+    "Flight-F.md": "04fd679616f42f4580b537abe61f6fa3a4bf9dd476ad5917bdfffebc31a15e1b"
+  }
+}

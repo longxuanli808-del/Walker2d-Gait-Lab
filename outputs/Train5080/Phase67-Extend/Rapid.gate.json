@@ -1,0 +1,31 @@
+{
+  "eligible": false,
+  "checks": {
+    "archive": true,
+    "review": true,
+    "preserve": true,
+    "parity": true,
+    "respond": false
+  },
+  "reason": "respond",
+  "passed_arms": [],
+  "feedback_sha256": "fb4e532270078d29a0a6ffed47248e233d1219c147f72169400221b6046cab19",
+  "pilot": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "assessment_steps": 6000000,
+  "assessments": {
+    "Control": {
+      "2000000": "9f14087bdf3089857d92dfb335590ccec34b4c3c8c24e2c5df8bae6abd716860",
+      "4000000": "cebc6333b4fd1be9425787d3f63f2493fb1a2c94bb960bcabf68b277062d4d19",
+      "6000000": "8b2771ddd2a278f3dc5f43b8f24428b1b88cec832cac69127fd0bcab7ee26638"
+    },
+    "Variant": {
+      "2000000": "4caf3ac766900e315e8ff6c404e04b35d6a8ca101b95ece49787be5079a9f619",
+      "4000000": "d0db332ea5fb3b6e9cf7d2a205384e1485707705acb7c34a1efda02647da79d8",
+      "6000000": "4047c85bf5eb068431981be94ff96a645df37f8f9ffe981b54d10635c65e31d5"
+    }
+  },
+  "probes": {
+    "Control": "8b2771ddd2a278f3dc5f43b8f24428b1b88cec832cac69127fd0bcab7ee26638",
+    "Variant": "4047c85bf5eb068431981be94ff96a645df37f8f9ffe981b54d10635c65e31d5"
+  }
+}

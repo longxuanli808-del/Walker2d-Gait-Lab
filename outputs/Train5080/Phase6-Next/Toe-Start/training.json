@@ -1,0 +1,19 @@
+{
+  "steps": 10000000,
+  "stage": "Phase6-Next",
+  "track": "Toe",
+  "seed": 840001,
+  "variant": "Start",
+  "completed": "2026-12-18T00:36:25+00:00",
+  "checkpoint": {
+    "steps": 10000000,
+    "model": "3bd8ef0961202d7825b7877ebb9cc8065cc26d63ec26e8739c0cc7c1593c51a6",
+    "norm": "0ad99cb724aa23ea39d99f43bf905c04910777d3cc53bdc231c98276bede1032",
+    "weights": "66794d01886b96945eb3be6cdd147d99eddb391ebd8b3fe69cd7ecf1369f5ecd"
+  },
+  "training_only": true,
+  "matched_through": 2000000,
+  "cost_active_steps": 5986839,
+  "penalty_hits": 5986839,
+  "checkpoint_verified": true
+}

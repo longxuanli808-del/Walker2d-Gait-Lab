@@ -1,0 +1,65 @@
+{
+  "pin": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "Rapid": {
+    "seed": 710002,
+    "saved": [
+      {
+        "steps": 0,
+        "model": "360ad283cefb3d8142fa7e47793f34e18d55717f65d1ddb0e9beecc926b3f633",
+        "norm": "198097f4642c4dbcf0b90072aaef9d60fb7e5e3000ee7e2dc9aa24fee6ec1609",
+        "weights": "9af858c76a75cde5e5b331e2c560c3ee15f9a336febe533d936a0b9c80a5379f"
+      },
+      {
+        "steps": 2000000,
+        "model": "1baa30c65a8de705155a5a2ebe422473a5f23d790c9e2f99bb94915d9ffdf21d",
+        "norm": "5b399dc5bd12fe3af7326f63a03823dd4bd04ce3f15fe05faafb90bea049302e",
+        "weights": "133ae22dff08002c27d48e47e85abebc91211aab22be43638a98d9d39c511adc"
+      },
+      {
+        "steps": 4000000,
+        "model": "64531c259207998e3d7f50076728c43c456ffed7bf998bfc16bf193c6c2174b9",
+        "norm": "8c5d8200596ffb46c4c82e9558cce8f24bfc0ec4a78246d5b4aeec008e993f2d",
+        "weights": "c0113efb77dd29a3bc99890c59d32fe499dfcd68c98bd7a071c5f0135b30f7a6"
+      },
+      {
+        "steps": 6000000,
+        "model": "09711860c6c2a1e0e81aa31a27aa472792ead84ba876afbd476a8f8067e7db1d",
+        "norm": "fbaab040fb9b264b89d44407a822c9eb7cfa9b98c62ab6b5ccd045be792a2ff7",
+        "weights": "5c432eaa167cf3a3d989237853172f5cc7afbfbb2463820f93232a40e8eef348"
+      }
+    ],
+    "125": "98673c66077d400947b0e139488979c8087d72d2540464b6b01277228fbbbc4a",
+    "100": "78ba9b7fb7aeb7c3441f8b80c5f512682873c09c0d8053b18b31fd3ea1638b09"
+  },
+  "Toe": {
+    "seed": 840001,
+    "saved": [
+      {
+        "steps": 0,
+        "model": "22c7f9f54f27ea99293e2e31e24bcdfa542725f6a33932d22015c36e58834be1",
+        "norm": "3141fd8765ac4b9eb1a51a0e959614b89dc23a79649ddc11b2b23705d56b610e",
+        "weights": "1df59afe4e3d7f7ec01d065a7bb333f9c0f980c53f749d3d28c1c05567912abc"
+      },
+      {
+        "steps": 2000000,
+        "model": "3d3af721561e09e8aa910bb0f2e667e527757683b8a45263c265ef8bec8d5958",
+        "norm": "d1f821716a16a0e471909e4c499c11ad6375351f944bca0a6b4d4a66604f9130",
+        "weights": "53561ad1dbe1330eed6f73b195afa50cea4ac65e3819af716a2d5c0b385db00f"
+      },
+      {
+        "steps": 4000000,
+        "model": "583254404bc8f45dcbb147a18f747e98ead55a4193ccacf74ab6ac1ae8c598b2",
+        "norm": "d91ea64698e2dbcd1db17bb1c90ccad87db64e34340b2c11f03ec0e455d83683",
+        "weights": "cd72f6d0bae620ee67799ffc1324e653f1930464afa95cdfb66490e888af81da"
+      },
+      {
+        "steps": 6000000,
+        "model": "43937a0ef99a8b5d3addb2947f47418ff1e8c858f996187ee3e56654c40cbd2b",
+        "norm": "7b449f5661f78448c4e1d25d4b6c83bd3bd604f9176e6ef67eadde557aaeea8e",
+        "weights": "aeaa8f460d1dbdefc11ca90a337515d56ff4c48192ab2d9b347e359cba0628c4"
+      }
+    ],
+    "200": "8c1ac0b22f61c6544ed887eafabdf5a34c05a9ae693747e94743b15ae6f7563b",
+    "100": "9bfcfdc944d4be4d1aab0a75901c8b9f485d1aeabcf7a216969d38d831825db5"
+  }
+}

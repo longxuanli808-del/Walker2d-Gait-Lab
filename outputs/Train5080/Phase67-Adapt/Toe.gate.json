@@ -1,0 +1,13 @@
+{
+  "eligible": false,
+  "checks": {
+    "archive": true,
+    "review": true,
+    "parity": true,
+    "preserve": true,
+    "respond": false
+  },
+  "reason": "respond",
+  "feedback_sha256": "f86f1d1fc24568b792a04bb28e4d0f62af9d10da4fa6bbdbc1a0c547b83b30c1",
+  "probe_sha256": "75e9a32b955955894c7bb473ed6dce70e5b522e50fe8d71a89847adbac579894"
+}

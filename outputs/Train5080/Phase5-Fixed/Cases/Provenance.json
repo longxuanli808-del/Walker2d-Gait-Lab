@@ -1,0 +1,250 @@
+{
+  "root": ".",
+  "model_suffix": ".zip",
+  "norm_suffix": ".pkl",
+  "archive_sha256": {
+    "17": "fc58d9076f2f0c1970129889a85beff7a01767b3979e04717cd5281bb306c75b",
+    "19": "84fd0382c729eb3e8d7fd3443c3958e231bdd7293410e742380fe6e20801f1c5",
+    "20": "8fe8cfb48a9212eaedcf2ec8c2113d7cef80ad736ed9c12f0df0c040217869bd",
+    "21": "2455e77275f55f4a176a17002fc140938c93d0699b4449a1cde75a282ccbfdc3"
+  },
+  "selection": "Retrospective fixed cases",
+  "arms": {
+    "R0": {
+      "archive_member": "results/p4e17/710002/R0",
+      "archive": "p4e17/Verified-Results.zip",
+      "reward_arm": "cadence0",
+      "reward_files_sha256": {
+        "p4e17/src/rapid/gait_reward.py": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702"
+      },
+      "initial_weights_sha256": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+      "trace_sha256": "ed55afa4e57bbec17f8b2dc43143bb19bfc247a9a8ea0fee007f870e1f1c201e",
+      "lr": 7.5e-05,
+      "environment_seed_base": 711001,
+      "eval_starts": [
+        1710000,
+        1710001,
+        1710002,
+        1710003,
+        1710004,
+        1710005,
+        1710006,
+        1710007,
+        1710008,
+        1710009,
+        1710010,
+        1710011,
+        1710012,
+        1710013,
+        1710014,
+        1710015,
+        1710016,
+        1710017,
+        1710018,
+        1710019
+      ],
+      "common_rollout": "9b7bc576d510950487634d4eb8fff6dc2858d251fc6e7964891e48ec8ed3c1cf"
+    },
+    "R3": {
+      "archive_member": "results/p4e19/710002/R3",
+      "archive": "p4e19/Verified-Results.zip",
+      "reward_arm": "cadence3",
+      "reward_files_sha256": {
+        "p4e19/src/rapid/gait_reward.py": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+        "p4e19/src/rapid/placement.py": "c006478d134b3fe80ca2cf1d5f696861a83077395b7930d8d44f8c302491a455",
+        "p4e19/src/rapid/v3.py": "9c4d2f98a8b832e3eae9ff9e1a5a744fcf57245f35ae1327d026f12364bb1829"
+      },
+      "initial_weights_sha256": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+      "trace_sha256": "6e110bf3146b3126a861549fd6e8ced2f10ad11cdce87cff141cc1bebf03e95e",
+      "lr": 7.5e-05,
+      "environment_seed_base": 711001,
+      "eval_starts": [
+        1710000,
+        1710001,
+        1710002,
+        1710003,
+        1710004,
+        1710005,
+        1710006,
+        1710007,
+        1710008,
+        1710009,
+        1710010,
+        1710011,
+        1710012,
+        1710013,
+        1710014,
+        1710015,
+        1710016,
+        1710017,
+        1710018,
+        1710019
+      ],
+      "common_rollout": "9b7bc576d510950487634d4eb8fff6dc2858d251fc6e7964891e48ec8ed3c1cf"
+    },
+    "T0": {
+      "archive_member": "840001/T0",
+      "archive": "p4e20/end.zip",
+      "reward_arm": "cadence1",
+      "reward_files_sha256": {
+        "p4e20/src/toe/base_reward.py": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa"
+      },
+      "initial_weights_sha256": "589d5d25f161c7ae3f1d6f9801eea19e68786cd277ebac8d91492f4ac4b9dfe3",
+      "trace_sha256": "f2f85fbafc0e468137ab29a386ea2cd77bebbb1b3e2078dadeceec13ee3897b1",
+      "lr": 0.0003,
+      "environment_seed_base": 840001,
+      "eval_starts": [
+        1840000,
+        1840001,
+        1840002,
+        1840003,
+        1840004,
+        1840005,
+        1840006,
+        1840007,
+        1840008,
+        1840009,
+        1840010,
+        1840011,
+        1840012,
+        1840013,
+        1840014,
+        1840015,
+        1840016,
+        1840017,
+        1840018,
+        1840019
+      ],
+      "first_rollout": "bfd8ea225eefa32c6f2439ef70d6eea9df6639f8196eb522039d97a884cfa413"
+    },
+    "T1": {
+      "archive_member": "840001/T1",
+      "archive": "p4e21/end.zip",
+      "reward_arm": "heel1",
+      "reward_files_sha256": {
+        "p4e21/src/toe/base_reward.py": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa",
+        "p4e21/src/toe/toe_reward.py": "5a7d898b6cdade4cfa3451529b0b035df246fb186c63baeabacff2cb38741e01"
+      },
+      "initial_weights_sha256": "589d5d25f161c7ae3f1d6f9801eea19e68786cd277ebac8d91492f4ac4b9dfe3",
+      "trace_sha256": "315f008c95dd170901d58d8e55b6d41b11f780435f469d3336a220bac8668a44",
+      "lr": 0.0003,
+      "environment_seed_base": 840001,
+      "eval_starts": [
+        1840000,
+        1840001,
+        1840002,
+        1840003,
+        1840004,
+        1840005,
+        1840006,
+        1840007,
+        1840008,
+        1840009,
+        1840010,
+        1840011,
+        1840012,
+        1840013,
+        1840014,
+        1840015,
+        1840016,
+        1840017,
+        1840018,
+        1840019
+      ],
+      "first_rollout": "bfd8ea225eefa32c6f2439ef70d6eea9df6639f8196eb522039d97a884cfa413"
+    },
+    "F0": {
+      "archive_member": "results/p4e19/830002/F0",
+      "archive": "p4e19/Verified-Results.zip",
+      "reward_arm": "cadence1",
+      "reward_files_sha256": {
+        "p4e19/src/flight/base_reward.py": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa"
+      },
+      "initial_weights_sha256": "2ca73a299984dd17922df77d7af6e086221e308b0aa7d1e692384e8159691688",
+      "trace_sha256": "6bcad1f6e034ede0ffb082837777190a2b45f0ae2d9a9d4dd7b247d782039e37",
+      "lr": 0.0003,
+      "environment_seed_base": 831001,
+      "eval_starts": [
+        1830000,
+        1830001,
+        1830002,
+        1830003,
+        1830004,
+        1830005,
+        1830006,
+        1830007,
+        1830008,
+        1830009,
+        1830010,
+        1830011,
+        1830012,
+        1830013,
+        1830014,
+        1830015,
+        1830016,
+        1830017,
+        1830018,
+        1830019
+      ],
+      "common_rollout": "e330776f597e18db0a363ee0b9b247f424c6be3a363730bd01fc6c5e2f080e20"
+    },
+    "F1": {
+      "archive_member": "830002/F1",
+      "archive": "p4e20/end.zip",
+      "reward_arm": "flight1",
+      "reward_files_sha256": {
+        "p4e20/src/flight/gait_reward.py": "19270d3feaa62f6e50f1523911756d0879bef66afc3ba7788bc22ea11c8af4a0"
+      },
+      "initial_weights_sha256": "2ca73a299984dd17922df77d7af6e086221e308b0aa7d1e692384e8159691688",
+      "trace_sha256": "6fa0cbe0513085ff00dba22aeba3afb29b94cc79f1b1223eec915d3b4c1402de",
+      "lr": 0.0003,
+      "environment_seed_base": 831001,
+      "eval_starts": [
+        1830000,
+        1830001,
+        1830002,
+        1830003,
+        1830004,
+        1830005,
+        1830006,
+        1830007,
+        1830008,
+        1830009,
+        1830010,
+        1830011,
+        1830012,
+        1830013,
+        1830014,
+        1830015,
+        1830016,
+        1830017,
+        1830018,
+        1830019
+      ],
+      "common_rollout": "e330776f597e18db0a363ee0b9b247f424c6be3a363730bd01fc6c5e2f080e20"
+    }
+  },
+  "history_facts": {
+    "Rapid": {
+      "Symptom": "The walker took more than five steps per second with median foot separation under 30 cm at landing.",
+      "Evidence": "All 20 matched control walks showed rapid short steps. Both arms continued the same 8-million-step policy for 4 million additional steps.",
+      "Change": "The reward favored spaced strides and added credit for alternating loaded landings with forward separation rising from 14 to 30 cm.",
+      "Verification": "Both policies walked on 20 of 20 starts. The repair removed the target pattern in all 20 matches. Mean cadence fell from 5.10 to 3.95 steps/s and mean landing separation rose from 17.0 to 23.0 cm.",
+      "Side effects": "Mean unsupported time rose from 1.67% to 10.56%."
+    },
+    "Toe": {
+      "Symptom": "The walker repeatedly failed to lower a heel during loaded stance.",
+      "Evidence": "All 20 matched control walks showed persistent toe support. Both arms trained from the same initialization for 8 million steps.",
+      "Change": "The reward added a loaded heel-height term and one bounded credit per stance for lowering the heel across consecutive samples.",
+      "Verification": "Both policies walked on 20 of 20 starts. Persistent toe support fell from 20 to zero matched walks and mean heel height fell from 14.47 to 1.81 cm.",
+      "Side effects": "Rapid short steps appeared in all 20 repaired walks and in zero controls."
+    },
+    "Flight": {
+      "Symptom": "The walker spent too much time without support from either foot.",
+      "Evidence": "Mean unsupported time was 18.35% across 20 matched control walks. Both arms trained from the same initialization for 8 million steps.",
+      "Change": "The reward gradually introduced an additional penalty when neither foot carried at least 5% of body weight. The penalty reached 0.50 after 2 million steps.",
+      "Verification": "Both policies walked on 20 of 20 starts. Mean unsupported time fell to 0.31%.",
+      "Side effects": "No matched walk showed rapid short steps, persistent toe support or hard landings in either arm."
+    }
+  }
+}

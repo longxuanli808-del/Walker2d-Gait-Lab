@@ -1,0 +1,9 @@
+{
+  "orders": 2,
+  "steps_per_order": 1000,
+  "obs": 18,
+  "native_state_reward_and_done_match": true,
+  "model_fitted": false,
+  "action_archive_sha256": "9b813574ce75214c1b47523193d1b3fe773e4c33f33963ac403d26e9815564aa",
+  "adapter_sha256": "a6ce9ce60da1a904b3b977b46cbf60e87bd971dde94e0bcefe5a54f760271b29"
+}

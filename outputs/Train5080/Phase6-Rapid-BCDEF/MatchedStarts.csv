@@ -1,0 +1,41 @@
+Start,Order,Panel,B,C,D,E,F
+65010000,slow first,Original,Pass,Pass,Pass,Pass,Pass
+65010000,fast first,Swapped,Pass,Low gap,Pass,Pass,Low gap
+65010001,fast first,Original,Pass,Low gap,Low gap,Pass,Low gap
+65010001,slow first,Swapped,Pass,Pass,Pass,Pass,Pass
+65010002,slow first,Original,Pass,Pass,Low gap,Pass,Pass
+65010002,fast first,Swapped,High MAE,Low gap,Low gap,Pass,Low gap
+65010003,fast first,Original,High MAE,Pass,High MAE,Pass,Low gap
+65010003,slow first,Swapped,High MAE,Pass,High MAE,Pass,Pass
+65010004,slow first,Original,Pass,Pass,Pass,Pass,Pass
+65010004,fast first,Swapped,High MAE,Low gap,Low gap,Pass,Low gap
+65010005,fast first,Original,High MAE,Low gap,Pass,Pass,Low gap
+65010005,slow first,Swapped,High MAE,Pass,Pass,Pass,Pass
+65010006,slow first,Original,Pass,Pass,High MAE,Fall,Pass
+65010006,fast first,Swapped,Pass,Low gap,Low gap,Pass,Low gap
+65010007,fast first,Original,Pass,Low gap,Low gap,Pass,Low gap
+65010007,slow first,Swapped,High MAE + Low gap,Pass,Pass,Pass,Low gap
+65010008,slow first,Original,Pass,Pass,Pass,Pass,Pass
+65010008,fast first,Swapped,High MAE,Low gap,Low gap,Pass,Pass
+65010009,fast first,Original,Pass,Low gap,Pass,Pass,Low gap
+65010009,slow first,Swapped,Pass,Pass,Low gap,Pass,Low gap
+65010010,slow first,Original,High MAE,Pass,Pass,Pass,Pass
+65010010,fast first,Swapped,Pass,Low gap,Low gap,Pass,Low gap
+65010011,fast first,Original,High MAE,Low gap,Low gap,Pass,Low gap
+65010011,slow first,Swapped,High MAE,Pass,Pass,Pass,Pass
+65010012,slow first,Original,Pass,Pass,Pass,Pass,Pass
+65010012,fast first,Swapped,Pass,Pass,Low gap,Pass,Low gap
+65010013,fast first,Original,High MAE,Low gap,Pass,Pass,Low gap
+65010013,slow first,Swapped,High MAE,Pass,Pass,Pass,Pass
+65010014,slow first,Original,Pass,Pass,Low gap,Pass,Pass
+65010014,fast first,Swapped,Pass,Low gap,Low gap,Pass,Low gap
+65010015,fast first,Original,Pass,Low gap,Low gap,Pass,Pass
+65010015,slow first,Swapped,Pass,Pass,High MAE,Pass,Pass
+65010016,slow first,Original,High MAE,Pass,Pass,Pass,Low gap
+65010016,fast first,Swapped,High MAE,Pass,Low gap,Pass,Pass
+65010017,fast first,Original,Pass,Low gap,High MAE,Pass,Low gap
+65010017,slow first,Swapped,High MAE,Pass,Pass,Pass,Pass
+65010018,slow first,Original,Pass,Pass,Fall,Pass,Low gap
+65010018,fast first,Swapped,Pass,Low gap,Fall,Pass,Low gap
+65010019,fast first,Original,Pass,Pass,Pass,Pass,Low gap
+65010019,slow first,Swapped,Pass,Pass,Pass,Pass,Low gap

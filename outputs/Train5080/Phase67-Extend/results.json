@@ -1,0 +1,189 @@
+{
+  "status": "done",
+  "start": "2026-12-17T20:28:00+00:00",
+  "pid": 35404,
+  "manifest": "9e7c0694651d0f74ad234ca8112bf623cfa8df8afae561f790f540c4f67f9011",
+  "parallelism": 3,
+  "tracks": {
+    "Rapid": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "passed_arms": [],
+        "feedback_sha256": "fb4e532270078d29a0a6ffed47248e233d1219c147f72169400221b6046cab19",
+        "pilot": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+        "assessment_steps": 6000000,
+        "assessments": {
+          "Control": {
+            "2000000": "9f14087bdf3089857d92dfb335590ccec34b4c3c8c24e2c5df8bae6abd716860",
+            "4000000": "cebc6333b4fd1be9425787d3f63f2493fb1a2c94bb960bcabf68b277062d4d19",
+            "6000000": "8b2771ddd2a278f3dc5f43b8f24428b1b88cec832cac69127fd0bcab7ee26638"
+          },
+          "Variant": {
+            "2000000": "4caf3ac766900e315e8ff6c404e04b35d6a8ca101b95ece49787be5079a9f619",
+            "4000000": "d0db332ea5fb3b6e9cf7d2a205384e1485707705acb7c34a1efda02647da79d8",
+            "6000000": "4047c85bf5eb068431981be94ff96a645df37f8f9ffe981b54d10635c65e31d5"
+          }
+        },
+        "probes": {
+          "Control": "8b2771ddd2a278f3dc5f43b8f24428b1b88cec832cac69127fd0bcab7ee26638",
+          "Variant": "4047c85bf5eb068431981be94ff96a645df37f8f9ffe981b54d10635c65e31d5"
+        }
+      },
+      "ended": "2026-12-17T20:41:44+00:00"
+    },
+    "Toe": {
+      "status": "done",
+      "message": "Phase 7 scored.",
+      "gate": {
+        "eligible": true,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "preserve": true,
+          "parity": true,
+          "respond": true
+        },
+        "reason": "",
+        "passed_arms": [
+          "Variant"
+        ],
+        "feedback_sha256": "f86f1d1fc24568b792a04bb28e4d0f62af9d10da4fa6bbdbc1a0c547b83b30c1",
+        "pilot": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+        "assessment_steps": 6000000,
+        "assessments": {
+          "Control": {
+            "2000000": "0842cfd1cd2c4f845b2da7c3de9b59e6f80cabd00a97278d517ef18de8f10f3d",
+            "4000000": "187fd3def467075feb328ee054bf5df81af775decdb4bec18c79edfde5c7b9ec",
+            "6000000": "8b03be72f475fb89acda5131234823b0325723a6ae2d6498f119d5ef10c999b7"
+          },
+          "Variant": {
+            "2000000": "7892f0f38ab92975e2837d89b65f14d68fda1407b5474dcb69378309e3c697de",
+            "4000000": "08d65099e4d821d786d0d8bc3877e9f6c1976137525ea6b0c4ffbf9037ebc2e2",
+            "6000000": "f3efaaba30c409308d6131dcbf2fa6c7c04e5adff7fcdeaff7db1dc8b2a88efd"
+          }
+        },
+        "probes": {
+          "Control": "8b03be72f475fb89acda5131234823b0325723a6ae2d6498f119d5ef10c999b7",
+          "Variant": "f3efaaba30c409308d6131dcbf2fa6c7c04e5adff7fcdeaff7db1dc8b2a88efd"
+        }
+      },
+      "eligible_at": "2026-12-17T20:42:22+00:00",
+      "ended": "2026-12-17T21:26:12+00:00"
+    }
+  },
+  "jobs": {
+    "16dd11123d05e2e104edff6f": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "b910b31f7d857b53b8369ca1": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "ffbf0b1bd90aa387487a968f": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "aba8087c40631fe5197927f9": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "1332f615962d92d1f75bad6e": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "done",
+      "pid": 20888,
+      "started": "2026-12-17T20:43:27+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "steps": 10000000,
+      "ended": "2026-12-17T21:06:12+00:00"
+    },
+    "4eac2417aa1c01860f86b1f2": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "done",
+      "pid": 2832,
+      "started": "2026-12-17T20:43:27+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "steps": 10000000,
+      "ended": "2026-12-17T21:06:10+00:00"
+    },
+    "d5d81276aed31b8d1664cf88": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "done",
+      "pid": 33420,
+      "started": "2026-12-17T20:43:27+00:00",
+      "walking": 20,
+      "maintained": 20,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "steps": 10000000,
+      "ended": "2026-12-17T21:06:12+00:00"
+    },
+    "f57d7e37cd8c91a0c24b9646": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "done",
+      "pid": 29720,
+      "started": "2026-12-17T21:06:10+00:00",
+      "walking": 13,
+      "maintained": 13,
+      "tracking": 0,
+      "joint": 0,
+      "symptom_n": 0,
+      "unscored": 0,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "first_rollout": "b7f6befa1f559f847d53fedcdd30b1b6fc98c2579f7ba10a12b9804c082235d9",
+      "steps": 10000000,
+      "ended": "2026-12-17T21:26:12+00:00"
+    }
+  },
+  "available_slots_after_reservations": 3,
+  "updated": "2026-12-17T21:26:12+00:00",
+  "ended": "2026-12-17T21:26:12+00:00"
+}

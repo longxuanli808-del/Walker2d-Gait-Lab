@@ -1,0 +1,29 @@
+{
+  "manifest": "9e7c0694651d0f74ad234ca8112bf623cfa8df8afae561f790f540c4f67f9011",
+  "slots": {
+    "16dd11123d05e2e104edff6f": "Rapid",
+    "b910b31f7d857b53b8369ca1": "Rapid",
+    "ffbf0b1bd90aa387487a968f": "Rapid",
+    "aba8087c40631fe5197927f9": "Rapid",
+    "1332f615962d92d1f75bad6e": "Toe",
+    "4eac2417aa1c01860f86b1f2": "Toe",
+    "d5d81276aed31b8d1664cf88": "Toe",
+    "f57d7e37cd8c91a0c24b9646": "Toe"
+  },
+  "assignments": {
+    "Rapid": {
+      "U": "aba8087c40631fe5197927f9",
+      "C": "b910b31f7d857b53b8369ca1",
+      "H": "16dd11123d05e2e104edff6f",
+      "F": "ffbf0b1bd90aa387487a968f"
+    },
+    "Toe": {
+      "U": "4eac2417aa1c01860f86b1f2",
+      "C": "d5d81276aed31b8d1664cf88",
+      "H": "f57d7e37cd8c91a0c24b9646",
+      "F": "1332f615962d92d1f75bad6e"
+    }
+  },
+  "pilot": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "at": "2026-12-17T20:28:00+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "cases": {
+    "Toe": {
+      "record": "A",
+      "matched": 20,
+      "exceptions": [],
+      "passed": true,
+      "automated": true
+    },
+    "Flight": {
+      "record": "B",
+      "matched": 20,
+      "exceptions": [],
+      "passed": true,
+      "automated": true
+    },
+    "Rapid": {
+      "record": "C",
+      "matched": 19,
+      "exceptions": [
+        {
+          "trial": "2x",
+          "start": 51010005,
+          "arm": "R3",
+          "retained": true,
+          "reason": "Confirmed early failure also excluded by existing matched-walk detector."
+        }
+      ],
+      "passed": true,
+      "automated": true
+    }
+  },
+  "reviewer": "Independent blinded AI review of pose strips and contacts using full raw trajectories. No independent human sign-off.",
+  "hashes": {
+    "assessment.json": "a0a889303de82fb9846d329f48aa23871a278cfc0bee103509d664ddce9ea0fa",
+    "hashes.json": "7b48efd7b1271ca10896ab4ff6414b35ef19dfb40d3a22df42b8b7e330b71729"
+  },
+  "mapping_sha256": "a45df6ef9fb9f1fa1ba981bce028bf2c4944445d9844729858df5902e15171bf"
+}

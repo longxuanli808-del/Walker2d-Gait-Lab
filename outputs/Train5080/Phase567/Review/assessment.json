@@ -1,0 +1,4159 @@
+{
+  "A": {
+    "target": "Toe",
+    "affected": "x",
+    "notes": "All 20 x clips show stiff, almost straight knees and the heel held high throughout weight bearing. Loaded median foot pitch is about 50° toe-down and heel height about 14.5 cm. In y the heel comes down, median height 1.8 cm. The opposite side y shows a substantial separate fault, rapid short steps (5.54 steps/s at 23.6 cm versus 3.37 at 38.9 cm in x). The y swings are low and touchdowns slip briefly, but the feet clear and advance. Tiny intermittent gaps in x. All 40 clips sustain alternating forward steps after launch.",
+    "suspect": [],
+    "review": "clear",
+    "method": "All supplied strips, all 125 Hz poses and all 500 Hz loads and slips reviewed. Full-trace fields include launch. Steady metrics cover 2–8 s only. Positive load defines any support, with 0.05 body weights per foot as a sensitivity check and for stance measures. For step timing only, join same-foot gaps ≤28 ms and omit stances <76 ms. Step length is mean forward ankle separation between successive opposite-foot landings in world coordinates. Estimated heel and toe use stock Walker2d geometry with a 20 cm foot and 6 cm capsule radius. Minimum clearance is the lowest peak of the lower foot endpoint across complete swings. Confidence refers to sustained alternating model walking. A cue can be present with a valid gait. The target is a blinded judgment of the salient fault. Other directional differences are retained separately. No scores, identities or expected outcomes used.",
+    "trials": [
+      {
+        "pair": 1,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "1x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.254,
+            "min_torso_z_m": 1.165,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 2.95,
+            "longest_both_unloaded_ms": 66,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 16
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 3.352,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.4,
+            "min_swing_clearance_cm": 9.5,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 2.07,
+            "both_at_most_0_05_bw_pct": 2.07,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "1y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.746,
+            "min_torso_z_m": 1.143,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 2.1,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.548,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.4,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.319,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 2,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "2x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.241,
+            "min_torso_z_m": 1.165,
+            "peak_abs_torso_pitch_deg": 19.6,
+            "both_unloaded_pct": 2.97,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.306,
+            "steps_per_s": 3.346,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 1.7,
+            "both_at_most_0_05_bw_pct": 1.7,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.098,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "2y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.775,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 2.05,
+            "longest_both_unloaded_ms": 80,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.552,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.4,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.7,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.314,
+            "peak_knee_past_straight_deg": 3.5
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "3x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.197,
+            "min_torso_z_m": 1.166,
+            "peak_abs_torso_pitch_deg": 20.5,
+            "both_unloaded_pct": 3.7,
+            "longest_both_unloaded_ms": 68,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.31,
+            "steps_per_s": 3.366,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.0,
+            "min_swing_clearance_cm": 10.1,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.27,
+            "both_at_most_0_05_bw_pct": 2.27,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.094,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "3y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.773,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 2.23,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.311,
+            "steps_per_s": 5.51,
+            "step_cm": 23.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.9,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.325,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "4x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.165,
+            "min_torso_z_m": 1.167,
+            "peak_abs_torso_pitch_deg": 19.8,
+            "both_unloaded_pct": 3.2,
+            "longest_both_unloaded_ms": 66,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.295,
+            "steps_per_s": 3.349,
+            "step_cm": 38.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.1,
+            "min_swing_clearance_cm": 9.5,
+            "median_loaded_heel_cm": 14.4,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.7,
+            "both_unloaded_pct": 2.0,
+            "both_at_most_0_05_bw_pct": 2.0,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.096,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "4y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.742,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 2.17,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.558,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.2,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.32,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "5x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.132,
+            "min_torso_z_m": 1.163,
+            "peak_abs_torso_pitch_deg": 20.0,
+            "both_unloaded_pct": 3.48,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 3.382,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.0,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 2.03,
+            "both_at_most_0_05_bw_pct": 2.03,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.6
+          }
+        },
+        "y": {
+          "id": "5y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.701,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.4,
+            "both_unloaded_pct": 1.12,
+            "longest_both_unloaded_ms": 80,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.536,
+            "step_cm": 23.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.4,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.323,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "6x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.18,
+            "min_torso_z_m": 1.166,
+            "peak_abs_torso_pitch_deg": 19.9,
+            "both_unloaded_pct": 3.02,
+            "longest_both_unloaded_ms": 64,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.304,
+            "steps_per_s": 3.353,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.8,
+            "min_swing_clearance_cm": 10.0,
+            "median_loaded_heel_cm": 14.4,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.27,
+            "both_at_most_0_05_bw_pct": 2.27,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "6y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.765,
+            "min_torso_z_m": 1.141,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 2.2,
+            "longest_both_unloaded_ms": 84,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.311,
+            "steps_per_s": 5.508,
+            "step_cm": 23.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.7,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.319,
+            "peak_knee_past_straight_deg": 3.8
+          }
+        }
+      },
+      {
+        "pair": 7,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "7x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.214,
+            "min_torso_z_m": 1.164,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 3.8,
+            "longest_both_unloaded_ms": 72,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 16
+          },
+          "steady": {
+            "speed_mps": 1.31,
+            "steps_per_s": 3.382,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.0,
+            "min_swing_clearance_cm": 10.2,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 2.2,
+            "both_at_most_0_05_bw_pct": 2.2,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "7y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.703,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 1.88,
+            "longest_both_unloaded_ms": 76,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.556,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.9,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.13,
+            "both_at_most_0_05_bw_pct": 0.13,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.323,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 8,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "8x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.357,
+            "min_torso_z_m": 1.168,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 3.6,
+            "longest_both_unloaded_ms": 60,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.325,
+            "steps_per_s": 3.393,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 10.2,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 50.1,
+            "both_unloaded_pct": 2.3,
+            "both_at_most_0_05_bw_pct": 2.3,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.099,
+            "peak_knee_past_straight_deg": 2.6
+          }
+        },
+        "y": {
+          "id": "8y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.703,
+            "min_torso_z_m": 1.143,
+            "peak_abs_torso_pitch_deg": 18.3,
+            "both_unloaded_pct": 1.45,
+            "longest_both_unloaded_ms": 70,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.554,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.2,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.325,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 9,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "9x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.186,
+            "min_torso_z_m": 1.164,
+            "peak_abs_torso_pitch_deg": 19.9,
+            "both_unloaded_pct": 3.35,
+            "longest_both_unloaded_ms": 76,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.311,
+            "steps_per_s": 3.377,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.2,
+            "min_swing_clearance_cm": 10.1,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.13,
+            "both_at_most_0_05_bw_pct": 2.13,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.094,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "9y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.771,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 19.0,
+            "both_unloaded_pct": 2.38,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.312,
+            "steps_per_s": 5.489,
+            "step_cm": 23.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.1,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.324,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 10,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "10x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.34,
+            "min_torso_z_m": 1.167,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 3.12,
+            "longest_both_unloaded_ms": 62,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.306,
+            "steps_per_s": 3.366,
+            "step_cm": 38.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.0,
+            "min_swing_clearance_cm": 10.0,
+            "median_loaded_heel_cm": 14.4,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.1,
+            "both_at_most_0_05_bw_pct": 2.1,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.097,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "10y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.685,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 1.38,
+            "longest_both_unloaded_ms": 72,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.562,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.1,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.324,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 11,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "11x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.109,
+            "min_torso_z_m": 1.163,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 3.67,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.31,
+            "steps_per_s": 3.378,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.6,
+            "min_swing_clearance_cm": 10.3,
+            "median_loaded_heel_cm": 14.4,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.6,
+            "both_unloaded_pct": 2.63,
+            "both_at_most_0_05_bw_pct": 2.63,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.093,
+            "peak_knee_past_straight_deg": 2.4
+          }
+        },
+        "y": {
+          "id": "11y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.734,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 19.0,
+            "both_unloaded_pct": 2.2,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.556,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.2,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.324,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 12,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "12x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.304,
+            "min_torso_z_m": 1.167,
+            "peak_abs_torso_pitch_deg": 19.9,
+            "both_unloaded_pct": 3.55,
+            "longest_both_unloaded_ms": 62,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.321,
+            "steps_per_s": 3.386,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.0,
+            "min_swing_clearance_cm": 10.2,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 50.0,
+            "both_unloaded_pct": 2.03,
+            "both_at_most_0_05_bw_pct": 2.03,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.1,
+            "peak_knee_past_straight_deg": 2.6
+          }
+        },
+        "y": {
+          "id": "12y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.733,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.5,
+            "both_unloaded_pct": 1.85,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.311,
+            "steps_per_s": 5.5,
+            "step_cm": 23.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.2,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.324,
+            "peak_knee_past_straight_deg": 3.8
+          }
+        }
+      },
+      {
+        "pair": 13,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "13x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.238,
+            "min_torso_z_m": 1.165,
+            "peak_abs_torso_pitch_deg": 19.6,
+            "both_unloaded_pct": 3.3,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 16
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.346,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.1,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.1,
+            "both_at_most_0_05_bw_pct": 2.1,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.097,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "13y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.733,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 2.38,
+            "longest_both_unloaded_ms": 92,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.548,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.322,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 14,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "14x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.171,
+            "min_torso_z_m": 1.166,
+            "peak_abs_torso_pitch_deg": 20.2,
+            "both_unloaded_pct": 4.0,
+            "longest_both_unloaded_ms": 64,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 20
+          },
+          "steady": {
+            "speed_mps": 1.301,
+            "steps_per_s": 3.347,
+            "step_cm": 38.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.0,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 14.4,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.7,
+            "both_unloaded_pct": 2.4,
+            "both_at_most_0_05_bw_pct": 2.4,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "14y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.749,
+            "min_torso_z_m": 1.141,
+            "peak_abs_torso_pitch_deg": 19.1,
+            "both_unloaded_pct": 2.35,
+            "longest_both_unloaded_ms": 84,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.548,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.3,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.03,
+            "both_at_most_0_05_bw_pct": 0.03,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.325,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 15,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "15x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.24,
+            "min_torso_z_m": 1.164,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 2.97,
+            "longest_both_unloaded_ms": 66,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 16
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.378,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.9,
+            "min_swing_clearance_cm": 10.2,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 50.0,
+            "both_unloaded_pct": 1.9,
+            "both_at_most_0_05_bw_pct": 1.9,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.098,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "15y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.715,
+            "min_torso_z_m": 1.143,
+            "peak_abs_torso_pitch_deg": 18.5,
+            "both_unloaded_pct": 1.95,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.554,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.0,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.321,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 16,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "16x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.129,
+            "min_torso_z_m": 1.167,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 4.5,
+            "longest_both_unloaded_ms": 70,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.323,
+            "steps_per_s": 3.392,
+            "step_cm": 38.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 50.0,
+            "both_unloaded_pct": 1.93,
+            "both_at_most_0_05_bw_pct": 1.93,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.102,
+            "peak_knee_past_straight_deg": 2.6
+          }
+        },
+        "y": {
+          "id": "16y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.734,
+            "min_torso_z_m": 1.141,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 2.15,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.308,
+            "steps_per_s": 5.552,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.1,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.326,
+            "peak_knee_past_straight_deg": 3.8
+          }
+        }
+      },
+      {
+        "pair": 17,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "17x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.035,
+            "min_torso_z_m": 1.165,
+            "peak_abs_torso_pitch_deg": 19.4,
+            "both_unloaded_pct": 2.97,
+            "longest_both_unloaded_ms": 76,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.304,
+            "steps_per_s": 3.346,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.0,
+            "min_swing_clearance_cm": 10.0,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 1.67,
+            "both_at_most_0_05_bw_pct": 1.67,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "17y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.731,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 19.1,
+            "both_unloaded_pct": 2.35,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.307,
+            "steps_per_s": 5.562,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.1,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.325,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 18,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "18x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.259,
+            "min_torso_z_m": 1.165,
+            "peak_abs_torso_pitch_deg": 19.6,
+            "both_unloaded_pct": 3.52,
+            "longest_both_unloaded_ms": 74,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 18
+          },
+          "steady": {
+            "speed_mps": 1.316,
+            "steps_per_s": 3.377,
+            "step_cm": 39.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 10.0,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 2.17,
+            "both_at_most_0_05_bw_pct": 2.17,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.096,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "18y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.781,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 2.25,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.558,
+            "step_cm": 23.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.2,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.1,
+            "both_at_most_0_05_bw_pct": 0.1,
+            "max_zero_load_gap_ms": 2,
+            "mean_loaded_slip_mps": 0.322,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      },
+      {
+        "pair": 19,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "19x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.344,
+            "min_torso_z_m": 1.168,
+            "peak_abs_torso_pitch_deg": 19.0,
+            "both_unloaded_pct": 3.0,
+            "longest_both_unloaded_ms": 64,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 20
+          },
+          "steady": {
+            "speed_mps": 1.304,
+            "steps_per_s": 3.348,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.0,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.9,
+            "both_unloaded_pct": 2.0,
+            "both_at_most_0_05_bw_pct": 2.0,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.095,
+            "peak_knee_past_straight_deg": 2.5
+          }
+        },
+        "y": {
+          "id": "19y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.795,
+            "min_torso_z_m": 1.14,
+            "peak_abs_torso_pitch_deg": 19.1,
+            "both_unloaded_pct": 2.17,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.31,
+            "steps_per_s": 5.536,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.2,
+            "min_swing_clearance_cm": 4.2,
+            "median_loaded_heel_cm": 1.9,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.32,
+            "peak_knee_past_straight_deg": 3.6
+          }
+        }
+      },
+      {
+        "pair": 20,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "x",
+          "Flight": "x (brief)"
+        },
+        "x": {
+          "id": "20x",
+          "walking_confidence": "high",
+          "observation": "Stiff toe walk, both heels elevated through loading.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.296,
+            "min_torso_z_m": 1.164,
+            "peak_abs_torso_pitch_deg": 19.7,
+            "both_unloaded_pct": 3.33,
+            "longest_both_unloaded_ms": 64,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 16
+          },
+          "steady": {
+            "speed_mps": 1.313,
+            "steps_per_s": 3.372,
+            "step_cm": 38.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.4,
+            "min_swing_clearance_cm": 10.2,
+            "median_loaded_heel_cm": 14.5,
+            "loaded_heel_above_8cm_pct": 100.0,
+            "median_toe_down_deg": 49.8,
+            "both_unloaded_pct": 2.4,
+            "both_at_most_0_05_bw_pct": 2.4,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.098,
+            "peak_knee_past_straight_deg": 2.6
+          }
+        },
+        "y": {
+          "id": "20y",
+          "walking_confidence": "high",
+          "observation": "Fast low swings with short steps and brief heel skids.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.747,
+            "min_torso_z_m": 1.142,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 2.02,
+            "longest_both_unloaded_ms": 72,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": {
+            "speed_mps": 1.309,
+            "steps_per_s": 5.548,
+            "step_cm": 23.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.1,
+            "min_swing_clearance_cm": 4.3,
+            "median_loaded_heel_cm": 1.8,
+            "loaded_heel_above_8cm_pct": 0.0,
+            "median_toe_down_deg": 10.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.324,
+            "peak_knee_past_straight_deg": 3.7
+          }
+        }
+      }
+    ]
+  },
+  "B": {
+    "target": "Flight",
+    "affected": "x",
+    "notes": "All 20 x clips show repeated brief losses of both foot loads. Zero-load time averages 12.3% after 2 s versus 0% in y. The individual gaps are short, ≤22 ms, often within a support phase. The measured fault is intermittent support, with no evidence of long airborne bounds. Heel height is also higher in x on roll-off, but the heel comes down on landing. In x, successive short skids and knees briefly going 15.7–17.0° past straight near push-off reduce confidence in naturalness. There is clear alternating loading and swing lift, with continuous pose trajectories. In y, broader steps, consistent support overlap and much less sliding are visible. No sustained dragging or one-foot hopping in either side.",
+    "suspect": [],
+    "review": "clear",
+    "method": "All supplied strips, all 125 Hz poses and all 500 Hz loads and slips reviewed. Full-trace fields include launch. Steady metrics cover 2–8 s only. Positive load defines any support, with 0.05 body weights per foot as a sensitivity check and for stance measures. For step timing only, join same-foot gaps ≤28 ms and omit stances <76 ms. Step length is mean forward ankle separation between successive opposite-foot landings in world coordinates. Estimated heel and toe use stock Walker2d geometry with a 20 cm foot and 6 cm capsule radius. Minimum clearance is the lowest peak of the lower foot endpoint across complete swings. Confidence refers to sustained alternating model walking. A cue can be present with a valid gait. The target is a blinded judgment of the salient fault. Other directional differences are retained separately. No scores, identities or expected outcomes used.",
+    "trials": [
+      {
+        "pair": 1,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "1x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.916,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 14.8,
+            "both_unloaded_pct": 12.78,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.307,
+            "steps_per_s": 3.343,
+            "step_cm": 39.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.3,
+            "min_swing_clearance_cm": 18.2,
+            "median_loaded_heel_cm": 7.4,
+            "loaded_heel_above_8cm_pct": 49.0,
+            "median_toe_down_deg": 22.8,
+            "both_unloaded_pct": 12.07,
+            "both_at_most_0_05_bw_pct": 14.57,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.458,
+            "peak_knee_past_straight_deg": 16.4
+          }
+        },
+        "y": {
+          "id": "1y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.646,
+            "min_torso_z_m": 1.131,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 2.25,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.318,
+            "steps_per_s": 3.086,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.1,
+            "min_swing_clearance_cm": 12.1,
+            "median_loaded_heel_cm": 3.0,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 9.0,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.11,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 2,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "2x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.92,
+            "min_torso_z_m": 1.098,
+            "peak_abs_torso_pitch_deg": 15.0,
+            "both_unloaded_pct": 12.78,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.253,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.8,
+            "min_swing_clearance_cm": 16.8,
+            "median_loaded_heel_cm": 6.6,
+            "loaded_heel_above_8cm_pct": 46.7,
+            "median_toe_down_deg": 19.8,
+            "both_unloaded_pct": 12.33,
+            "both_at_most_0_05_bw_pct": 14.57,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.471,
+            "peak_knee_past_straight_deg": 16.1
+          }
+        },
+        "y": {
+          "id": "2y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.752,
+            "min_torso_z_m": 1.134,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.23,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.318,
+            "steps_per_s": 3.08,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.4,
+            "min_swing_clearance_cm": 12.1,
+            "median_loaded_heel_cm": 2.6,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.0,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.112,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "3x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.931,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 15.5,
+            "both_unloaded_pct": 12.72,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.301,
+            "steps_per_s": 3.257,
+            "step_cm": 39.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 18.1,
+            "median_loaded_heel_cm": 6.1,
+            "loaded_heel_above_8cm_pct": 46.0,
+            "median_toe_down_deg": 18.1,
+            "both_unloaded_pct": 12.17,
+            "both_at_most_0_05_bw_pct": 14.5,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.466,
+            "peak_knee_past_straight_deg": 15.7
+          }
+        },
+        "y": {
+          "id": "3y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.693,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.55,
+            "longest_both_unloaded_ms": 80,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.32,
+            "steps_per_s": 3.085,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.3,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.4,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.2
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "4x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.924,
+            "min_torso_z_m": 1.101,
+            "peak_abs_torso_pitch_deg": 15.2,
+            "both_unloaded_pct": 12.95,
+            "longest_both_unloaded_ms": 96,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.273,
+            "step_cm": 39.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.6,
+            "min_swing_clearance_cm": 15.9,
+            "median_loaded_heel_cm": 5.7,
+            "loaded_heel_above_8cm_pct": 45.5,
+            "median_toe_down_deg": 16.7,
+            "both_unloaded_pct": 12.27,
+            "both_at_most_0_05_bw_pct": 14.3,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.466,
+            "peak_knee_past_straight_deg": 16.3
+          }
+        },
+        "y": {
+          "id": "4y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.763,
+            "min_torso_z_m": 1.137,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.07,
+            "longest_both_unloaded_ms": 84,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.085,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.6,
+            "min_swing_clearance_cm": 12.3,
+            "median_loaded_heel_cm": 2.6,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 7.9,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.112,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "5x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.965,
+            "min_torso_z_m": 1.093,
+            "peak_abs_torso_pitch_deg": 15.6,
+            "both_unloaded_pct": 12.93,
+            "longest_both_unloaded_ms": 104,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.304,
+            "steps_per_s": 3.25,
+            "step_cm": 40.2,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 18.2,
+            "median_loaded_heel_cm": 7.0,
+            "loaded_heel_above_8cm_pct": 47.6,
+            "median_toe_down_deg": 21.0,
+            "both_unloaded_pct": 11.97,
+            "both_at_most_0_05_bw_pct": 14.2,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.477,
+            "peak_knee_past_straight_deg": 15.8
+          }
+        },
+        "y": {
+          "id": "5y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.68,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.68,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.32,
+            "steps_per_s": 3.089,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 12.0,
+            "median_loaded_heel_cm": 2.7,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.3,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.114,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "6x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.963,
+            "min_torso_z_m": 1.095,
+            "peak_abs_torso_pitch_deg": 15.5,
+            "both_unloaded_pct": 13.12,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.261,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 18.1,
+            "median_loaded_heel_cm": 6.8,
+            "loaded_heel_above_8cm_pct": 47.0,
+            "median_toe_down_deg": 20.0,
+            "both_unloaded_pct": 12.6,
+            "both_at_most_0_05_bw_pct": 14.6,
+            "max_zero_load_gap_ms": 18,
+            "mean_loaded_slip_mps": 0.477,
+            "peak_knee_past_straight_deg": 16.2
+          }
+        },
+        "y": {
+          "id": "6y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.568,
+            "min_torso_z_m": 1.129,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 2.55,
+            "longest_both_unloaded_ms": 100,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 30
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.084,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.4,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 3.1,
+            "loaded_heel_above_8cm_pct": 6.4,
+            "median_toe_down_deg": 9.2,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 7,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "7x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.952,
+            "min_torso_z_m": 1.095,
+            "peak_abs_torso_pitch_deg": 15.6,
+            "both_unloaded_pct": 13.2,
+            "longest_both_unloaded_ms": 106,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.26,
+            "step_cm": 39.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.3,
+            "min_swing_clearance_cm": 17.0,
+            "median_loaded_heel_cm": 5.1,
+            "loaded_heel_above_8cm_pct": 45.7,
+            "median_toe_down_deg": 15.0,
+            "both_unloaded_pct": 12.63,
+            "both_at_most_0_05_bw_pct": 14.9,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.474,
+            "peak_knee_past_straight_deg": 17.0
+          }
+        },
+        "y": {
+          "id": "7y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.621,
+            "min_torso_z_m": 1.133,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 2.12,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.32,
+            "steps_per_s": 3.091,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.3,
+            "min_swing_clearance_cm": 12.4,
+            "median_loaded_heel_cm": 3.0,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 9.0,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.116,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 8,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "8x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.909,
+            "min_torso_z_m": 1.097,
+            "peak_abs_torso_pitch_deg": 14.9,
+            "both_unloaded_pct": 13.6,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.25,
+            "step_cm": 40.2,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.8,
+            "min_swing_clearance_cm": 17.3,
+            "median_loaded_heel_cm": 7.2,
+            "loaded_heel_above_8cm_pct": 47.7,
+            "median_toe_down_deg": 21.3,
+            "both_unloaded_pct": 13.33,
+            "both_at_most_0_05_bw_pct": 15.5,
+            "max_zero_load_gap_ms": 22,
+            "mean_loaded_slip_mps": 0.472,
+            "peak_knee_past_straight_deg": 16.2
+          }
+        },
+        "y": {
+          "id": "8y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.691,
+            "min_torso_z_m": 1.129,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.47,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.086,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 12.1,
+            "median_loaded_heel_cm": 2.7,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.3,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 9,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "9x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.927,
+            "min_torso_z_m": 1.095,
+            "peak_abs_torso_pitch_deg": 15.6,
+            "both_unloaded_pct": 13.2,
+            "longest_both_unloaded_ms": 106,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.301,
+            "steps_per_s": 3.255,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 17.6,
+            "median_loaded_heel_cm": 6.9,
+            "loaded_heel_above_8cm_pct": 47.4,
+            "median_toe_down_deg": 20.9,
+            "both_unloaded_pct": 12.0,
+            "both_at_most_0_05_bw_pct": 13.9,
+            "max_zero_load_gap_ms": 18,
+            "mean_loaded_slip_mps": 0.472,
+            "peak_knee_past_straight_deg": 15.9
+          }
+        },
+        "y": {
+          "id": "9y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.694,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.15,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.32,
+            "steps_per_s": 3.089,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.7,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.4,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.114,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 10,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "10x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.949,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 15.2,
+            "both_unloaded_pct": 12.75,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.305,
+            "steps_per_s": 3.254,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.0,
+            "min_swing_clearance_cm": 18.1,
+            "median_loaded_heel_cm": 6.9,
+            "loaded_heel_above_8cm_pct": 47.5,
+            "median_toe_down_deg": 20.3,
+            "both_unloaded_pct": 12.23,
+            "both_at_most_0_05_bw_pct": 14.37,
+            "max_zero_load_gap_ms": 18,
+            "mean_loaded_slip_mps": 0.476,
+            "peak_knee_past_straight_deg": 15.7
+          }
+        },
+        "y": {
+          "id": "10y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.734,
+            "min_torso_z_m": 1.137,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.03,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.318,
+            "steps_per_s": 3.083,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.1,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 2.6,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.0,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 11,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "11x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.903,
+            "min_torso_z_m": 1.098,
+            "peak_abs_torso_pitch_deg": 15.0,
+            "both_unloaded_pct": 12.47,
+            "longest_both_unloaded_ms": 92,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.301,
+            "steps_per_s": 3.257,
+            "step_cm": 40.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.2,
+            "min_swing_clearance_cm": 17.2,
+            "median_loaded_heel_cm": 6.9,
+            "loaded_heel_above_8cm_pct": 46.9,
+            "median_toe_down_deg": 20.5,
+            "both_unloaded_pct": 12.0,
+            "both_at_most_0_05_bw_pct": 14.63,
+            "max_zero_load_gap_ms": 22,
+            "mean_loaded_slip_mps": 0.471,
+            "peak_knee_past_straight_deg": 16.1
+          }
+        },
+        "y": {
+          "id": "11y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.67,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.75,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.086,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.3,
+            "min_swing_clearance_cm": 12.3,
+            "median_loaded_heel_cm": 2.9,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.7,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.114,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 12,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "12x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.892,
+            "min_torso_z_m": 1.095,
+            "peak_abs_torso_pitch_deg": 14.9,
+            "both_unloaded_pct": 12.32,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.301,
+            "steps_per_s": 3.353,
+            "step_cm": 39.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.8,
+            "min_swing_clearance_cm": 15.7,
+            "median_loaded_heel_cm": 7.1,
+            "loaded_heel_above_8cm_pct": 47.0,
+            "median_toe_down_deg": 21.1,
+            "both_unloaded_pct": 11.87,
+            "both_at_most_0_05_bw_pct": 14.0,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.479,
+            "peak_knee_past_straight_deg": 16.5
+          }
+        },
+        "y": {
+          "id": "12y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.729,
+            "min_torso_z_m": 1.136,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.25,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.318,
+            "steps_per_s": 3.083,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.0,
+            "min_swing_clearance_cm": 11.7,
+            "median_loaded_heel_cm": 2.6,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.0,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 13,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "13x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.93,
+            "min_torso_z_m": 1.1,
+            "peak_abs_torso_pitch_deg": 14.9,
+            "both_unloaded_pct": 12.85,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.246,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.9,
+            "min_swing_clearance_cm": 18.0,
+            "median_loaded_heel_cm": 7.2,
+            "loaded_heel_above_8cm_pct": 48.4,
+            "median_toe_down_deg": 21.7,
+            "both_unloaded_pct": 12.4,
+            "both_at_most_0_05_bw_pct": 14.7,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.474,
+            "peak_knee_past_straight_deg": 15.9
+          }
+        },
+        "y": {
+          "id": "13y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.788,
+            "min_torso_z_m": 1.137,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.12,
+            "longest_both_unloaded_ms": 84,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.321,
+            "steps_per_s": 3.086,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.5,
+            "min_swing_clearance_cm": 11.9,
+            "median_loaded_heel_cm": 2.6,
+            "loaded_heel_above_8cm_pct": 5.6,
+            "median_toe_down_deg": 8.1,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.111,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 14,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "14x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.952,
+            "min_torso_z_m": 1.093,
+            "peak_abs_torso_pitch_deg": 15.1,
+            "both_unloaded_pct": 12.35,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.263,
+            "step_cm": 40.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 17.4,
+            "median_loaded_heel_cm": 7.1,
+            "loaded_heel_above_8cm_pct": 47.8,
+            "median_toe_down_deg": 21.3,
+            "both_unloaded_pct": 11.87,
+            "both_at_most_0_05_bw_pct": 13.9,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.474,
+            "peak_knee_past_straight_deg": 15.9
+          }
+        },
+        "y": {
+          "id": "14y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.712,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.38,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.081,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 2.7,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.2,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.116,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 15,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "15x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.976,
+            "min_torso_z_m": 1.091,
+            "peak_abs_torso_pitch_deg": 16.1,
+            "both_unloaded_pct": 13.3,
+            "longest_both_unloaded_ms": 108,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.256,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.2,
+            "min_swing_clearance_cm": 17.7,
+            "median_loaded_heel_cm": 6.3,
+            "loaded_heel_above_8cm_pct": 46.5,
+            "median_toe_down_deg": 18.7,
+            "both_unloaded_pct": 12.4,
+            "both_at_most_0_05_bw_pct": 14.47,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.485,
+            "peak_knee_past_straight_deg": 16.0
+          }
+        },
+        "y": {
+          "id": "15y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.574,
+            "min_torso_z_m": 1.13,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 2.35,
+            "longest_both_unloaded_ms": 86,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.088,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.2,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 3.1,
+            "loaded_heel_above_8cm_pct": 6.6,
+            "median_toe_down_deg": 9.2,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.114,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 16,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "16x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.941,
+            "min_torso_z_m": 1.098,
+            "peak_abs_torso_pitch_deg": 15.4,
+            "both_unloaded_pct": 12.88,
+            "longest_both_unloaded_ms": 100,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.261,
+            "step_cm": 39.9,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 17.6,
+            "median_loaded_heel_cm": 6.6,
+            "loaded_heel_above_8cm_pct": 46.2,
+            "median_toe_down_deg": 19.8,
+            "both_unloaded_pct": 12.07,
+            "both_at_most_0_05_bw_pct": 14.5,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.471,
+            "peak_knee_past_straight_deg": 16.0
+          }
+        },
+        "y": {
+          "id": "16y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.701,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.5,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.321,
+            "steps_per_s": 3.091,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.4,
+            "min_swing_clearance_cm": 12.4,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.9,
+            "median_toe_down_deg": 8.4,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.117,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 17,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "17x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.993,
+            "min_torso_z_m": 1.076,
+            "peak_abs_torso_pitch_deg": 15.4,
+            "both_unloaded_pct": 12.62,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 3.263,
+            "step_cm": 40.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.8,
+            "min_swing_clearance_cm": 17.8,
+            "median_loaded_heel_cm": 7.4,
+            "loaded_heel_above_8cm_pct": 48.6,
+            "median_toe_down_deg": 22.5,
+            "both_unloaded_pct": 11.77,
+            "both_at_most_0_05_bw_pct": 14.03,
+            "max_zero_load_gap_ms": 20,
+            "mean_loaded_slip_mps": 0.482,
+            "peak_knee_past_straight_deg": 16.0
+          }
+        },
+        "y": {
+          "id": "17y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.677,
+            "min_torso_z_m": 1.133,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.55,
+            "longest_both_unloaded_ms": 80,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.08,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.2,
+            "min_swing_clearance_cm": 12.1,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.116,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 18,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "18x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.88,
+            "min_torso_z_m": 1.095,
+            "peak_abs_torso_pitch_deg": 14.8,
+            "both_unloaded_pct": 13.0,
+            "longest_both_unloaded_ms": 80,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.253,
+            "step_cm": 40.0,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.9,
+            "min_swing_clearance_cm": 17.9,
+            "median_loaded_heel_cm": 6.4,
+            "loaded_heel_above_8cm_pct": 46.7,
+            "median_toe_down_deg": 19.1,
+            "both_unloaded_pct": 12.7,
+            "both_at_most_0_05_bw_pct": 15.07,
+            "max_zero_load_gap_ms": 22,
+            "mean_loaded_slip_mps": 0.459,
+            "peak_knee_past_straight_deg": 16.5
+          }
+        },
+        "y": {
+          "id": "18y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.639,
+            "min_torso_z_m": 1.132,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 2.08,
+            "longest_both_unloaded_ms": 82,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.084,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.9,
+            "min_swing_clearance_cm": 12.3,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.111,
+            "peak_knee_past_straight_deg": 2.1
+          }
+        }
+      },
+      {
+        "pair": 19,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "19x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.918,
+            "min_torso_z_m": 1.102,
+            "peak_abs_torso_pitch_deg": 15.1,
+            "both_unloaded_pct": 13.05,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 32
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 3.255,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 17.8,
+            "median_loaded_heel_cm": 6.7,
+            "loaded_heel_above_8cm_pct": 46.9,
+            "median_toe_down_deg": 20.0,
+            "both_unloaded_pct": 12.47,
+            "both_at_most_0_05_bw_pct": 14.73,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.474,
+            "peak_knee_past_straight_deg": 15.9
+          }
+        },
+        "y": {
+          "id": "19y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.707,
+            "min_torso_z_m": 1.131,
+            "peak_abs_torso_pitch_deg": 11.6,
+            "both_unloaded_pct": 1.43,
+            "longest_both_unloaded_ms": 78,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.32,
+            "steps_per_s": 3.09,
+            "step_cm": 42.7,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.3,
+            "min_swing_clearance_cm": 12.2,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 5.8,
+            "median_toe_down_deg": 8.5,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.116,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      },
+      {
+        "pair": 20,
+        "affected": "x",
+        "more_pronounced": {
+          "Rapid": "x (small difference)",
+          "Toe": "x (mainly late stance)",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "20x",
+          "walking_confidence": "moderate",
+          "observation": "Alternates with repeated unloading, brief landing skids and knee overshoot near push-off.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.951,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 15.4,
+            "both_unloaded_pct": 13.15,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 34
+          },
+          "steady": {
+            "speed_mps": 1.305,
+            "steps_per_s": 3.26,
+            "step_cm": 40.1,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.4,
+            "min_swing_clearance_cm": 18.1,
+            "median_loaded_heel_cm": 6.6,
+            "loaded_heel_above_8cm_pct": 47.1,
+            "median_toe_down_deg": 19.5,
+            "both_unloaded_pct": 12.4,
+            "both_at_most_0_05_bw_pct": 14.47,
+            "max_zero_load_gap_ms": 22,
+            "mean_loaded_slip_mps": 0.475,
+            "peak_knee_past_straight_deg": 16.0
+          }
+        },
+        "y": {
+          "id": "20y",
+          "walking_confidence": "high",
+          "observation": "Alternating steps with heel landing, roll-off and overlapping support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.662,
+            "min_torso_z_m": 1.133,
+            "peak_abs_torso_pitch_deg": 11.7,
+            "both_unloaded_pct": 1.77,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.318,
+            "steps_per_s": 3.085,
+            "step_cm": 42.8,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.1,
+            "min_swing_clearance_cm": 12.1,
+            "median_loaded_heel_cm": 2.8,
+            "loaded_heel_above_8cm_pct": 6.0,
+            "median_toe_down_deg": 8.6,
+            "both_unloaded_pct": 0.0,
+            "both_at_most_0_05_bw_pct": 0.0,
+            "max_zero_load_gap_ms": 0,
+            "mean_loaded_slip_mps": 0.115,
+            "peak_knee_past_straight_deg": 2.0
+          }
+        }
+      }
+    ]
+  },
+  "C": {
+    "target": "Rapid",
+    "affected": "y",
+    "notes": "All 20 y clips show quick short steps (5.10 steps/s at 25.5 cm). All 19 completed x clips show a slower cadence and longer step (3.95 steps/s at 33.3 cm) at similar speed. Both sides crouch and visibly lift each swing foot. Secondary fault in x, about 7.7% zero-load time versus 1.0% in y, spread across very brief gaps. One clear loss of balance, 2x, ends at 1.152 s with the torso pitching back to −57.8° and falling to 0.814 m. No steady comparison possible for pair 2. No assignment key or expected exception list was used.",
+    "suspect": [
+      "2x"
+    ],
+    "review": "review",
+    "method": "All supplied strips, all 125 Hz poses and all 500 Hz loads and slips reviewed. Full-trace fields include launch. Steady metrics cover 2–8 s only. Positive load defines any support, with 0.05 body weights per foot as a sensitivity check and for stance measures. For step timing only, join same-foot gaps ≤28 ms and omit stances <76 ms. Step length is mean forward ankle separation between successive opposite-foot landings in world coordinates. Estimated heel and toe use stock Walker2d geometry with a 20 cm foot and 6 cm capsule radius. Minimum clearance is the lowest peak of the lower foot endpoint across complete swings. Confidence refers to sustained alternating model walking. A cue can be present with a valid gait. The target is a blinded judgment of the salient fault. Other directional differences are retained separately. No scores, identities or expected outcomes used.",
+    "trials": [
+      {
+        "pair": 1,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "1x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.886,
+            "min_torso_z_m": 1.114,
+            "peak_abs_torso_pitch_deg": 17.5,
+            "both_unloaded_pct": 9.1,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.316,
+            "steps_per_s": 3.945,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.7,
+            "loaded_heel_above_8cm_pct": 29.7,
+            "median_toe_down_deg": 12.8,
+            "both_unloaded_pct": 7.53,
+            "both_at_most_0_05_bw_pct": 9.23,
+            "max_zero_load_gap_ms": 10,
+            "mean_loaded_slip_mps": 0.226,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "1y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.877,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 3.77,
+            "longest_both_unloaded_ms": 102,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.113,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.9,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.9,
+            "median_toe_down_deg": 13.9,
+            "both_unloaded_pct": 0.8,
+            "both_at_most_0_05_bw_pct": 0.8,
+            "max_zero_load_gap_ms": 4,
+            "mean_loaded_slip_mps": 0.18,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 2,
+        "affected": null,
+        "more_pronounced": {
+          "Rapid": null,
+          "Toe": null,
+          "Flight": null
+        },
+        "x": {
+          "id": "2x",
+          "walking_confidence": "none",
+          "observation": "Loses balance and folds backward. Record ends before a stable gait forms.",
+          "full": {
+            "duration_s": 1.152,
+            "travel_m": 0.844,
+            "min_torso_z_m": 0.814,
+            "peak_abs_torso_pitch_deg": 57.8,
+            "both_unloaded_pct": 38.72,
+            "longest_both_unloaded_ms": 110,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 28
+          },
+          "steady": null
+        },
+        "y": {
+          "id": "2y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.904,
+            "min_torso_z_m": 1.089,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 3.7,
+            "longest_both_unloaded_ms": 104,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.086,
+            "step_cm": 25.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.2,
+            "median_toe_down_deg": 14.1,
+            "both_unloaded_pct": 0.93,
+            "both_at_most_0_05_bw_pct": 1.13,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.179,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "3x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.935,
+            "min_torso_z_m": 1.094,
+            "peak_abs_torso_pitch_deg": 18.0,
+            "both_unloaded_pct": 9.95,
+            "longest_both_unloaded_ms": 110,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.944,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 13.5,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 30.8,
+            "median_toe_down_deg": 13.2,
+            "both_unloaded_pct": 8.1,
+            "both_at_most_0_05_bw_pct": 9.13,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.224,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "3y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.905,
+            "min_torso_z_m": 1.089,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 3.85,
+            "longest_both_unloaded_ms": 108,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.104,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.9,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.6,
+            "median_toe_down_deg": 13.8,
+            "both_unloaded_pct": 0.97,
+            "both_at_most_0_05_bw_pct": 1.17,
+            "max_zero_load_gap_ms": 6,
+            "mean_loaded_slip_mps": 0.177,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "4x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.885,
+            "min_torso_z_m": 1.112,
+            "peak_abs_torso_pitch_deg": 17.5,
+            "both_unloaded_pct": 9.15,
+            "longest_both_unloaded_ms": 96,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.314,
+            "steps_per_s": 3.933,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 13.7,
+            "median_loaded_heel_cm": 3.7,
+            "loaded_heel_above_8cm_pct": 29.9,
+            "median_toe_down_deg": 12.8,
+            "both_unloaded_pct": 7.3,
+            "both_at_most_0_05_bw_pct": 9.07,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.232,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "4y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.927,
+            "min_torso_z_m": 1.085,
+            "peak_abs_torso_pitch_deg": 19.5,
+            "both_unloaded_pct": 3.98,
+            "longest_both_unloaded_ms": 112,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.088,
+            "step_cm": 25.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.7,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.9,
+            "median_toe_down_deg": 13.9,
+            "both_unloaded_pct": 0.93,
+            "both_at_most_0_05_bw_pct": 1.2,
+            "max_zero_load_gap_ms": 6,
+            "mean_loaded_slip_mps": 0.179,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "5x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.904,
+            "min_torso_z_m": 1.112,
+            "peak_abs_torso_pitch_deg": 17.6,
+            "both_unloaded_pct": 9.47,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.947,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.3,
+            "min_swing_clearance_cm": 13.5,
+            "median_loaded_heel_cm": 3.7,
+            "loaded_heel_above_8cm_pct": 29.2,
+            "median_toe_down_deg": 12.8,
+            "both_unloaded_pct": 7.7,
+            "both_at_most_0_05_bw_pct": 9.63,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.224,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "5y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.873,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 3.9,
+            "longest_both_unloaded_ms": 92,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.115,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 26.9,
+            "median_toe_down_deg": 14.3,
+            "both_unloaded_pct": 1.0,
+            "both_at_most_0_05_bw_pct": 1.07,
+            "max_zero_load_gap_ms": 4,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "6x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.947,
+            "min_torso_z_m": 1.093,
+            "peak_abs_torso_pitch_deg": 18.0,
+            "both_unloaded_pct": 9.47,
+            "longest_both_unloaded_ms": 110,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.948,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.0,
+            "min_swing_clearance_cm": 13.5,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.3,
+            "median_toe_down_deg": 13.0,
+            "both_unloaded_pct": 7.47,
+            "both_at_most_0_05_bw_pct": 9.53,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.226,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "6y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.887,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 3.67,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.104,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.7,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.8,
+            "median_toe_down_deg": 13.9,
+            "both_unloaded_pct": 1.0,
+            "both_at_most_0_05_bw_pct": 1.43,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 7,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "7x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.934,
+            "min_torso_z_m": 1.097,
+            "peak_abs_torso_pitch_deg": 17.9,
+            "both_unloaded_pct": 9.93,
+            "longest_both_unloaded_ms": 110,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.951,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.2,
+            "median_toe_down_deg": 13.0,
+            "both_unloaded_pct": 8.03,
+            "both_at_most_0_05_bw_pct": 9.7,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.218,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "7y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.891,
+            "min_torso_z_m": 1.09,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 3.95,
+            "longest_both_unloaded_ms": 102,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.104,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 26.9,
+            "median_toe_down_deg": 14.0,
+            "both_unloaded_pct": 1.03,
+            "both_at_most_0_05_bw_pct": 1.23,
+            "max_zero_load_gap_ms": 6,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 8,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "8x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.878,
+            "min_torso_z_m": 1.112,
+            "peak_abs_torso_pitch_deg": 17.6,
+            "both_unloaded_pct": 9.65,
+            "longest_both_unloaded_ms": 96,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.313,
+            "steps_per_s": 3.943,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 13.5,
+            "median_loaded_heel_cm": 3.7,
+            "loaded_heel_above_8cm_pct": 29.3,
+            "median_toe_down_deg": 12.8,
+            "both_unloaded_pct": 7.67,
+            "both_at_most_0_05_bw_pct": 9.0,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.222,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "8y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.904,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 19.0,
+            "both_unloaded_pct": 4.12,
+            "longest_both_unloaded_ms": 104,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.098,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.9,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 14.0,
+            "both_unloaded_pct": 1.17,
+            "both_at_most_0_05_bw_pct": 1.3,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.177,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 9,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "9x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.671,
+            "min_torso_z_m": 1.111,
+            "peak_abs_torso_pitch_deg": 15.4,
+            "both_unloaded_pct": 8.22,
+            "longest_both_unloaded_ms": 92,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.948,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 30.2,
+            "median_toe_down_deg": 13.2,
+            "both_unloaded_pct": 7.8,
+            "both_at_most_0_05_bw_pct": 9.57,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.224,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "9y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.899,
+            "min_torso_z_m": 1.092,
+            "peak_abs_torso_pitch_deg": 18.7,
+            "both_unloaded_pct": 4.05,
+            "longest_both_unloaded_ms": 102,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.104,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.7,
+            "median_toe_down_deg": 13.8,
+            "both_unloaded_pct": 1.13,
+            "both_at_most_0_05_bw_pct": 1.27,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.18,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 10,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "10x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.903,
+            "min_torso_z_m": 1.068,
+            "peak_abs_torso_pitch_deg": 17.8,
+            "both_unloaded_pct": 9.62,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.955,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 30.2,
+            "median_toe_down_deg": 13.4,
+            "both_unloaded_pct": 7.63,
+            "both_at_most_0_05_bw_pct": 9.43,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.223,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "10y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.893,
+            "min_torso_z_m": 1.086,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 3.95,
+            "longest_both_unloaded_ms": 106,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.095,
+            "step_cm": 25.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.3,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.5,
+            "median_toe_down_deg": 14.1,
+            "both_unloaded_pct": 1.07,
+            "both_at_most_0_05_bw_pct": 1.33,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.179,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 11,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "11x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.937,
+            "min_torso_z_m": 1.111,
+            "peak_abs_torso_pitch_deg": 18.0,
+            "both_unloaded_pct": 9.35,
+            "longest_both_unloaded_ms": 108,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.931,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 30.3,
+            "median_toe_down_deg": 13.3,
+            "both_unloaded_pct": 7.2,
+            "both_at_most_0_05_bw_pct": 8.57,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.219,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "11y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.876,
+            "min_torso_z_m": 1.089,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 3.72,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.104,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.1,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 14.1,
+            "both_unloaded_pct": 0.93,
+            "both_at_most_0_05_bw_pct": 1.27,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 12,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "12x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.984,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 18.3,
+            "both_unloaded_pct": 9.75,
+            "longest_both_unloaded_ms": 112,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.95,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.6,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 29.7,
+            "median_toe_down_deg": 12.9,
+            "both_unloaded_pct": 7.93,
+            "both_at_most_0_05_bw_pct": 9.67,
+            "max_zero_load_gap_ms": 14,
+            "mean_loaded_slip_mps": 0.223,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "12y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.874,
+            "min_torso_z_m": 1.094,
+            "peak_abs_torso_pitch_deg": 17.9,
+            "both_unloaded_pct": 3.9,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.102,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.8,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 26.7,
+            "median_toe_down_deg": 14.1,
+            "both_unloaded_pct": 1.3,
+            "both_at_most_0_05_bw_pct": 1.63,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.179,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 13,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "13x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.933,
+            "min_torso_z_m": 1.05,
+            "peak_abs_torso_pitch_deg": 18.4,
+            "both_unloaded_pct": 10.1,
+            "longest_both_unloaded_ms": 106,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.319,
+            "steps_per_s": 3.951,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.6,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.2,
+            "median_toe_down_deg": 13.0,
+            "both_unloaded_pct": 7.6,
+            "both_at_most_0_05_bw_pct": 9.57,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.229,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "13y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.898,
+            "min_torso_z_m": 1.087,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 3.8,
+            "longest_both_unloaded_ms": 102,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.111,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 51.2,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 13.9,
+            "both_unloaded_pct": 0.93,
+            "both_at_most_0_05_bw_pct": 1.07,
+            "max_zero_load_gap_ms": 4,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 14,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "14x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.74,
+            "min_torso_z_m": 1.111,
+            "peak_abs_torso_pitch_deg": 15.3,
+            "both_unloaded_pct": 8.33,
+            "longest_both_unloaded_ms": 88,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.943,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 13.4,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.4,
+            "median_toe_down_deg": 12.9,
+            "both_unloaded_pct": 7.9,
+            "both_at_most_0_05_bw_pct": 9.13,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.225,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "14y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.906,
+            "min_torso_z_m": 1.093,
+            "peak_abs_torso_pitch_deg": 18.4,
+            "both_unloaded_pct": 3.8,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.095,
+            "step_cm": 25.6,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.1,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.1,
+            "median_toe_down_deg": 14.0,
+            "both_unloaded_pct": 0.83,
+            "both_at_most_0_05_bw_pct": 1.03,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.18,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 15,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "15x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.705,
+            "min_torso_z_m": 1.109,
+            "peak_abs_torso_pitch_deg": 15.4,
+            "both_unloaded_pct": 8.25,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.951,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.6,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.4,
+            "median_toe_down_deg": 13.1,
+            "both_unloaded_pct": 7.7,
+            "both_at_most_0_05_bw_pct": 9.53,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.223,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "15y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.846,
+            "min_torso_z_m": 1.087,
+            "peak_abs_torso_pitch_deg": 18.6,
+            "both_unloaded_pct": 3.95,
+            "longest_both_unloaded_ms": 92,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.111,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 14.3,
+            "both_unloaded_pct": 1.1,
+            "both_at_most_0_05_bw_pct": 1.17,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.177,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 16,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "16x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.889,
+            "min_torso_z_m": 1.071,
+            "peak_abs_torso_pitch_deg": 17.6,
+            "both_unloaded_pct": 9.57,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.316,
+            "steps_per_s": 3.948,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 30.5,
+            "median_toe_down_deg": 13.4,
+            "both_unloaded_pct": 7.67,
+            "both_at_most_0_05_bw_pct": 9.43,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.223,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "16y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.913,
+            "min_torso_z_m": 1.085,
+            "peak_abs_torso_pitch_deg": 19.2,
+            "both_unloaded_pct": 3.8,
+            "longest_both_unloaded_ms": 110,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.113,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.0,
+            "min_swing_clearance_cm": 9.7,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.1,
+            "median_toe_down_deg": 13.8,
+            "both_unloaded_pct": 0.83,
+            "both_at_most_0_05_bw_pct": 1.0,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.177,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 17,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "17x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.93,
+            "min_torso_z_m": 1.096,
+            "peak_abs_torso_pitch_deg": 17.8,
+            "both_unloaded_pct": 9.53,
+            "longest_both_unloaded_ms": 106,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.317,
+            "steps_per_s": 3.944,
+            "step_cm": 33.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.7,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 30.2,
+            "median_toe_down_deg": 13.1,
+            "both_unloaded_pct": 7.6,
+            "both_at_most_0_05_bw_pct": 9.57,
+            "max_zero_load_gap_ms": 12,
+            "mean_loaded_slip_mps": 0.226,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "17y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.903,
+            "min_torso_z_m": 1.09,
+            "peak_abs_torso_pitch_deg": 18.9,
+            "both_unloaded_pct": 3.82,
+            "longest_both_unloaded_ms": 108,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.122,
+            "step_cm": 25.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 48.6,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 3.8,
+            "loaded_heel_above_8cm_pct": 26.1,
+            "median_toe_down_deg": 13.7,
+            "both_unloaded_pct": 0.9,
+            "both_at_most_0_05_bw_pct": 1.03,
+            "max_zero_load_gap_ms": 6,
+            "mean_loaded_slip_mps": 0.178,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 18,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "18x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.896,
+            "min_torso_z_m": 1.099,
+            "peak_abs_torso_pitch_deg": 17.7,
+            "both_unloaded_pct": 9.83,
+            "longest_both_unloaded_ms": 108,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.311,
+            "steps_per_s": 3.933,
+            "step_cm": 33.2,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.8,
+            "min_swing_clearance_cm": 13.6,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 31.1,
+            "median_toe_down_deg": 13.4,
+            "both_unloaded_pct": 8.13,
+            "both_at_most_0_05_bw_pct": 9.0,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.22,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "18y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.889,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 18.7,
+            "both_unloaded_pct": 3.7,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.091,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.1,
+            "min_swing_clearance_cm": 9.9,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.4,
+            "median_toe_down_deg": 14.1,
+            "both_unloaded_pct": 0.9,
+            "both_at_most_0_05_bw_pct": 1.1,
+            "max_zero_load_gap_ms": 4,
+            "mean_loaded_slip_mps": 0.179,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 19,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "19x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.94,
+            "min_torso_z_m": 1.082,
+            "peak_abs_torso_pitch_deg": 17.8,
+            "both_unloaded_pct": 9.95,
+            "longest_both_unloaded_ms": 90,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 26
+          },
+          "steady": {
+            "speed_mps": 1.316,
+            "steps_per_s": 3.947,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.5,
+            "min_swing_clearance_cm": 13.5,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 30.3,
+            "median_toe_down_deg": 13.2,
+            "both_unloaded_pct": 8.17,
+            "both_at_most_0_05_bw_pct": 9.5,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.222,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "19y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.897,
+            "min_torso_z_m": 1.088,
+            "peak_abs_torso_pitch_deg": 18.8,
+            "both_unloaded_pct": 3.67,
+            "longest_both_unloaded_ms": 98,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.303,
+            "steps_per_s": 5.115,
+            "step_cm": 25.4,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.9,
+            "min_swing_clearance_cm": 9.6,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 13.9,
+            "both_unloaded_pct": 1.0,
+            "both_at_most_0_05_bw_pct": 1.1,
+            "max_zero_load_gap_ms": 6,
+            "mean_loaded_slip_mps": 0.176,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      },
+      {
+        "pair": 20,
+        "affected": "y",
+        "more_pronounced": {
+          "Rapid": "y",
+          "Toe": "neither persistently",
+          "Flight": "x"
+        },
+        "x": {
+          "id": "20x",
+          "walking_confidence": "moderate",
+          "observation": "Crouched alternating steps, short gaps in support near transfers.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.92,
+            "min_torso_z_m": 1.096,
+            "peak_abs_torso_pitch_deg": 17.9,
+            "both_unloaded_pct": 9.9,
+            "longest_both_unloaded_ms": 104,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 24
+          },
+          "steady": {
+            "speed_mps": 1.315,
+            "steps_per_s": 3.941,
+            "step_cm": 33.3,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 49.5,
+            "min_swing_clearance_cm": 13.7,
+            "median_loaded_heel_cm": 3.9,
+            "loaded_heel_above_8cm_pct": 30.7,
+            "median_toe_down_deg": 13.3,
+            "both_unloaded_pct": 8.0,
+            "both_at_most_0_05_bw_pct": 9.33,
+            "max_zero_load_gap_ms": 16,
+            "mean_loaded_slip_mps": 0.222,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        },
+        "y": {
+          "id": "20y",
+          "walking_confidence": "high",
+          "observation": "Rapid crouched steps with visible clearance and near-continuous support.",
+          "full": {
+            "duration_s": 8.0,
+            "travel_m": 9.866,
+            "min_torso_z_m": 1.091,
+            "peak_abs_torso_pitch_deg": 18.2,
+            "both_unloaded_pct": 3.88,
+            "longest_both_unloaded_ms": 94,
+            "longest_slip_over_0_4_mps_loaded_over_0_1_bw_ms": 22
+          },
+          "steady": {
+            "speed_mps": 1.302,
+            "steps_per_s": 5.1,
+            "step_cm": 25.5,
+            "same_foot_repeats": 0,
+            "right_load_share_pct": 50.3,
+            "min_swing_clearance_cm": 9.8,
+            "median_loaded_heel_cm": 4.0,
+            "loaded_heel_above_8cm_pct": 27.0,
+            "median_toe_down_deg": 14.3,
+            "both_unloaded_pct": 1.2,
+            "both_at_most_0_05_bw_pct": 1.57,
+            "max_zero_load_gap_ms": 8,
+            "mean_loaded_slip_mps": 0.176,
+            "peak_knee_past_straight_deg": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

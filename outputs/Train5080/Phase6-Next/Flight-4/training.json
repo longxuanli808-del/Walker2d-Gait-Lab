@@ -1,0 +1,19 @@
+{
+  "steps": 10000000,
+  "stage": "Phase6-Next",
+  "track": "Flight",
+  "seed": 830002,
+  "variant": "Adapt",
+  "completed": "2026-12-18T00:59:01+00:00",
+  "checkpoint": {
+    "steps": 10000000,
+    "model": "79ac559cd7b3d675773dc339f6f25a86a3ccddef35c06477e0832c3491dada42",
+    "norm": "0e280edb11d1275863a2979a6ae2852eab147d8e75da37e7c6e7ce1ba05c0532",
+    "weights": "5010693bc0c3709d0634ca7302d980acd142fe5731aa9834d4a920a63678592c"
+  },
+  "training_only": true,
+  "matched_through": 2000000,
+  "cost_active_steps": 8000000,
+  "penalty_hits": 8000000,
+  "checkpoint_verified": true
+}

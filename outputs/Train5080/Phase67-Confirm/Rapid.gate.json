@@ -1,0 +1,22 @@
+{
+  "eligible": true,
+  "checks": {
+    "archive": true,
+    "review": true,
+    "preserve": true,
+    "parity": true,
+    "respond": true
+  },
+  "reason": "",
+  "feedback_sha256": "fb4e532270078d29a0a6ffed47248e233d1219c147f72169400221b6046cab19",
+  "pilot": "6005c7120e0972587088fc5e39e329eb05c632599e383efee2b5406d8b6e60e1",
+  "source_pilot": "7868cb3801dd5ea0f601d16e3fcf3e1938859f459db57476b6f6bcc52cd31d39",
+  "source_gate_sha256": "912ece54db8ad066689985d52a159a909a2891970db503c3f969a04ce64f4c6c",
+  "confirmation_sha256": "1a605b691de621b7bececec30fbf59c09064b119826f3355a944674c6b034a05",
+  "score_sha256": "af4f1dc9776026442be9599a987477e2a847a8d30e62f64637d8aee796e29d69",
+  "trace_sha256": "1ba3478ebed90f537354dd9f1e745755c833ed2ed59a9730ba25191382ef5b4c",
+  "phase5_gain": 1.25,
+  "phase6_gain": 1.0,
+  "joint": 18,
+  "threshold": 16
+}

@@ -1,0 +1,18 @@
+{
+  "eligible": false,
+  "checks": {
+    "archive": true,
+    "review": true,
+    "preserve": true,
+    "parity": true,
+    "respond": false
+  },
+  "reason": "respond",
+  "passed_arms": [],
+  "feedback_sha256": "f86f1d1fc24568b792a04bb28e4d0f62af9d10da4fa6bbdbc1a0c547b83b30c1",
+  "pilot": "123f2ce098e25d54cde05e17009b3ecdee7a00a5357ed029c338ff11d6a05c3d",
+  "probes": {
+    "Control": "b6b731c624082c7fcf3563cbc622e61ed882c961a43e9c85d4cb77193498f3f8",
+    "Variant": "a2074137feb5dceab0bdfb2074595dd75928b5b037c424c9c381628af75d1fdc"
+  }
+}

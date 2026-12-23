@@ -1,0 +1,139 @@
+{
+  "status": "done",
+  "start": "2026-12-17T07:24:12+00:00",
+  "pid": 6420,
+  "manifest": "fafa98a420974c82be98c657f402f6a17c46de08ad588188f2f4e514549f142f",
+  "parallelism": 3,
+  "tracks": {
+    "Rapid": {
+      "status": "held",
+      "message": "Pilot check: respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "parity": true,
+          "preserve": true,
+          "respond": false
+        },
+        "reason": "respond",
+        "feedback_sha256": "b8e249dad1f7c8f0f2a517f0c463fa58722a962e9154f2c73a6d88724e49a721",
+        "probe_sha256": "664feeb09f0f695b52273d8ca79758fe90a4493b9eb8bb8b4b5547437ca52ef2"
+      },
+      "ended": "2026-12-17T07:27:24+00:00"
+    },
+    "Toe": {
+      "status": "held",
+      "message": "Pilot check: preserve, respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "parity": true,
+          "preserve": false,
+          "respond": false
+        },
+        "reason": "preserve, respond",
+        "feedback_sha256": "504f756b775b1f27110aae2d765d46f8c23349d826a7d9f63f1909ba68958768",
+        "probe_sha256": "cee615b896f9f6f4590cdc730e4d8a0883112335a159d4035a9178753f6910ca"
+      },
+      "ended": "2026-12-17T07:43:51+00:00"
+    },
+    "Flight": {
+      "status": "held",
+      "message": "Pilot check: preserve, respond",
+      "gate": {
+        "eligible": false,
+        "checks": {
+          "archive": true,
+          "review": true,
+          "parity": true,
+          "preserve": false,
+          "respond": false
+        },
+        "reason": "preserve, respond",
+        "feedback_sha256": "7b71bdc78bc293ce364740fb64936d85243bdffb1b0ae53b23bc714a97b588a3",
+        "probe_sha256": "5f60e1cf7a2461450870e5f3cbadc6d4bf22c8d4caa177943598235a19b3aae8"
+      },
+      "ended": "2026-12-17T07:44:41+00:00"
+    }
+  },
+  "jobs": {
+    "9f545896063db65970134684": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "2f51215536bd7e311fd86de4": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "80b5f97e660091f7d0f5735f": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "027619e972b0ff4f27e44acf": {
+      "track": "Rapid",
+      "seed": 710002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "91e439ea403460c3d719d86a": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "13f9cfc26e6166a05d2ead33": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "ee608c0dc0f836fee3c0722e": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "cc2234ee935623c609c5ab7f": {
+      "track": "Toe",
+      "seed": 840001,
+      "total": 10000000,
+      "status": "held"
+    },
+    "a60fb2bbd46e9f640fac32bb": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "481006de66d925a7987c2a42": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "f14ab54d72fcef6f3c7896ec": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "held"
+    },
+    "25a770b3787c99e20ade0ed3": {
+      "track": "Flight",
+      "seed": 830002,
+      "total": 10000000,
+      "status": "held"
+    }
+  },
+  "updated": "2026-12-17T07:44:41+00:00",
+  "ended": "2026-12-17T07:44:41+00:00"
+}

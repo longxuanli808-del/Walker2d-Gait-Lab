@@ -1,0 +1,53 @@
+{
+  "status": "done",
+  "pid": 11224,
+  "started": "2026-12-18T00:00:53+00:00",
+  "completed": 40,
+  "total": 40,
+  "trials": [
+    {
+      "walking": 19,
+      "tracking": 19,
+      "joint": 19,
+      "maintained": 19,
+      "symptom_n": 0,
+      "unscored": 0,
+      "falls": 1,
+      "mae_m_s": 0.0882925493920514,
+      "response_m_s": 0.18379454630191905,
+      "trace_sha256": "ef3d8af332de78941c118a002f3ad65a374a71ef99a3b5a122576dc9eb78f727",
+      "arm": "New",
+      "gain": 1.0,
+      "passed": true,
+      "model": "82dd9e2f9f90ae428c843570c95a873bc2abdeeca3e7bd40ad3b5a9bcf490af8",
+      "norm": "0e280edb11d1275863a2979a6ae2852eab147d8e75da37e7c6e7ce1ba05c0532",
+      "score_hash": "446bf4bfce402ad9dff35bad5ca11612e12d042b052f6cbe9e421ecfdd3e1647",
+      "primary": true
+    },
+    {
+      "walking": 20,
+      "tracking": 5,
+      "joint": 5,
+      "maintained": 20,
+      "symptom_n": 0,
+      "unscored": 0,
+      "falls": 0,
+      "mae_m_s": 0.10091277087525677,
+      "response_m_s": 0.1424848014532099,
+      "trace_sha256": "4ddbdf17c36e8c53de8d5ad7ed9445251d7a6d3597b3e1e93012a3676724efc8",
+      "arm": "C",
+      "gain": 1.0,
+      "passed": false,
+      "model": "5f1cbbf69fd8ffde07c41ecf08e4f228cf431f8e25f90b59752d1fb9ef8aff91",
+      "norm": "cbb82acba4c9dd86ba0dbd6c32a92ba58f28853011768b2573f2811d29185000",
+      "score_hash": "098729615791c341f60bf3c4f37acc44547ca1e812e923597614c59fd6346d72",
+      "primary": true
+    }
+  ],
+  "updated": "2026-12-18T00:01:13+00:00",
+  "active": null,
+  "ended": "2026-12-18T00:01:13+00:00",
+  "paired": true,
+  "frozen": true,
+  "rescored": true
+}

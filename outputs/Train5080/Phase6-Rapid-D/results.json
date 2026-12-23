@@ -1,0 +1,43 @@
+{
+  "start": "2026-12-18T03:13:05+00:00",
+  "status": "done",
+  "parallelism": 1,
+  "jobs": {
+    "Rapid-D": {
+      "status": "done",
+      "steps": 2000000,
+      "track": "Rapid",
+      "seed": 710002,
+      "label": "Rapid-D",
+      "total": 2000000,
+      "pid": 34572,
+      "started": "2026-12-18T03:13:05+00:00",
+      "matched_through": 0,
+      "matched_start": true,
+      "trained": "2026-12-18T03:17:00+00:00",
+      "joint": 10,
+      "walking": 19,
+      "tracking": 10,
+      "symptom_n": 0,
+      "unscored": 0,
+      "decision": "maintained",
+      "passed": false,
+      "mae_m_s": 0.13183081188898269,
+      "response_m_s": 0.16485262307184453,
+      "trace_sha256": "e8bfdcbd3040511a45d1c1547716e82ddea62bbfe598ef2abb2a69bd1b0ca671",
+      "ended": "2026-12-18T03:17:14+00:00"
+    }
+  },
+  "pid": 26040,
+  "manifest": "f7c0806c74c2c8a6ef6545778e9146949b56b85ac7f03290605e884ca14709ba",
+  "updated": "2026-12-18T03:17:14+00:00",
+  "ended": "2026-12-18T03:17:14+00:00",
+  "matched_hashes": {
+    "initial": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af",
+    "initial_norm": "a16e7aa8f5aab890cb237b77968d6ca73352d2442ece7677d36a0dd19dac2381",
+    "initial_adam_hash": "a84b67bf44126102efbb1adf94940845353119ad2c4afe30b5570dae198200ee",
+    "common_rollout": "31145c36a55e62b205809f1da160d10f79bf4d1e82fe1a00088b8ea32f57f0bd",
+    "first_rollout": "085876e8febe9808398420a86d0bfd28270968edf76ea9026a7436905871992c"
+  },
+  "pairing_verified": true
+}

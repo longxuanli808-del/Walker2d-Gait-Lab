@@ -1,0 +1,421 @@
+{
+  "Toe-Respond": {
+    "ends": [
+      {
+        "start": 53020000,
+        "height": 1.1503159207976295,
+        "angle": -1.0376040535737725,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020001,
+        "height": 1.1554563838250609,
+        "angle": -1.0366785009044295,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020002,
+        "height": 1.151795009537707,
+        "angle": -1.0322640784202608,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020003,
+        "height": 1.1548644212598846,
+        "angle": -1.0372264996875185,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020004,
+        "height": 1.149232031386349,
+        "angle": -1.0356250335675445,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020005,
+        "height": 1.154461387640179,
+        "angle": -1.034768873821214,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020006,
+        "height": 1.1497533501687192,
+        "angle": -1.0433400488570528,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020007,
+        "height": 1.1535368580065213,
+        "angle": -1.0333020298416418,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020008,
+        "height": 1.1537591742885742,
+        "angle": -1.0351840297674402,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020009,
+        "height": 1.1523756827486304,
+        "angle": -1.0297831278580412,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020010,
+        "height": 1.1524286913361408,
+        "angle": -1.0401831164993998,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020011,
+        "height": 1.156054855501041,
+        "angle": -1.0267667698224245,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020012,
+        "height": 1.152308354784913,
+        "angle": -1.0355111937580146,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020013,
+        "height": 1.1505913840024191,
+        "angle": -1.0344500977403666,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020014,
+        "height": 1.1552989885553024,
+        "angle": -1.0387652296086594,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020015,
+        "height": 1.1541960133335092,
+        "angle": -1.0329453814462946,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020016,
+        "height": 1.1532985959856985,
+        "angle": -1.0381829855841749,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020017,
+        "height": 1.1507393366848622,
+        "angle": -1.0355022417244564,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020018,
+        "height": 1.155515627779041,
+        "angle": -1.028011988008714,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53020019,
+        "height": 1.1572669909198294,
+        "angle": -1.0275672927701955,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      }
+    ],
+    "healthy_z": [
+      0.8,
+      2.0
+    ],
+    "healthy_angle": [
+      -1.0,
+      1.0
+    ],
+    "max_error": 5.9195494284125516e-08
+  },
+  "Flight-Respond": {
+    "ends": [
+      {
+        "start": 53030000,
+        "height": 1.1517151688421583,
+        "angle": -1.014962525407146,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030001,
+        "height": 1.1502378157087811,
+        "angle": -1.0117993587088543,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030002,
+        "height": 1.151551915656244,
+        "angle": -1.0170863468482805,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030003,
+        "height": 1.1537484981725796,
+        "angle": -1.0125246828641923,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030004,
+        "height": 1.1509494174795538,
+        "angle": -1.0119634846402092,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030005,
+        "height": 1.1490561658287088,
+        "angle": -1.010644374065928,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030006,
+        "height": 1.1477780088721325,
+        "angle": -1.0156294203852485,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030007,
+        "height": 1.148096527121689,
+        "angle": -1.0190854916180232,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030008,
+        "height": 1.1563908674940426,
+        "angle": -1.014170818375635,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030009,
+        "height": 1.15575846943497,
+        "angle": -1.014702262370885,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030010,
+        "height": 1.1483359231063077,
+        "angle": -1.0167102772262309,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030011,
+        "height": 1.1524972137692813,
+        "angle": -1.0081988703307665,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030012,
+        "height": 1.1468771349625908,
+        "angle": -1.0134210532581422,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030013,
+        "height": 1.1560375900038966,
+        "angle": -1.007401395889628,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030014,
+        "height": 1.1469373120423962,
+        "angle": -1.0172612933634322,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030015,
+        "height": 1.1512879085027432,
+        "angle": -1.0152176492660179,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030016,
+        "height": 1.1523985578267575,
+        "angle": -1.0101569419227037,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030017,
+        "height": 1.1540985324108595,
+        "angle": -1.0089207589953895,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030018,
+        "height": 1.1556386862670125,
+        "angle": -1.0097066820716205,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      },
+      {
+        "start": 53030019,
+        "height": 1.1509150648406121,
+        "angle": -1.0134911132663642,
+        "step": 6,
+        "z_fail": false,
+        "angle_fail": true
+      }
+    ],
+    "healthy_z": [
+      0.8,
+      2.0
+    ],
+    "healthy_angle": [
+      -1.0,
+      1.0
+    ],
+    "max_error": 5.9372613492314485e-08
+  },
+  "Toe-Preserve": {
+    "ends": [
+      {
+        "start": 52020002,
+        "height": 0.7992932457758918,
+        "angle": 0.5210420228385302,
+        "step": 149,
+        "z_fail": true,
+        "angle_fail": false
+      },
+      {
+        "start": 52020005,
+        "height": 0.7871828992838392,
+        "angle": 0.5312730696104466,
+        "step": 150,
+        "z_fail": true,
+        "angle_fail": false
+      },
+      {
+        "start": 52020008,
+        "height": 0.7801423379525102,
+        "angle": 0.5315974772110983,
+        "step": 152,
+        "z_fail": true,
+        "angle_fail": false
+      },
+      {
+        "start": 52020011,
+        "height": 0.798947800501513,
+        "angle": 0.520562487167096,
+        "step": 152,
+        "z_fail": true,
+        "angle_fail": false
+      },
+      {
+        "start": 52020013,
+        "height": 0.7786634911462718,
+        "angle": 0.5289618868489677,
+        "step": 152,
+        "z_fail": true,
+        "angle_fail": false
+      },
+      {
+        "start": 52020015,
+        "height": 0.7907519650379354,
+        "angle": 0.5115026057085684,
+        "step": 152,
+        "z_fail": true,
+        "angle_fail": false
+      }
+    ],
+    "healthy_z": [
+      0.8,
+      2.0
+    ],
+    "healthy_angle": [
+      -1.0,
+      1.0
+    ],
+    "max_error": 5.960121418624453e-08
+  },
+  "Rapid-Respond": {
+    "ends": [],
+    "healthy_z": [
+      0.8,
+      2.0
+    ],
+    "healthy_angle": [
+      -1.0,
+      1.0
+    ],
+    "max_error": null
+  }
+}

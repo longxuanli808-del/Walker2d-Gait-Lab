@@ -1,0 +1,18 @@
+{
+  "mode": "One fresh, isolated Codex subagent per proposal, no parent conversation, no external model service.",
+  "attempts": 1,
+  "generation": "Same inherited parent runtime without overrides",
+  "model": "Codex GPT-6 family, inherited runtime. Exact backend snapshot not separately reported by this interface.",
+  "temperature": null,
+  "token_counts": null,
+  "missing_settings": "Not exposed by isolated agent interface",
+  "scripts": {
+    "prompts.py": "0edba4365acf84d585c193312311528c018c7611cdf01592ab0fdf2373402568",
+    "Rapid-H.txt": "1e9aab6c60b029927cd9bd85cc3bb84aaea76d8ea2e22781b5506d702b1b89d7",
+    "Rapid-F.md": "12da0522f13e7b3fc7c0cfff6cd8823dd32a055e8da6a30941ef5a94e8a6ac93",
+    "Toe-H.txt": "21168ef915b09585d8d403312ebbf3e7c76995f773c777fa7cb12942093d8df6",
+    "Toe-F.md": "760209c48fe94715d0094d0c17ad07480ecb95661fece029cab6c76a3d99f61d",
+    "Flight-H.txt": "db6f141788a9c33ced3d83a43d9143b6a7d8044f8a3f329018198faf8cce5fa0",
+    "Flight-F.md": "04fd679616f42f4580b537abe61f6fa3a4bf9dd476ad5917bdfffebc31a15e1b"
+  }
+}
