@@ -1,0 +1,1 @@
+{"history": ["Verified wrapper parity, sensors and stride fixtures.", "pilot cadence 7201 | matched 0/20 | R0 0 -> R1 0 | R1 walk 0/20 | miss: matched,observed,resolved,walking"], "completed": 1, "maximum": 6, "index": 2, "keys": ["impact0-7202", "impact1-7202"], "status": "training", "time": "2026-12-15T23:16:59+00:00", "stage": "pilot", "case": "impact", "seed": 7202}
