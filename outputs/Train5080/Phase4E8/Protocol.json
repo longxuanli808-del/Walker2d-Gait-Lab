@@ -1,0 +1,27 @@
+{
+  "study": "p4e08",
+  "phase": "4 only",
+  "source": "p4e07/cadence1-47401",
+  "checkpoint": {
+    "steps": 8000000,
+    "model": "90809c465f0a0c0fbd4814166556c7a3b02a2e873250bf0d4be6b592f58c4a42",
+    "norm": "8105e3239d7b72ed13f3317b36b4bcb1d815c68362fa520c2f648a49ff8c6b5b"
+  },
+  "config_sha": "48f40bd5842999d598fd037ca159562c2b27dc94ada6ed3c0c2cfe41d4f5373d",
+  "reward_sha": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+  "seed": 47401,
+  "design": "Paired adaptation pilot. Reload the same 8M C policy, Adam state and normalization data in both arms. Reset environments and random streams identically. Fine tune for exactly 2M additional steps each. CPU PPO with 128 environments, 50-step rollouts except the final 25 steps, batch 256, 10 epochs, Adam at 0.000075 for both arms. One training seed. The training state before reset is not resumed mid-episode.",
+  "intervention": "U keeps the archived C reward. H adds one bounded term on foot contacts. Score rear foot clearance during initial and mid stance. Favor lowering, allow late heel lift. No direct modification of gait, trajectories, dynamics, policy architecture or assessment.",
+  "measurement": "Preserve all eleven gait checks and the rapid short step event above 5 steps/s AND median touchdown lead under 0.30 m. Observe last 7 s of complete 8 s trials. In each complete stance, use the rear capsule clearance at two consecutive 125 Hz samples each with at least 5% body weight on that foot. A lowering event requires both <=2 cm. Persistent toe support is flagged when >=80% of eligible stances on either side miss lowering (>=3 usable stances per leg). These exploratory simulation cutoffs describe foot pose and load, not heel pressure measurements. Record 1 cm and 3 cm sensitivity.",
+  "assessment": "20 new development starts (481000–481019) for source, +512000, +1024000, +1536000, +2000000. Confirm source with >=16 walks and >=30% affected walking trials before branching. Primary evaluation on 20 separate held-out starts (482000–482019) at source and +2000000 only. Independent of preview start 483000. No checkpoint selection or additional fits.",
+  "criteria": "For each source→arm pair require >=16 walks per fit, >=10 paired walks with speed gap <=0.20 m/s, >=30% source affected and <=10% arm affected on those pairs, and no new hard landings. Count previously absent rapid steps returning on matched walks separately, including the subset with toe correction. A failed walk is not a resolved event. Three-way comparisons require all three walks with speed range <=0.20 m/s. Report U and H to distinguish further training from reward adjustment. Scope remains exploratory.",
+  "steps": 2000000,
+  "lr": 7.5e-05,
+  "levels": [
+    512000,
+    1024000,
+    1536000,
+    2000000
+  ],
+  "formula": "Per contact at age j in ticks, h=max(0, ankle z - .06) in m. b=.85 - 1.75*clip01((h-.008)/.185) + .25*exp(-(h/.028)^2). Multiply positive b by clip01(smoothed velocity/1.3). Average b*clip01((28-j)/12) over contacting feet, zero in flight."
+}

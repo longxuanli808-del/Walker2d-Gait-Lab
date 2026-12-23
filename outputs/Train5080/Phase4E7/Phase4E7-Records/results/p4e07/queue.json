@@ -1,0 +1,37 @@
+{
+  "history": [
+    "Started B pid 30396",
+    "Started C pid 32988",
+    "C 2M | walks 0/20 | target unassessable",
+    "A vs B at 2M | {'matched': True, 'checks': {'policy': True, 'adam': True, 'normalizer': True, 'trajectories': True}}",
+    "B 2M | walks 16/20 | rapid short steps 16/16",
+    "C 4M | walks 2/20 | rapid short steps 0/2",
+    "B 4M | walks 2/20 | rapid short steps 0/2",
+    "C 6M | walks 16/20 | rapid short steps 0/16",
+    "B 6M | walks 20/20 | rapid short steps 0/20",
+    "C 8M | walks 19/20 | rapid short steps 0/19",
+    "B 8M | walks 20/20 | rapid short steps 20/20",
+    "C 10M | walks 6/20 | rapid short steps 0/6",
+    "C completed 10M",
+    "B 10M | walks 19/20 | rapid short steps 19/19",
+    "B completed 10M",
+    "All five milestones evaluated. Phase 4 only."
+  ],
+  "completed": 5,
+  "maximum": 5,
+  "index": 1,
+  "keys": [
+    "cadence0-47401",
+    "cadence1-47401"
+  ],
+  "skipped": {},
+  "cases": {
+    "cadence": {
+      "seed": 47401,
+      "phase": "complete",
+      "reused": false
+    }
+  },
+  "status": "done",
+  "time": "2026-12-16T03:40:06+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "study": "p4e07",
+  "phase": "4 only",
+  "case": "Rapid short steps",
+  "seed": 47401,
+  "steps": 10000000,
+  "design": "Single-seed exploratory PPO training. A is the archived 2M R1. B replays A from the same initial weights and random seed without restarting the optimizer at 2M, then continues to 10M. Check 2M equality of policy, Adam state, normalizer statistics and all 20 raw trajectories. If reproduction fails B is a fresh fit. C uses the same full budget and initial conditions with one change to the reward. Both use 128 CPU environments, 50-step rollouts (25 at each 2M boundary), Adam 0.0003, 10 epochs, batch 256, no KL stop.",
+  "intervention": "B preserves the 4E.6 cadence R1 reward. C scales only the alternating touchdown credit after the first valid exchange. The multiplier is 0.35 + 0.95 times the geometric mean of clipped interval and foot lead scores. Each score increases linearly from zero to one over 0.144 to 0.280 seconds or 0.12 to 0.32 m. Short rapid exchanges retain less credit. No added forces or action constraints.",
+  "outcomes": "Evaluate each fit at 2, 4, 6, 8 and 10M on the same 20 starts, 460000 to 460019. Use 10M as primary. Report A to B for training length and B to C for reward at matched training lengths. Quantify full episodes, walking, paired differences, cadence and landing separation. Previews use one separate start. No early model selection.",
+  "reference": "Apply the unchanged 4E.6 cadence gates against frozen R0 (2M) to each checkpoint for context. These comparisons do not isolate a fixed-budget reward effect. Only B versus C has equal extended training budgets. Failures to walk receive no symptom label. Require >=16 walks each, >=10 pairs with speed gap <=0.20 m/s, >=30% baseline affected and <=10% repaired, cadence reduction >=0.50 steps/s and foot separation gain >=5 cm, no new hard landings on matched walks. Strict unsupported ceiling 10%.",
+  "scope": "Previously observed training seed and evaluation starts. No independent confirmation, phase promotion, recurrence experiment, reward retuning or additional seed in this run.",
+  "source": "p4e06",
+  "source_hashes": {
+    "cadence1-47401/summary.json": "71b5ace1c0bbcc540c0df7025b25140cc0ee910c0f3fe9f44721cc8395030732",
+    "cadence1-47401/config.json": "a07a5241fb455fb961c5f887c779723bf98b0d0e4ee25f4893a76ed71ef067af",
+    "cadence1-47401/checkpoints.json": "1024518098ec5b8003a4608798c54f482742a3ffcd212c18b4ede63138476855",
+    "locked.json": "0b9f86ff9955ed1906671dccdb66e46dc6ac6d94cb1fdbba9ab142d5692d7fad",
+    "diagnostics/s47401-cadence0-2M.json": "15cb42eb9aa384ca45d7ff542b3b2e2f83a9b30b24cc4eff14614514c6b3f808",
+    "diagnostics/s47401-cadence0-2M.npz": "fe894ad3f5ec38b3792186d89e60a59d457663ee6d18d9e33045748c81b4b76a",
+    "diagnostics/s47401-cadence0-2M.scores.json": "e3a29582bc97292da060b52cb2c32b5217a9526e754f21f91dbf11a7551ac72c",
+    "diagnostics/s47401-cadence1-2M.json": "5bcd9877a18029167ce8b6f38238539dc7cdc4b6da14f5f52e0593cee6a09826",
+    "diagnostics/s47401-cadence1-2M.npz": "e1d3fbcc6602caaa728e82c518008f70a282587034b6ced325c3dd26ff1738bb",
+    "diagnostics/s47401-cadence1-2M.scores.json": "dce2ef1def7060c5541349e4f3b0a22dc206fbb56b9143a8274d80919ada17ef"
+  },
+  "initial": "724cd24be4719ff8515dea403a26e181d6b01e61b13382dbbf02b26910cb41d4",
+  "A": {
+    "steps": 2000000,
+    "model": "92c7994709757d8e8034769ce3ebda04e4603e67307722e3503593fc165bf8b8",
+    "norm": "baee904851127560eaf9d11c241424a1e6d364cd9c2cf68264e30db8c534453e"
+  }
+}
