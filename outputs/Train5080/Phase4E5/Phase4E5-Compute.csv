@@ -1,0 +1,5 @@
+pair,stage,seed,training_steps,arm,device,elapsed_s,planned_minibatches,used_minibatches,short_updates,first_shortened,iterations,median_logged_kl,min_available_gib,peak_rss_gib,historical_arrays_equal,historical_adam_steps
+1,pilot,47401,2000000,off,cpu,246.29681469999196,78130,78130,0,,313,0.014249483123421669,13.11,1.104,,
+1,pilot,47401,2000000,on,cpu,187.8918917000119,78130,47129,181,25600,313,0.012260893359780312,13.04,1.103,True,47129
+2,replication,48401,2000000,off,cpu,246.25297679999494,78130,78130,0,,313,0.0145341195166111,12.96,1.103,,
+2,replication,48401,2000000,on,cpu,193.02822789999482,78130,50284,160,32000,313,0.01221466064453125,12.99,1.103,True,50284

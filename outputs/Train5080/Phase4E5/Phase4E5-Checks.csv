@@ -1,0 +1,5 @@
+pair,stage,seed,training_steps,arm,pace,upright,ground,balanced,alternating,low_slip,drag_ok,period_ok,lead_ok,symmetry_ok,clearance_ok,gait
+1,pilot,47401,2000000,off,20,20,20,20,20,20,20,20,20,20,20,20
+1,pilot,47401,2000000,on,2,2,2,2,2,2,2,2,2,2,2,2
+2,replication,48401,2000000,off,2,2,2,2,2,2,2,2,2,2,2,2
+2,replication,48401,2000000,on,0,0,0,0,0,0,0,0,0,0,0,0

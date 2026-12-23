@@ -1,0 +1,4 @@
+case,seed,baseline_pass,matched,target_before,target_after,pilot_pass,verdict,delta_post_speed,delta_step_hz,delta_placement_m,delta_landing_bw,delta_unloaded,gate_R0_walk,gate_R1_walk,gate_strict_repair,gate_matched,gate_observed,gate_resolved,gate_lower_rate,gate_longer_placement,gate_no_new_impacts
+cadence,47401,True,16,16,16,False,repair missed,-0.11111459269055297,-0.11411396056313067,-0.01626529536618403,0.1233846731483936,0.009607142857142857,True,True,True,True,True,False,False,False,True
+impact,27401,False,,,,,R0 missed,,,,,,,,,,,,,,
+flight,37401,True,0,,,False,repair missed,,,,,,True,False,False,False,False,False,,,

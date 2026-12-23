@@ -1,0 +1,1 @@
+{"steps":2000000,"group":"impact0","first_rollout":"bd1ce87b3f56cb2dc8329c8e61e6542ee50aa53064592d4f795e8312fbd902e8","metrics":{"action_check":true},"initial":"f561d87d658de4bc21eab7269ba837485eb5d7e9931d6ea5e8106c69e1371bc6","updates":3130,"adam_steps":78130,"elapsed":263.22695069998736,"reloaded":true,"completed":"2026-12-16T02:53:52+00:00","episodes":6937}

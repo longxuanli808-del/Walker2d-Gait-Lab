@@ -1,0 +1,55 @@
+{
+  "study": "p4e06",
+  "phase": "4 only",
+  "role": "Single-seed development pilots. Every case needs a walking baseline, a paired reward repair and later independent validation. No additional seeds, language-model edit, recurrence study or later stage in this run.",
+  "schedule": "Run three cases concurrently. Score R0 on 20 new starts per case before R1. Require at least 16 walking and at least 30% target events among the walking trials. Otherwise retain all failures and skip that R1. Each passing R0 independently triggers one R1 fit. No substitutions or tuning after scoring.",
+  "design": "2M environment steps per fit. CPU PPO, 128 environments, 313 iterations, 10 epochs, 256 minibatch, learning rate 0.0003, no KL stopping. Within each pair initialize from scratch at the same training seed and check the initial parameter hash. Preserve physics, observation, control, termination, normalizer method, trial seeds, walking tests and samples. Use the 2M checkpoint and matching frozen normalizer.",
+  "starts": {
+    "cadence": [
+      47401,
+      460000,
+      460019
+    ],
+    "impact": [
+      27401,
+      461000,
+      461019
+    ],
+    "flight": [
+      37401,
+      462000,
+      462019
+    ]
+  },
+  "origins": {
+    "cadence": {
+      "source": "p4e05",
+      "key": "cadence0-47401",
+      "initial": "724cd24be4719ff8515dea403a26e181d6b01e61b13382dbbf02b26910cb41d4",
+      "checkpoint": {
+        "steps": 2000000,
+        "model": "fc670ea0203f811feb34aaa60ffd045992315180ae62e31e6539eeca5e73b67a",
+        "norm": "2ea1f941f9f41a7feadfeb095f4f6809ce5f6683ca4538a2f308a40f2938dba2"
+      },
+      "config_sha": "5bff66eb01e467b21573f2585a042ec3b465e36733e68e8c5ba9fe13df45e8c8",
+      "reward_sha": "6bcb904fd29862e400e07422e2d74fb6b917f86938cebdabc2f574c3f235d3d4"
+    },
+    "flight": {
+      "source": "p4e03",
+      "key": "cadence1-37401",
+      "initial": "80babfaade675dc56f5327f1e45272b06e7dd3616a8c3f0d5a48b90d56b4ae15",
+      "checkpoint": {
+        "steps": 2000000,
+        "model": "ea459d8c68b1c7add4f454c38b647a063ade02fd775ca472ad9e6136269fd306",
+        "norm": "058a715fd82c24db517a0e2dd1e34f86e16d998f6291fc2042e699639f3b64f4"
+      },
+      "config_sha": "a60b6ac747bc980c1fa8a700f1f8bee39fe57fa2e7cd53a692e92550e9ba5b35",
+      "reward_sha": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa"
+    }
+  },
+  "cadence": "Reuse 4E.5 A as R0. R1 replaces the saturating per-step gain with the existing coverage term based on forward lead and elapsed time. Require >5 verified steps/s and median lead <0.30 m to label the fault. The paired change must reduce cadence by >=0.5 Hz, increase placement by >=5 cm, and cause no new hard landings.",
+  "impact": "New R0 rewards forward swing clearance above 3.5 cm with saturation at 11.5 cm in single support on top of the coverage reward. No bonus for large force. R1 adds a bounded early-stance load penalty. Score a hard landing when the lower empirical 90th percentile of alternating foot strikes exceeds 4 body weights, using peak 20 ms moving averages in the first 80 ms of stance.",
+  "flight": "Reclassify a frozen 4E.3 coverage policy, formerly a cadence repair, as an exploratory flight R0. Apply the 4D flight-specific 20% ceiling to both arms. A fault requires >10% time without support. Also report strict walking <=10% for every arm. R1 adds a 0.50 penalty when neither foot individually bears 5% body weight on the first substep. Independent scoring uses the original 500 Hz traces.",
+  "gates": "Preserve eleven checks, full 8 seconds, score last 7. Each arm needs >=16/20 walks and R1 also needs >=16 strict. Match same starts when both walk within 0.20 m/s speed difference. Need >=10 matches, R0 target rate >=30%, R1 <=10%. No matches means unassessable. Do not count a non-walk as an absent fault.",
+  "limits": "Two R0 checkpoints were selected retrospectively. Several cases share a reward family and the cadence R1 formulation also underlies flight R0. Independent starts test the frozen fits, not generalization across training seeds. Preserve prior work. Review motion separately before accepting any repair."
+}

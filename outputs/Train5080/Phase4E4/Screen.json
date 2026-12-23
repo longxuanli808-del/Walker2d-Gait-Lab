@@ -1,0 +1,15 @@
+{
+  "run": "p4e04",
+  "study": {
+    "cadence": "NOT QUALIFIED"
+  },
+  "source_lock_sha256": "d0652fe3ec2071c7eaa543f776d0740f62b9547f229679a5048b4ad02d486d11",
+  "results_sha256": "6ebb69cd6da13f8a35dc7591c4643deb8238edda5ab6cd27b7cdd2f5e2373e6d",
+  "eligible_for_motion_review": false,
+  "skipped": {
+    "3": "Both 2M pairs must pass before confirmation.",
+    "4": "Both 2M pairs must pass before confirmation."
+  },
+  "promotion": false,
+  "other_cases": false
+}

@@ -1,0 +1,45 @@
+{
+  "role": "Post hoc diagnosis of different seeds and time budgets, excluded from the primary outcome.",
+  "models": [
+    [
+      37401,
+      2000000
+    ],
+    [
+      38401,
+      2000000
+    ],
+    [
+      38401,
+      4000000
+    ]
+  ],
+  "arms": [
+    "cadence0",
+    "cadence1"
+  ],
+  "starts": [
+    435000,
+    435001,
+    435002,
+    435003,
+    435004,
+    435005,
+    435006,
+    435007,
+    435008,
+    435009,
+    435010,
+    435011,
+    435012,
+    435013,
+    435014,
+    435015,
+    435016,
+    435017,
+    435018,
+    435019
+  ],
+  "source": "p4e03",
+  "live_training": false
+}

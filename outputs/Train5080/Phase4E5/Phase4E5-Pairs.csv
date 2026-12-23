@@ -1,0 +1,3 @@
+pair,stage,seed,training_steps,full_off,full_on,walks_off,walks_on,events_off,events_on,matched,walks_off_only,walks_on_only,equal_initial_rollouts_checked
+1,pilot,47401,2000000,20,2,20,2,20,0,2,18,0,4
+2,replication,48401,2000000,2,0,2,0,0,0,0,2,0,5

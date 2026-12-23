@@ -1,0 +1,41 @@
+{
+  "role": "Secondary diagnosis across training seeds at equal budgets, excluded from the primary outcome.",
+  "models": [
+    [
+      47401,
+      2000000
+    ],
+    [
+      48401,
+      2000000
+    ]
+  ],
+  "arms": [
+    "cadence0",
+    "cadence1"
+  ],
+  "starts": [
+    450000,
+    450001,
+    450002,
+    450003,
+    450004,
+    450005,
+    450006,
+    450007,
+    450008,
+    450009,
+    450010,
+    450011,
+    450012,
+    450013,
+    450014,
+    450015,
+    450016,
+    450017,
+    450018,
+    450019
+  ],
+  "source": "p4e05",
+  "live_training": false
+}

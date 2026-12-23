@@ -1,0 +1,1 @@
+{"steps":2000000,"group":"cadence1","first_rollout":"8ce14595f52ba5cbd6607bf5aeeafa3fb9302497144dd1e8396e3acf4cf7b19c","metrics":{"action_check":true},"initial":"18b466d8d640ac6875ea0a746e3c80d4307c7be1065361f9ff97f02f568a77ba","updates":2098,"adam_steps":50284,"elapsed":193.02822789999482,"reloaded":true,"completed":"2026-12-16T02:33:19+00:00","episodes":6338}

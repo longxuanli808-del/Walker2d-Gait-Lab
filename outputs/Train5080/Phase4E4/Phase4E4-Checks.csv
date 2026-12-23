@@ -1,0 +1,5 @@
+pair,case,stage,seed,training_steps,arm,pace,upright,ground,balanced,alternating,low_slip,drag_ok,period_ok,lead_ok,symmetry_ok,clearance_ok,gait,strict_flight_walk
+1,cadence,pilot,47401,2000000,R0,2,2,2,2,2,2,2,2,2,2,2,2,2
+1,cadence,pilot,47401,2000000,R1,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,cadence,replication,48401,2000000,R0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,cadence,replication,48401,2000000,R1,17,17,17,17,17,17,17,17,17,15,17,15,15

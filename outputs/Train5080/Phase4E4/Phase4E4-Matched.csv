@@ -1,0 +1,5 @@
+pair,case,stage,seed,training_steps,arm,matched,speed_m_s,cadence_Hz,placement_cm,weaker_foot_pct,unsupported_pct,new_hard
+1,cadence,pilot,47401,2000000,R0,0,,,,,,
+1,cadence,pilot,47401,2000000,R1,0,,,,,,
+2,cadence,replication,48401,2000000,R0,0,,,,,,
+2,cadence,replication,48401,2000000,R1,0,,,,,,
