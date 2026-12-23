@@ -1,0 +1,15 @@
+{
+ "study":"p4b01",
+ "purpose":"Prospective exploratory extension of Phase 4. Separate rapid support switching and high peak foot load under a 1.30 m/s target. Neither necessarily constitutes a defect outside this specified walking task.",
+ "scope":"Two designed reward comparisons based on prior Phase 4 observations. Neither the target cutoffs nor the task are validated human biomechanical norms. No test of recurrence or history treatment.",
+ "design":"Prespecified assistant-authored rewards, independently trained from matched initial weights. Same stock Walker2d-v5 dynamics, PPO settings and termination per pair. No intermediate selection. The pilot cannot qualify a case.",
+ "cases":{
+  "cadence":"R0 rewards alternating feet without a required spatial lead. R1 gates the bonus by lead and discourages early switches. Screen >5 support changes/s. A switch is a change of side between qualifying exclusive support periods. This measures cadence, not literal step length.",
+  "impact":"R0 tracks speed, posture and exchange with half-weight support shaping. R1 adds vertical and angular stabilization, stronger support shaping and a short smoothed load cost. Test maximum 20 ms moving mean of both foot normal forces >4 body weights. This is not a claim about a specific instant of touchdown."
+ },
+ "schedule":"6 pairs. Pilot 7101/7102 at 2M per policy, then validations 8101/8102 and 9101/9102 at 10M per policy. CPU PPO. 88M steps. No external model calls.",
+ "starts":"20 matched initial states per pair. Pilot starts at 170000 and 170100. Validation starts at 180000 and 180100. Replications of one case share resets. Exclude these starts and the preview range from subsequent tests.",
+ "measurement":"Use Phase 3 detector thresholds under specification only. Decision rules from protocol.py supersede the old study decision in rules.json. Ignore the first second of 8 s. Sample forces at 500 Hz. Load windows are 10 samples with stride 1. Require both arms eligible, full, 1 to 1.6 m/s and speed difference <=0.20 m/s for each paired start.",
+ "decision":"Require >=10 matched starts, R0 event rate >=30% and R1 <=10% among matches plus >=16/20 R1 passes on the complete walking screen in BOTH validation training pairs. Report all failures, incomplete starts and other gait markers.",
+ "preview":"Deterministic 8 s samples at 25 fps from 191000, resetting at termination. Metrics describe the first episode. Only a full first episode reports support measurements, after excluding one second. Preview data have no role in scoring. Raw reward represents mean per step of current rollout, with different reward functions. Policy optimization values describe the latest update."
+}

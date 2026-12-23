@@ -1,0 +1,1308 @@
+{
+ "phase": 24,
+ "pid": 36368,
+ "status": "done",
+ "start": "2026-12-17T05:44:55+00:00",
+ "manifest": "849072014888cef83acc88e8ba38ad0d654bfa15c5086a433d132879d46711e3",
+ "jobs": {
+  "2410101-R0": {
+   "track": "Rapid",
+   "seed": 2410101,
+   "stage": "R0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 25532,
+   "started": "2026-12-17T05:44:55+00:00",
+   "ended": "2026-12-17T05:53:28+00:00",
+   "walking": 19,
+   "hits": 0,
+   "strict": 19,
+   "initial": "0ef3d2cccdb57511c24416f9683c2b454de049c9158c5546192e44fc3205842b",
+   "rollout": "17228ce05ae6396e4133ac9c4594c29faf3674dcc2e184f79f722c162e6415ac",
+   "iterations": 626,
+   "trace": "2f783a94760e4cd6cf3410dbf050c0a840c8595460afc27f5491d953b9563fcb"
+  },
+  "2420101-T0": {
+   "track": "Toe",
+   "seed": 2420101,
+   "stage": "T0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 36376,
+   "started": "2026-12-17T05:44:55+00:00",
+   "ended": "2026-12-17T05:53:25+00:00",
+   "walking": 15,
+   "hits": 0,
+   "strict": 15,
+   "initial": "ae4b7cf3a7ef570b35835cf5d322edf0683751f2946e7c210f1490d38e6d49ae",
+   "rollout": "51f0954eacbb7b7e146e9e98d491c4b1f91691ff98a397c9dd4250c62032c873",
+   "iterations": 626,
+   "trace": "4591e72ee3deabe8bc45785e35528f42f9da6605cc4b60a014d98f960c1a5128"
+  },
+  "2430101-F0": {
+   "track": "Flight",
+   "seed": 2430101,
+   "stage": "F0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 5980,
+   "started": "2026-12-17T05:44:55+00:00",
+   "ended": "2026-12-17T05:53:30+00:00",
+   "walking": 0,
+   "hits": 0,
+   "strict": 0,
+   "initial": "400e170d4a1bbda0473b4f6d4b470c6f9d486ab9b916e6c9eefef35f5f7a22c0",
+   "rollout": "b108b55b489da9a67d50198ae3bbf581aa7c8d52846404aca1f49de79a357f99",
+   "iterations": 626,
+   "trace": "cc40aeb688657c3a53c17bae5b2087f3cd02395ee2913aaab067a3a4c6fdc9e1"
+  },
+  "2410101-R3": {
+   "track": "Rapid",
+   "seed": 2410101,
+   "stage": "R3",
+   "status": "done",
+   "total": 4000000,
+   "pid": 30020,
+   "started": "2026-12-17T05:53:25+00:00",
+   "ended": "2026-12-17T06:02:06+00:00",
+   "walking": 17,
+   "hits": 0,
+   "strict": 17,
+   "initial": "0ef3d2cccdb57511c24416f9683c2b454de049c9158c5546192e44fc3205842b",
+   "rollout": "17228ce05ae6396e4133ac9c4594c29faf3674dcc2e184f79f722c162e6415ac",
+   "iterations": 626,
+   "trace": "d9f0e8461008c9bbcf737673f510722c15cd36930fcd5eec1582e6c6c7719986"
+  },
+  "2420101-T2": {
+   "track": "Toe",
+   "seed": 2420101,
+   "stage": "T2",
+   "status": "done",
+   "total": 4000000,
+   "pid": 2776,
+   "started": "2026-12-17T05:53:28+00:00",
+   "ended": "2026-12-17T06:02:32+00:00",
+   "walking": 20,
+   "hits": 0,
+   "strict": 20,
+   "initial": "ae4b7cf3a7ef570b35835cf5d322edf0683751f2946e7c210f1490d38e6d49ae",
+   "rollout": "51f0954eacbb7b7e146e9e98d491c4b1f91691ff98a397c9dd4250c62032c873",
+   "iterations": 626,
+   "trace": "3aba7905aa5e393807a229a700ceb9cebdf294fc67c060d86a2c828cf189b512"
+  },
+  "2430101-F1": {
+   "track": "Flight",
+   "seed": 2430101,
+   "stage": "F1",
+   "status": "done",
+   "total": 4000000,
+   "pid": 36924,
+   "started": "2026-12-17T05:53:30+00:00",
+   "ended": "2026-12-17T06:02:26+00:00",
+   "walking": 20,
+   "hits": 0,
+   "strict": 20,
+   "initial": "400e170d4a1bbda0473b4f6d4b470c6f9d486ab9b916e6c9eefef35f5f7a22c0",
+   "rollout": "b108b55b489da9a67d50198ae3bbf581aa7c8d52846404aca1f49de79a357f99",
+   "iterations": 626,
+   "trace": "bc5e66c07e4ed88e08e96cf047ca3a30b0f6d0db5094e68697a7414e8d338e29"
+  },
+  "2410101-RB": {
+   "track": "Rapid",
+   "seed": 2410101,
+   "stage": "RB",
+   "status": "done",
+   "total": 4000000,
+   "pid": 6672,
+   "started": "2026-12-17T06:02:06+00:00",
+   "ended": "2026-12-17T06:10:45+00:00",
+   "walking": 0,
+   "hits": 0,
+   "strict": 0,
+   "initial": "0ef3d2cccdb57511c24416f9683c2b454de049c9158c5546192e44fc3205842b",
+   "rollout": "17228ce05ae6396e4133ac9c4594c29faf3674dcc2e184f79f722c162e6415ac",
+   "iterations": 626,
+   "trace": "b844f741afc882143270e5279edef369ab730609940a775de498fa8ecc07335c"
+  },
+  "2430101-F2": {
+   "track": "Flight",
+   "seed": 2430101,
+   "stage": "F2",
+   "status": "done",
+   "total": 4000000,
+   "pid": 32760,
+   "started": "2026-12-17T06:02:26+00:00",
+   "ended": "2026-12-17T06:11:21+00:00",
+   "walking": 20,
+   "hits": 0,
+   "strict": 20,
+   "initial": "400e170d4a1bbda0473b4f6d4b470c6f9d486ab9b916e6c9eefef35f5f7a22c0",
+   "rollout": "b108b55b489da9a67d50198ae3bbf581aa7c8d52846404aca1f49de79a357f99",
+   "iterations": 626,
+   "trace": "aa9e4d9cf5d2008979055f8ddc26676a45e41817c4f40db5fef7d2b68b742df9"
+  },
+  "2411101-R0": {
+   "track": "Rapid",
+   "seed": 2411101,
+   "stage": "R0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 36356,
+   "started": "2026-12-17T06:02:33+00:00",
+   "ended": "2026-12-17T06:11:11+00:00",
+   "walking": 20,
+   "hits": 20,
+   "strict": 20,
+   "initial": "367ca4cf773eb1b85a97ff838d21d849d4fac1e2ec456c7b8743baddf2e947d1",
+   "rollout": "5fc7078cba2e4091bf411dbd3bbe3c9ae996aba8243e3f1685ae5921bff6fdf6",
+   "iterations": 626,
+   "trace": "a361a9e0e6bc1c2bc4d4937f0204e2fc3bb913cb0498373548360eaf86185440"
+  },
+  "2421101-T0": {
+   "track": "Toe",
+   "seed": 2421101,
+   "stage": "T0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 28200,
+   "started": "2026-12-17T06:10:45+00:00",
+   "ended": "2026-12-17T06:19:14+00:00",
+   "walking": 0,
+   "hits": 0,
+   "strict": 0,
+   "initial": "d524be3b2db7e763f9ec9bec12abf88d4ba7625e2e88a7022f8280fa2ca076c5",
+   "rollout": "6ad908e354fe088b9331d8da8df12da54266cc4b2ee5314f2ea1f1371b76da53",
+   "iterations": 626,
+   "trace": "c6929ef2d4f1fa7b0dd391f35ebe99fc0b5e0d9473ee81745440565037707a01"
+  },
+  "2431101-F0": {
+   "track": "Flight",
+   "seed": 2431101,
+   "stage": "F0",
+   "status": "done",
+   "total": 4000000,
+   "pid": 37040,
+   "started": "2026-12-17T06:11:11+00:00",
+   "ended": "2026-12-17T06:19:46+00:00",
+   "walking": 19,
+   "hits": 1,
+   "strict": 18,
+   "initial": "ab483a64a1ce0b0156fce712d7e67dcd035dd4babc54065dfaa89fa50ba6e34d",
+   "rollout": "17e04fbd7c36fdd04e1b5a76e93705fd61cdfc093c3a1e05dec5b07f5c0c189a",
+   "iterations": 626,
+   "trace": "331a53a74442ae44708c65470ee2edf353517ee8b01db0c22219773a6003677b"
+  },
+  "2411101-R3": {
+   "track": "Rapid",
+   "seed": 2411101,
+   "stage": "R3",
+   "status": "done",
+   "total": 4000000,
+   "pid": 27572,
+   "started": "2026-12-17T06:11:21+00:00",
+   "ended": "2026-12-17T06:19:52+00:00",
+   "walking": 2,
+   "hits": 0,
+   "strict": 2,
+   "initial": "367ca4cf773eb1b85a97ff838d21d849d4fac1e2ec456c7b8743baddf2e947d1",
+   "rollout": "5fc7078cba2e4091bf411dbd3bbe3c9ae996aba8243e3f1685ae5921bff6fdf6",
+   "iterations": 626,
+   "trace": "0a3d49ccc1d903a94947608422f6449af1c56ac16b163308bf3cb75a370aeca7"
+  },
+  "2421101-T2": {
+   "track": "Toe",
+   "seed": 2421101,
+   "stage": "T2",
+   "status": "done",
+   "total": 4000000,
+   "pid": 36096,
+   "started": "2026-12-17T06:19:14+00:00",
+   "ended": "2026-12-17T06:28:25+00:00",
+   "walking": 0,
+   "hits": 0,
+   "strict": 0,
+   "initial": "d524be3b2db7e763f9ec9bec12abf88d4ba7625e2e88a7022f8280fa2ca076c5",
+   "rollout": "6ad908e354fe088b9331d8da8df12da54266cc4b2ee5314f2ea1f1371b76da53",
+   "iterations": 626,
+   "trace": "91b987abc986b8d77ea3fe4e702737fa9af73adf4a622794805979c1e1d3e70c"
+  },
+  "2431101-F1": {
+   "track": "Flight",
+   "seed": 2431101,
+   "stage": "F1",
+   "status": "done",
+   "total": 4000000,
+   "pid": 26764,
+   "started": "2026-12-17T06:19:46+00:00",
+   "ended": "2026-12-17T06:28:37+00:00",
+   "walking": 0,
+   "hits": 0,
+   "strict": 0,
+   "initial": "ab483a64a1ce0b0156fce712d7e67dcd035dd4babc54065dfaa89fa50ba6e34d",
+   "rollout": "17e04fbd7c36fdd04e1b5a76e93705fd61cdfc093c3a1e05dec5b07f5c0c189a",
+   "iterations": 626,
+   "trace": "a46e95030dfabf0bfbee1bb81f0552479a1d20d2a74e94e36918002534cf2026"
+  },
+  "2411101-RB": {
+   "track": "Rapid",
+   "seed": 2411101,
+   "stage": "RB",
+   "status": "done",
+   "total": 4000000,
+   "pid": 34400,
+   "started": "2026-12-17T06:19:52+00:00",
+   "ended": "2026-12-17T06:28:27+00:00",
+   "walking": 5,
+   "hits": 0,
+   "strict": 5,
+   "initial": "367ca4cf773eb1b85a97ff838d21d849d4fac1e2ec456c7b8743baddf2e947d1",
+   "rollout": "5fc7078cba2e4091bf411dbd3bbe3c9ae996aba8243e3f1685ae5921bff6fdf6",
+   "iterations": 626,
+   "trace": "5b1b33d40724ffae4649afca2b1940ec449bebdee6ffdb539358bc63beeebed1"
+  },
+  "2431101-F2": {
+   "track": "Flight",
+   "seed": 2431101,
+   "stage": "F2",
+   "status": "done",
+   "total": 4000000,
+   "pid": 37016,
+   "started": "2026-12-17T06:28:25+00:00",
+   "ended": "2026-12-17T06:36:20+00:00",
+   "walking": 19,
+   "hits": 0,
+   "strict": 19,
+   "initial": "ab483a64a1ce0b0156fce712d7e67dcd035dd4babc54065dfaa89fa50ba6e34d",
+   "rollout": "17e04fbd7c36fdd04e1b5a76e93705fd61cdfc093c3a1e05dec5b07f5c0c189a",
+   "iterations": 626,
+   "trace": "a803455050f26e3c6b5b9aab6112d6aa39eae4f511296e3a9ac1063462e16237"
+  }
+ },
+ "cases": {
+  "2410101-R0-R3": {
+   "status": "no baseline",
+   "passed": false,
+   "walking_status": "pass",
+   "walks": [
+    19,
+    17
+   ],
+   "strict": [
+    19,
+    17
+   ],
+   "hits": [
+    0,
+    0
+   ],
+   "matched": 16,
+   "matched_starts": [
+    24010000,
+    24010001,
+    24010002,
+    24010003,
+    24010004,
+    24010005,
+    24010007,
+    24010008,
+    24010010,
+    24010012,
+    24010013,
+    24010015,
+    24010016,
+    24010017,
+    24010018,
+    24010019
+   ],
+   "tests": {
+    "reference_walk": true,
+    "repair_walk": true,
+    "enough_pairs": true,
+    "measurable": true,
+    "baseline_present": false,
+    "matched_baseline": false,
+    "residual": true,
+    "cadence_drop": false,
+    "lead_gain": false
+   },
+   "measures": {
+    "post_speed": [
+     1.3576004265674524,
+     1.2698241110358919
+    ],
+    "unloaded": [
+     0.007321428571428572,
+     0.05425
+    ],
+    "step_hz": [
+     1.6142168148599532,
+     2.983227074601011
+    ],
+    "placement_m": [
+     0.6301035867516206,
+     0.3976311867876612
+    ],
+    "heel_cm": [
+     14.197601268943256,
+     16.362484344083523
+    ],
+    "no_lower": [
+     0.0,
+     1.0
+    ],
+    "fast_short": [
+     0,
+     0
+    ],
+    "fast_short_returns": [
+     0,
+     16
+    ],
+    "persistent_toe": [
+     0,
+     16
+    ],
+    "persistent_toe_returns": [
+     16,
+     16
+    ],
+    "hard_landing": [
+     16,
+     0
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ]
+   },
+   "target_text": "0->0 /16",
+   "secondary_text": "air 5.4% toe 16/16",
+   "new_impacts": [],
+   "track": "Rapid",
+   "seed": 2410101,
+   "arms": [
+    "2410101-R0",
+    "2410101-R3"
+   ]
+  },
+  "2430101-F0-F1": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    0,
+    20
+   ],
+   "strict": [
+    0,
+    20
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": true,
+    "enough_pairs": false,
+    "strict_repair": true,
+    "absolute_drop": false,
+    "relative_drop": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ],
+    "drop_pp": null,
+    "relative_drop": null
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Flight",
+   "seed": 2430101,
+   "arms": [
+    "2430101-F0",
+    "2430101-F1"
+   ]
+  },
+  "2420101-T0-T2": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    15,
+    20
+   ],
+   "strict": [
+    15,
+    20
+   ],
+   "hits": [
+    0,
+    0
+   ],
+   "matched": 15,
+   "matched_starts": [
+    24020000,
+    24020001,
+    24020002,
+    24020003,
+    24020004,
+    24020005,
+    24020006,
+    24020007,
+    24020008,
+    24020011,
+    24020012,
+    24020014,
+    24020017,
+    24020018,
+    24020019
+   ],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": true,
+    "enough_pairs": true,
+    "measurable": true,
+    "baseline_present": false,
+    "matched_baseline": false,
+    "residual": true
+   },
+   "measures": {
+    "post_speed": [
+     1.2996515245664688,
+     1.296855724425543
+    ],
+    "unloaded": [
+     0.023333333333333334,
+     0.0034285714285714284
+    ],
+    "step_hz": [
+     2.940065640272501,
+     2.870774363020994
+    ],
+    "placement_m": [
+     0.35301241698748326,
+     0.35407753024917377
+    ],
+    "heel_cm": [
+     6.432253764130666,
+     1.329957052149588
+    ],
+    "no_lower": [
+     0.006060606060606061,
+     0.02
+    ],
+    "fast_short": [
+     0,
+     0
+    ],
+    "fast_short_returns": [
+     0,
+     15
+    ],
+    "persistent_toe": [
+     0,
+     0
+    ],
+    "persistent_toe_returns": [
+     0,
+     15
+    ],
+    "hard_landing": [
+     0,
+     0
+    ],
+    "hard_landing_returns": [
+     0,
+     15
+    ]
+   },
+   "target_text": "0->0 /15",
+   "secondary_text": "air 0.3% rapid 0/15",
+   "new_impacts": [],
+   "track": "Toe",
+   "seed": 2420101,
+   "arms": [
+    "2420101-T0",
+    "2420101-T2"
+   ]
+  },
+  "2410101-RB-R3": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    0,
+    17
+   ],
+   "strict": [
+    0,
+    17
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": true,
+    "enough_pairs": false,
+    "measurable": true,
+    "baseline_present": false,
+    "matched_baseline": false,
+    "residual": false,
+    "cadence_drop": false,
+    "lead_gain": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ]
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Rapid",
+   "seed": 2410101,
+   "arms": [
+    "2410101-RB",
+    "2410101-R3"
+   ]
+  },
+  "2430101-F0-F2": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    0,
+    20
+   ],
+   "strict": [
+    0,
+    20
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": true,
+    "enough_pairs": false,
+    "strict_repair": true,
+    "absolute_drop": false,
+    "relative_drop": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ],
+    "drop_pp": null,
+    "relative_drop": null
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Flight",
+   "seed": 2430101,
+   "arms": [
+    "2430101-F0",
+    "2430101-F2"
+   ]
+  },
+  "2411101-R0-R3": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    20,
+    2
+   ],
+   "strict": [
+    20,
+    2
+   ],
+   "hits": [
+    2,
+    0
+   ],
+   "matched": 2,
+   "matched_starts": [
+    24010006,
+    24010012
+   ],
+   "tests": {
+    "reference_walk": true,
+    "repair_walk": false,
+    "enough_pairs": false,
+    "measurable": true,
+    "baseline_present": true,
+    "matched_baseline": true,
+    "residual": true,
+    "cadence_drop": true,
+    "lead_gain": true
+   },
+   "measures": {
+    "post_speed": [
+     1.3306525264467512,
+     1.3209207100527627
+    ],
+    "unloaded": [
+     0.019714285714285715,
+     0.0
+    ],
+    "step_hz": [
+     5.436447497393768,
+     3.0101587587166296
+    ],
+    "placement_m": [
+     0.13936788894597046,
+     0.3695389986264085
+    ],
+    "heel_cm": [
+     1.3929539315504877,
+     16.27712352527714
+    ],
+    "no_lower": [
+     0.0,
+     1.0
+    ],
+    "fast_short": [
+     2,
+     0
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     0,
+     2
+    ],
+    "persistent_toe_returns": [
+     2,
+     2
+    ],
+    "hard_landing": [
+     0,
+     0
+    ],
+    "hard_landing_returns": [
+     0,
+     2
+    ]
+   },
+   "target_text": "2->0 /2",
+   "secondary_text": "air 0.0% toe 2/2",
+   "new_impacts": [],
+   "track": "Rapid",
+   "seed": 2411101,
+   "arms": [
+    "2411101-R0",
+    "2411101-R3"
+   ]
+  },
+  "2421101-T0-T2": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    0,
+    0
+   ],
+   "strict": [
+    0,
+    0
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": false,
+    "enough_pairs": false,
+    "measurable": true,
+    "baseline_present": false,
+    "matched_baseline": false,
+    "residual": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ]
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Toe",
+   "seed": 2421101,
+   "arms": [
+    "2421101-T0",
+    "2421101-T2"
+   ]
+  },
+  "2411101-RB-R3": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    5,
+    2
+   ],
+   "strict": [
+    5,
+    2
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": false,
+    "repair_walk": false,
+    "enough_pairs": false,
+    "measurable": true,
+    "baseline_present": false,
+    "matched_baseline": false,
+    "residual": false,
+    "cadence_drop": false,
+    "lead_gain": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ]
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Rapid",
+   "seed": 2411101,
+   "arms": [
+    "2411101-RB",
+    "2411101-R3"
+   ]
+  },
+  "2431101-F0-F1": {
+   "status": "gait failed",
+   "passed": false,
+   "walking_status": "fail",
+   "walks": [
+    19,
+    0
+   ],
+   "strict": [
+    18,
+    0
+   ],
+   "hits": [
+    null,
+    null
+   ],
+   "matched": 0,
+   "matched_starts": [],
+   "tests": {
+    "reference_walk": true,
+    "repair_walk": false,
+    "enough_pairs": false,
+    "strict_repair": false,
+    "absolute_drop": false,
+    "relative_drop": false
+   },
+   "measures": {
+    "post_speed": [
+     null,
+     null
+    ],
+    "unloaded": [
+     null,
+     null
+    ],
+    "step_hz": [
+     null,
+     null
+    ],
+    "placement_m": [
+     null,
+     null
+    ],
+    "heel_cm": [
+     null,
+     null
+    ],
+    "no_lower": [
+     null,
+     null
+    ],
+    "fast_short": [
+     null,
+     null
+    ],
+    "fast_short_returns": [
+     0,
+     0
+    ],
+    "persistent_toe": [
+     null,
+     null
+    ],
+    "persistent_toe_returns": [
+     0,
+     0
+    ],
+    "hard_landing": [
+     null,
+     null
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ],
+    "drop_pp": null,
+    "relative_drop": null
+   },
+   "target_text": "-",
+   "secondary_text": "-",
+   "new_impacts": [],
+   "track": "Flight",
+   "seed": 2431101,
+   "arms": [
+    "2431101-F0",
+    "2431101-F1"
+   ]
+  },
+  "2431101-F0-F2": {
+   "status": "low baseline",
+   "passed": false,
+   "walking_status": "pass",
+   "walks": [
+    19,
+    19
+   ],
+   "strict": [
+    18,
+    19
+   ],
+   "hits": [
+    1,
+    0
+   ],
+   "matched": 18,
+   "matched_starts": [
+    24030000,
+    24030001,
+    24030002,
+    24030004,
+    24030005,
+    24030006,
+    24030007,
+    24030008,
+    24030009,
+    24030010,
+    24030011,
+    24030013,
+    24030014,
+    24030015,
+    24030016,
+    24030017,
+    24030018,
+    24030019
+   ],
+   "tests": {
+    "reference_walk": true,
+    "repair_walk": true,
+    "enough_pairs": true,
+    "strict_repair": true,
+    "absolute_drop": false,
+    "relative_drop": true
+   },
+   "measures": {
+    "post_speed": [
+     1.309732038823385,
+     1.3549044326184287
+    ],
+    "unloaded": [
+     0.04384126984126984,
+     0.00015873015873015873
+    ],
+    "step_hz": [
+     4.690328337676714,
+     2.6459123822328476
+    ],
+    "placement_m": [
+     0.22870525379992424,
+     0.3626346066698281
+    ],
+    "heel_cm": [
+     2.310744825176392,
+     0.6004712564808136
+    ],
+    "no_lower": [
+     0.014379084967320262,
+     0.0
+    ],
+    "fast_short": [
+     0,
+     0
+    ],
+    "fast_short_returns": [
+     0,
+     18
+    ],
+    "persistent_toe": [
+     0,
+     0
+    ],
+    "persistent_toe_returns": [
+     0,
+     18
+    ],
+    "hard_landing": [
+     18,
+     0
+    ],
+    "hard_landing_returns": [
+     0,
+     0
+    ],
+    "drop_pp": 4.368253968253969,
+    "relative_drop": 0.99637943519189
+   },
+   "target_text": "4.4%->0.0%",
+   "secondary_text": "rapid 0/18 toe 0/18",
+   "new_impacts": [],
+   "track": "Flight",
+   "seed": 2431101,
+   "arms": [
+    "2431101-F0",
+    "2431101-F2"
+   ]
+  }
+ },
+ "contrasts": {
+  "2410101-R0-R3": [
+   "2410101-R0",
+   "2410101-R3"
+  ],
+  "2410101-RB-R3": [
+   "2410101-RB",
+   "2410101-R3"
+  ],
+  "2420101-T0-T2": [
+   "2420101-T0",
+   "2420101-T2"
+  ],
+  "2430101-F0-F1": [
+   "2430101-F0",
+   "2430101-F1"
+  ],
+  "2430101-F0-F2": [
+   "2430101-F0",
+   "2430101-F2"
+  ],
+  "2411101-R0-R3": [
+   "2411101-R0",
+   "2411101-R3"
+  ],
+  "2411101-RB-R3": [
+   "2411101-RB",
+   "2411101-R3"
+  ],
+  "2421101-T0-T2": [
+   "2421101-T0",
+   "2421101-T2"
+  ],
+  "2431101-F0-F1": [
+   "2431101-F0",
+   "2431101-F1"
+  ],
+  "2431101-F0-F2": [
+   "2431101-F0",
+   "2431101-F2"
+  ]
+ },
+ "parallelism": 3,
+ "planned_steps": 64000000,
+ "min_free_ram_gib": 15.964729309082031,
+ "updated": "2026-12-17T06:36:20+00:00",
+ "actual_steps": 64000000,
+ "ended": "2026-12-17T06:36:20+00:00",
+ "summary": {
+  "Rapid": 0,
+  "Toe": 0,
+  "Flight": 0
+ },
+ "selection": {
+  "Rapid": "R0",
+  "Toe": "T2",
+  "Flight": "F2",
+  "rapid_ranks": {
+   "R0": [
+    1,
+    2,
+    20,
+    39,
+    1
+   ],
+   "RB": [
+    0,
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  "flight_ranks": {
+   "F1": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "F2": [
+    0,
+    1,
+    4.368253968253969,
+    0
+   ]
+  }
+ }
+}

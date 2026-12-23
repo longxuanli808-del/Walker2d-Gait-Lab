@@ -1,0 +1,14 @@
+{
+  "710001": {
+    "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+    "common_rollout": "c468e845eb5db0e5f73a9fb6161a57029a0c663f2b121c6f5d435650d23d27f6"
+  },
+  "710002": {
+    "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+    "common_rollout": "9b7bc576d510950487634d4eb8fff6dc2858d251fc6e7964891e48ec8ed3c1cf"
+  },
+  "710003": {
+    "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+    "common_rollout": "31970fdc0fc7483bb888070ef0dd899d43c8c6880107b7b9ed99f0dcdd674f73"
+  }
+}

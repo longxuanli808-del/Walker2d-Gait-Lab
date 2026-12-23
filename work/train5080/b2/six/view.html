@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B2 · 六方块角色</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#13294b;background:#e1ecfb;font:15px/1.45 system-ui,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{position:relative;height:100vh;height:100dvh;min-height:500px;overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none;outline-offset:-4px}
+canvas.drag{cursor:grabbing}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{padding:9px 15px;font-size:14px;font-weight:600;border:0;background:transparent;border-radius:11px;white-space:nowrap}
+button:hover{background:#fff9}
+button[aria-pressed=true],#play{color:#fff;background:#13294b;box-shadow:0 3px 6px #13294b16}
+button:focus-visible,input:focus-visible{outline:3px solid #eb5906;outline-offset:1px}
+header,footer{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:clamp(14px,3.4vw,44px);pointer-events:none}
+header{top:0;align-items:flex-start}
+h1{font-size:clamp(21px,2.1vw,32px);letter-spacing:-.025em;line-height:1.22;margin:0 0 7px;display:flex;align-items:center;gap:.55em}
+i{font-style:normal;display:inline-block;color:#f05b05;font-weight:850;letter-spacing:-.04em}
+p{margin:0;font-size:13px;font-weight:500;color:#476182}
+nav,.tools{pointer-events:auto;display:flex;align-items:center;background:#f7fbffcc;box-shadow:0 8px 28px #1734500c,inset 0 0 0 1px #fff9;border-radius:15px;padding:5px;gap:1px}
+footer{bottom:0;flex-direction:column;gap:12px;padding-bottom:clamp(13px,3vh,32px)}
+.tools{padding:8px;gap:9px;max-width:100%;width:510px}
+input{min-width:50px;flex:1;accent-color:#ee5a00}
+#play{min-width:97px;display:flex;align-items:center;justify-content:center;gap:8px}
+#play svg{height:12px;width:12px;fill:currentColor}
+#rate{min-width:59px;padding-inline:6px}
+.divider{height:20px;width:1px;background:#13294b22}
+#hint{font-size:12px;letter-spacing:.02em;color:#3c5476}
+@media(max-width:670px){header{flex-direction:column;align-items:center;gap:14px;text-align:center}h1{justify-content:center;margin:0 0 3px}nav button{padding:7px 16px}header p{font-size:12px}.tools{gap:3px}button{padding:9px 10px;font-size:13px}#play{min-width:80px}#rate{min-width:51px}footer{gap:7px}#hint{font-size:11px}}
+@media(max-height:580px){header{flex-direction:row;justify-content:space-between;text-align:left;padding-top:10px}header p,#hint{display:none}footer{padding-bottom:10px}header nav button{padding:6px 8px}h1{font-size:17px}}
+</style>
+<main>
+<canvas tabindex="0" aria-label="B2 六方块角色。拖动旋转，方向键切换视角。" id="stage"></canvas>
+<header>
+<div><h1><i>B2</i>六方块角色</h1><p>造型与摆腿示意 · 动作为手工编排</p></div>
+<nav id="views" aria-label="观察角度"><button data-deg="0">正面</button><button data-deg="40">斜侧</button><button data-deg="90">侧面</button><button data-deg="180">背面</button></nav>
+</header>
+<footer>
+<div class="tools">
+<button id="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path id="symbol" d="M1 0L12 6 1 12Z"/></svg><span id="label">迈步</span></button>
+<input id="time" type="range" aria-label="动作进度" min="0" max="1000" value="500">
+<button id="rate" title="切换速度">1×</button><span class="divider"></span><button id="stand" aria-pressed="false">站立</button>
+</div>
+<p id="hint">拖动旋转视角　·　双击画面复位　·　空格播放或暂停</p>
+</footer>
+</main>
+<script>
+/*STUDIO*/
+const rig=/*RIG*/;
+const el=id=>document.getElementById(id),canvas=el('stage'),ctx=canvas.getContext('2d'),slider=el('time'),map=new Image();
+const rad=Math.PI/180,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),duration=(rig.motion.frames.length-1)/rig.motion.fps;
+const views=Array.from(el('views').children);
+let yaw=40*rad,pitch=.145,t=.5,go=false,rate=1,last=0,ticket=0,drag=null,loaded=false;
+function paint(){
+ if(!loaded)return;
+ const w=canvas.width,h=canvas.height,px=h/canvas.clientHeight;
+ const top=el('views').getBoundingClientRect().bottom-canvas.getBoundingClientRect().top;
+ const foot=canvas.getBoundingClientRect().bottom-document.querySelector('footer').getBoundingClientRect().top;
+ const v=clamp((h-(top+foot)*px),.28*h,h);
+ const scale=Math.min(v/(1.55+Math.sin(pitch)*.23),w/1.27);
+ studio(ctx,w,h);
+ sixDraw(ctx,rig,map,w*.5,(h+(top-foot)*px)*.5,scale,yaw,pitch,t);
+ for(const b of views)b.setAttribute('aria-pressed',Math.cos(yaw-Number(b.dataset.deg)*rad)>.9998?'true':'false');
+ el('stand').setAttribute('aria-pressed',String(t==null));
+ el('label').textContent=go?'暂停':'迈步';el('symbol').setAttribute('d',go?'M1 0h4v12H1zM7 0h4v12H7z':'M1 0L12 6 1 12Z');
+ slider.value=Math.round((t??0)*1000)
+}
+function size(){
+ const d=Math.min(devicePixelRatio||1,2);
+ canvas.width=Math.round(canvas.clientWidth*d);canvas.height=Math.round(canvas.clientHeight*d);paint()
+}
+function frame(now){
+ if(!go)return;
+ if(last)t=(t+Math.min(75,now-last)*rate/(1000*duration))%1;
+ last=now;paint();ticket=requestAnimationFrame(frame)
+}
+function play(enabled){
+ go=enabled;last=0;cancelAnimationFrame(ticket);
+ if(go){if(t===null)t=.25;ticket=requestAnimationFrame(frame)}
+ paint()
+}
+function turn(a,b){yaw=a;pitch=clamp(b,.005,1.18);paint()}
+for(const b of views)b.onclick=()=>turn(Number(b.dataset.deg)*rad,b.dataset.deg==="40"?.145:.057);
+el('play').onclick=()=>play(!go);
+el('stand').onclick=()=>{t=null;play(false)};
+el('rate').onclick=()=>{rate=rate===1?.5:rate===.5?.25:1;el('rate').textContent=rate+'×'};
+slider.oninput=()=>{t=slider.value/1000;play(false)};
+canvas.onpointerdown=e=>{if(drag||e.button!==0)return;canvas.setPointerCapture(e.pointerId);canvas.classList.add('drag');drag=[e.clientX,e.clientY,yaw,pitch,e.pointerId]};
+canvas.onpointermove=e=>{if(drag&&drag[4]===e.pointerId)turn(drag[2]-(e.clientX-drag[0])*.010,drag[3]+(e.clientY-drag[1])*.006)};
+canvas.onlostpointercapture=()=>{canvas.classList.remove('drag');drag=null};
+canvas.ondblclick=()=>turn(40*rad,.145);
+window.addEventListener('resize',size);
+window.addEventListener('keydown',e=>{
+ if(e.target.tagName==='INPUT'||e.target.tagName==='BUTTON')return;
+ if(e.key===' '){e.preventDefault();play(!go)}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();turn(yaw+(e.key==='ArrowLeft'?-1:1)*10*rad,pitch)}
+});
+map.onload=()=>{loaded=true;size()};
+map.src="data:image/png;base64,/*ATLAS*/";
+</script></html>

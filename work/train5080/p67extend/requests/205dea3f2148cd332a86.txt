@@ -1,0 +1,215 @@
+Choose two reward coefficients to improve speed tracking in Walker2d-v5 while preserving the controller's walking behavior.
+
+PPO continues from a fixed checkpoint of a trained walking controller, retaining its weights, Adam state and normalization. The new command input begins with zero weights. The policy sees the current speed command alongside the 17 native observations. Each trial lasts eight seconds. Four two-second blocks request 1.30 m/s, then 1.10 and 1.50 m/s in either order, then 1.30 m/s. The action at each step uses that step's command.
+
+A successful trial requires a full upright forward walk with regular alternating steps. Both feet should clear the floor on swing, land ahead in turn and share the load. Maintain similar steps on each side and avoid dragging or slipping. An early fall or standing still fails. Tracking is scored from forward displacement over 35 nonoverlapping 0.20-second windows after the first second, including transitions. Mean absolute error must be at most 0.15 m/s and mean speed in the high block must exceed mean speed in the low block by at least 0.15 m/s.
+
+Both coefficients currently equal zero. Before each action, set self.tracking_target in the reward below to 1.30 + speed_weight * min(1, n / 500000) * (current_command - 1.30). Here n counts new environment transitions across all parallel environments before the current action, starting at zero and continuing across episode resets. This changes only the reference used in the existing speed error. All other uses of TARGET stay fixed at 1.30. There is no additional speed penalty. Any existing support cost remains at its full setting.
+
+Optionally subtract motion_weight times the sum of squared differences between the current and preceding actions. This cost is zero for the first action of each episode. All other reward logic, dynamics, policy inputs and scoring stay fixed.
+
+Return only one JSON object with two numeric fields. Set speed_weight in [0, 1] and motion_weight in [0, 0.10]. Both ranges include the endpoints.
+
+Current reward
+```python
+import math
+import numpy as np
+import gymnasium as gym
+import mujoco as mj
+TARGET = 1.30
+
+def feet(g):
+    return tuple((g.model.geom(name).id for name in ('floor', 'foot_geom', 'foot_left_geom')))
+
+def touches(data, ids):
+    floor, rf, lf = ids
+    a = b = False
+    for c in data.contact:
+        other = c.geom2 if c.geom1 == floor else c.geom1 if c.geom2 == floor else -1
+        if other == rf:
+            a = True
+        if other == lf:
+            b = True
+    return (a, b)
+
+def unit(x):
+    return min(1.0, max(0.0, x))
+
+class BaseWalk(gym.Wrapper):
+
+    def __init__(self, env):
+        super().__init__(env)
+        self.tracking_target = TARGET
+        self.g = g = env.unwrapped
+        self.ids = feet(g)
+        self.weight = mj.mj_getTotalmass(g.model) * abs(g.model.opt.gravity[2])
+        self.buf = np.zeros(6)
+        self.hip = g.model.joint('thigh_joint').id
+        self.ankle = [g.model.joint(k).id for k in ('foot_joint', 'foot_left_joint')]
+        assert abs(g.dt - 0.008) < 1e-09
+
+    def reset(self, **kwargs):
+        self.vel = self.pulse = self.imbalance = self.bias = 0.0
+        self.last = -1
+        self.t = self.when = self.air = self.both = 0
+        self.high = [0.0, 0.0]
+        self.gap = [0, 0]
+        self.last_size = None
+        self.old = None
+        return self.env.reset(**kwargs)
+
+    def step(self, action):
+        obs, raw, term, trunc, info = self.env.step(action)
+        d = self.g.data
+        self.t += 1
+        on = touches(d, self.ids)
+        self.air = 0 if any(on) else self.air + 1
+        self.both = self.both + 1 if all(on) else 0
+        speed = float(info['x_velocity'])
+        self.vel += 0.1 * (speed - self.vel)
+        err = abs(self.vel - self.tracking_target)
+        progress = unit(self.vel / TARGET)
+        tracking = 1.7 * (1 - min(1.8, err / TARGET)) + 0.32 * math.exp(-4.0 * err ** 2)
+        upright = 0.76 * min(1.8, (float(d.qpos[2]) / 0.39) ** 2)
+        instability = 0.14 * min(2.5, float(d.qvel[1]) ** 2) + 0.04 * min(4.0, float(d.qvel[2]) ** 2)
+        x = []
+        height = []
+        for k, idx in enumerate(self.ids[1:]):
+            pt = d.geom_xpos[idx]
+            x.append(float(pt[0]))
+            height.append(float(pt[2] - abs(pt[2] - d.xanchor[self.ankle[k], 2]) - 0.06))
+        if self.old is None:
+            self.old = x
+        vx = [125 * (x[j] - self.old[j]) for j in (0, 1)]
+        self.old = x
+        hip = float(d.xanchor[self.hip, 0])
+        self.pulse *= 0.92
+        for j, support in enumerate(on):
+            if not support:
+                self.gap[j] += 1
+                self.high[j] = max(self.high[j], height[j])
+                continue
+            gap, lift = (self.gap[j], self.high[j])
+            self.gap[j] = 0
+            self.high[j] = 0.0
+            dt = self.t - self.when
+            lead = x[j] - x[1 - j]
+            if self.last == j or gap < 6 or dt < 14 or (lead < 0.1) or (lift < 0.012):
+                continue
+            smooth = math.exp(-((lead - self.last_size) / 0.11) ** 2) if self.last_size is not None and dt < 86 else 0.0
+            credit = 0.65 + 0.55 * smooth
+            coverage = unit(dt / 46.0) * unit(lead / 0.36)
+            smooth_coverage = math.exp(-((lead - 0.4) / 0.16) ** 2)
+            credit *= 0.22 + coverage * (1.3 + 0.65 * smooth_coverage)
+            self.pulse = progress * credit
+            self.last, self.last_size, self.when = (j, lead, self.t)
+        self.bias += 0.025 * (max(-1.0, min(1.0, (x[0] - x[1]) / 0.24)) - self.bias)
+        self.imbalance += 0.02 * (int(on[0]) - int(on[1]) - self.imbalance)
+        motion = 0.12 * int(on[0] != on[1]) + self.pulse
+        if on[0] != on[1]:
+            j = 0 if on[0] else 1
+            k = 1 - j
+            moving = unit(vx[k] / 2.5)
+            lift = unit((height[k] - 0.006) / 0.034)
+            mid = math.exp(-((x[k] - hip - 0.06) / 0.22) ** 2)
+            motion += progress * (0.37 * moving * lift + 0.32 * mid * lift)
+            motion -= 0.12 * unit(abs(vx[j]) / 0.8)
+        motion -= 0.32 * unit((self.both - 18) / 25) + 0.33 * unit((self.t - self.when - 70) / 50)
+        motion -= 0.32 * abs(self.imbalance) + 0.48 * min(1.0, (self.bias / 0.62) ** 2)
+        airborne = 0.28 + 0.84 * min(1.0, self.air / 11) if self.air else 0.0
+        motion -= airborne
+        reward = raw - speed + tracking - upright - instability + motion
+        return (obs, float(reward), term, trunc, info)
+
+def quality(tilt, knee, pitch):
+    return unit(1.0 - max(0.0, abs(tilt) - 0.16) / 0.25) * unit(1.0 - max(0.0, abs(knee) - 0.65) / 0.65) * unit(1.0 - max(0.0, abs(pitch) - 0.22) / 0.7)
+
+class Stance:
+
+    def __init__(self):
+        self.gap = self.count = 0
+        self.prev = None
+        self.started = False
+        self.best = None
+
+    def sample(self, loaded, height, gate):
+        if not loaded:
+            self.gap += 1
+            self.prev = None
+            if self.gap == 5:
+                score = self.best * unit(self.count / 24.0) if self.started and self.best is not None and (self.count >= 3) else 0.0
+                self.count, self.best, self.started = (0, None, True)
+                return score
+            return 0.0
+        self.gap = 0
+        self.count += 1
+        if self.prev is not None:
+            h = max(height, self.prev[0])
+            pair_gate = min(gate, self.prev[1])
+            value = pair_gate * (1.5 * unit((0.2 - h) / 0.18) + 1.5 * (h <= 0.02))
+            self.best = value if self.best is None else max(self.best, value)
+        self.prev = (height, gate)
+        return 0.0
+
+def dense(height, gate):
+    return 0.45 * gate * unit((0.095 - height) / 0.075) - 0.65 * unit((height - 0.02) / 0.18)
+
+class Walk(BaseWalk):
+
+    def __init__(self, env):
+        super().__init__(env)
+        model = self.g.model
+        self.sample_data = mj.MjData(model)
+        self.which = mj.mjtState.mjSTATE_INTEGRATION
+        self.state_copy = np.empty(mj.mj_stateSize(model, self.which))
+        assert self.g.frame_skip == 4
+
+    def reset(self, **kwargs):
+        self.stances = [Stance(), Stance()]
+        return super().reset(**kwargs)
+
+    def step(self, action):
+        if self.t < 50:
+            return super().step(action)
+        model, probe = (self.g.model, self.sample_data)
+        mj.mj_getState(model, self.g.data, self.state_copy, self.which)
+        mj.mj_setState(model, probe, self.state_copy, self.which)
+        probe.ctrl[:] = action
+        mj.mj_forward(model, probe)
+        floor, rf, lf = self.ids
+        load = [0.0, 0.0]
+        for i in range(probe.ncon):
+            contact = probe.contact[i]
+            if contact.efc_address < 0:
+                continue
+            obj = contact.geom2 if contact.geom1 == floor else contact.geom1 if contact.geom2 == floor else -1
+            if obj == rf or obj == lf:
+                mj.mj_contactForce(model, probe, i, self.buf)
+                load[int(obj == lf)] += max(0.0, float(self.buf[0]))
+        obs, base, term, trunc, info = super().step(action)
+        progress = unit(self.vel / TARGET)
+        q = probe.qpos
+        shape = completed = 0.0
+        contacts = 0
+        for i, leg in enumerate(self.stances):
+            loaded = load[i] >= 0.05 * self.weight
+            heel = float(probe.xanchor[self.ankle[i], 2]) - 0.06
+            j = 3 + 3 * i
+            pitch = q[2] - q[j] - q[j + 1] - q[j + 2]
+            safe = quality(q[2], q[j + 1], pitch)
+            gate = progress * safe
+            if loaded:
+                contacts += 1
+                shape += dense(heel, gate) - 0.14 * (1.0 - safe)
+            completed += leg.sample(loaded, heel, gate)
+        delta = unit((self.t - 50) / 75.0) * (shape / max(1, contacts) + completed)
+        return (obs, float(base + delta), term, trunc, info)
+```
+
+Current evaluation
+Of 20 trials, 20 finished, 20 passed the walking checks and 0 passed both walking and tracking.
+Across completed trials, speed measures were mean absolute error 0.12383 m/s, mean high-minus-low response -0.00229 m/s.
+Across valid walks, speed measures were mean absolute error 0.12383 m/s, mean high-minus-low response -0.00229 m/s.
+
+Prior record
+The walker repeatedly failed to lower a heel during loaded stance. All 20 matched control walks showed persistent toe support. Both arms trained from the same initialization for 8 million steps. The reward added a loaded heel-height term and one bounded credit per stance for lowering the heel across consecutive samples. Both policies walked on 20 of 20 starts. Persistent toe support fell from 20 to zero matched walks and mean heel height fell from 14.47 to 1.81 cm. Rapid short steps appeared in all 20 repaired walks and in zero controls.

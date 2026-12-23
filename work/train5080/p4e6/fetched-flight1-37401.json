@@ -1,0 +1,20 @@
+{
+  "results/p4e06/diagnostics/s37401-flight1-2M.json": "f8a43b9bc466fc0eefb5978df4508a3b2f9fb9de991df07b62b749f6950101d0",
+  "results/p4e06/diagnostics/s37401-flight1-2M.npz": "564c2adfb73daa57347ee9e3f958aea9dcf730f22002a2a6075e5f8c34145e82",
+  "results/p4e06/diagnostics/s37401-flight1-2M.scores.json": "1629cc1444ca8f4b32d5f3ac7b568b6f4c2972297ea6a89709e6d6a56de7b82c",
+  "results/p4e06/flight1-37401/checkpoints.json": "f5662df0068d38d588fc4e6a4a0b0b49b0e027806c5381de3ceaafbeb9812649",
+  "results/p4e06/flight1-37401/metrics.jsonl": "bbe8e202ec96e518cd95c54c6a4066d5480f544f6227d504f4e5dbc71b0c32ed",
+  "results/p4e06/flight1-37401/summary.json": "abd07cd2eb692daff8f0a85d04ee2581dac40708a0f80de555fd5966fe900428",
+  "results/p4e06/flight1-37401/config.json": "9b6a8395603998325711c7df7dde59b271502ea4ac369702b5c66dc50e25605f",
+  "results/p4e06/flight1-37401/state.json": "f447eee6283920370c5784779abc498357959848a98daa9e68a9ab6c572da27a",
+  "results/p4e06/flight1-37401/progress.log": "cf318946c973e83651b91b2cc6dbb93e1c4de157fa0336e3dbdc68db92ceba6a",
+  "checkpoints/p4e06/flight1-37401/step-0.pkl": "43e1a3e3b30f326835b828530caaef2af8b66ba7765494acc6d5135f4f16496e",
+  "checkpoints/p4e06/flight1-37401/step-0.zip": "d3ef0ae1fcf018f6c696f325a652ef7200fb45b5d793c311c3021fd124dd3a50",
+  "checkpoints/p4e06/flight1-37401/step-512000.pkl": "f6d9f0f424eaabd9db9b6b5f8bdece6ee078b6300ae5f9a521bd0b63e087414a",
+  "checkpoints/p4e06/flight1-37401/step-512000.zip": "40207075d9b52f57aed0048a1ea9dd258453b134e143d65ca11e9a8642b6d24b",
+  "checkpoints/p4e06/flight1-37401/step-1024000.pkl": "c8642cc8e3611a2a7806da2104d117b895989146c69a1348c7a498786c69565f",
+  "checkpoints/p4e06/flight1-37401/step-1024000.zip": "e34afaff5a511a9cc9a838b6a6236bad809e0e92939c796646d297c1af4ea13b",
+  "checkpoints/p4e06/flight1-37401/step-2000000.pkl": "26ba364f693ae5b662f604905a03251235b24941c8b2bf449f215cec4e478c1c",
+  "checkpoints/p4e06/flight1-37401/step-2000000.zip": "01b5abb8e29248f2af6ad5e3c70eeee9389eaab339bcbb161aaa154f926c02c4",
+  "logs/p4e06/flight1-37401.log": "cf318946c973e83651b91b2cc6dbb93e1c4de157fa0336e3dbdc68db92ceba6a"
+}

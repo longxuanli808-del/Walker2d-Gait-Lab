@@ -1,0 +1,19 @@
+{
+  "results/p4e06/diagnostics/s47401-cadence0-2M.json": "15cb42eb9aa384ca45d7ff542b3b2e2f83a9b30b24cc4eff14614514c6b3f808",
+  "results/p4e06/diagnostics/s47401-cadence0-2M.npz": "fe894ad3f5ec38b3792186d89e60a59d457663ee6d18d9e33045748c81b4b76a",
+  "results/p4e06/diagnostics/s47401-cadence0-2M.scores.json": "e3a29582bc97292da060b52cb2c32b5217a9526e754f21f91dbf11a7551ac72c",
+  "results/p4e06/cadence0-47401/checkpoints.json": "48dfd7c23e162b7000e38f0cabe6d573e1781476fdfa849296e108801d6bbd44",
+  "results/p4e06/cadence0-47401/metrics.jsonl": "e2d084dada0ab1deb28b434f243354f4f61d0ad0dd53ad0d8cb9369c9bf907bf",
+  "results/p4e06/cadence0-47401/summary.json": "643bcca229cffa0e134278070d0e657731afdd3e81a78e9829e405bbe9d96d57",
+  "results/p4e06/cadence0-47401/config.json": "5bff66eb01e467b21573f2585a042ec3b465e36733e68e8c5ba9fe13df45e8c8",
+  "results/p4e06/cadence0-47401/state.json": "9c623ad0c474fa2637cdaff8fe2dface9b04d3b4c20d17433e6819dcb89eb1f4",
+  "results/p4e06/cadence0-47401/progress.log": "2f0deea4b81049d9050107efdc8cb970263eaf0c536fef1f22bd792d8f95eddf",
+  "checkpoints/p4e06/cadence0-47401/step-0.pkl": "710eef17e3e986694b2ceaa802ce1feec7077ff77a59dce25c06ca5f91adbf3e",
+  "checkpoints/p4e06/cadence0-47401/step-0.zip": "3c07faa42aadd49aaf892545fa03ce638bf5f4645422cf6ea26f4c4aedeadf6c",
+  "checkpoints/p4e06/cadence0-47401/step-512000.pkl": "0cca9b787506a4b698ea947125a2dc4487ef68f7665fd1cf9e6921c9878a0f71",
+  "checkpoints/p4e06/cadence0-47401/step-512000.zip": "45a0ed27f4c30ce236e55242a549cfb542a6166a92c3de808ff2aa9bfdd81b92",
+  "checkpoints/p4e06/cadence0-47401/step-1024000.pkl": "e2a080439f84904db123ff5a6600a34a7fbb0633bd97e484749dfa5074d5bb0c",
+  "checkpoints/p4e06/cadence0-47401/step-1024000.zip": "2e4938d986d89de241d8538ac8dff38477794a40ca87360ba7283ebef6d3ae7d",
+  "checkpoints/p4e06/cadence0-47401/step-2000000.pkl": "2ea1f941f9f41a7feadfeb095f4f6809ce5f6683ca4538a2f308a40f2938dba2",
+  "checkpoints/p4e06/cadence0-47401/step-2000000.zip": "fc670ea0203f811feb34aaa60ffd045992315180ae62e31e6539eeca5e73b67a"
+}

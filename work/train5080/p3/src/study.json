@@ -1,0 +1,25 @@
+{
+  "study": "p3gait01",
+  "purpose": "Replicate prior paired pilot. Determine eligibility for a later recurrence study. No reward edits in this phase.",
+  "design": {
+    "original_seed": 42,
+    "new_paired_seeds": [
+      101,
+      302
+    ],
+    "policy": "SB3 PPO on CPU",
+    "training_steps_per_group_per_seed": 10000000,
+    "primary_endpoint": 10000000,
+    "early_endpoint": 2000000,
+    "n_envs": 128,
+    "groups": {
+      "A": "Gymnasium Walker2d-v5 original reward",
+      "B": "b2ab01 gait reward, unchanged"
+    },
+    "preliminary_start_seeds": "95000-95019",
+    "diagnostic_calibration": "original seed 42 only, starts 91000-91009",
+    "diagnostic_validation": "96000-96019 shared across both groups, both fresh seeds and both endpoints",
+    "clip_start_base": 84000,
+    "final_analysis": "Use all planned runs, count failed episodes explicitly, no checkpoint selection. Analyze sustained one-sided load separately from flight, tilt, speed and slip. Fix definitions before scoring new policies."
+  }
+}

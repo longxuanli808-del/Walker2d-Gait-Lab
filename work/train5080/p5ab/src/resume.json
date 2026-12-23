@@ -1,0 +1,29 @@
+{
+  "Rapid": {
+    "steps": 2000000,
+    "model": "67a9a9a487e9a14cfc833d9cd30488141ffcfabd3668cb817aad16484df8f757",
+    "norm": "d9abe410dc9078f524ddb1dcd253c3acdd84a5cc3d93e2551cfca97877bcb21f",
+    "weights": "d2f3ef383c741fc3f77a850759067c4d5f056c5309e7f58cb89f9fe68bd333de",
+    "cumulative_steps": 14000000,
+    "seed": 710002,
+    "path": "checkpoints/p5adapt/Rapid-Respond/step-2000000"
+  },
+  "Toe": {
+    "steps": 2000000,
+    "model": "11c12bd7eccafce130ce48dbf3502ead6ca425e5487870d3ad589df005e26bc8",
+    "norm": "159ff59b975454b1acf07b8196f304190580199184565159ba4947c47569a67c",
+    "weights": "26cfc4c78fb42a538f5508ff824820822832e2dd31141431d20d0e1a35fbe5a5",
+    "cumulative_steps": 10000000,
+    "seed": 840001,
+    "path": "checkpoints/p5adapt/Toe-Respond/step-2000000"
+  },
+  "Flight": {
+    "steps": 2000000,
+    "model": "d98d70bc85892c231f4d81f3f3ab45c6ef2b9143d3d32264722b82eed62a5b45",
+    "norm": "4583996c8b5f5cad6538df3abba19c8081905bb3173cfa9d738a0e6d283b29c9",
+    "weights": "96fd0b0c9074a4f30b1df096b0703235445212db96058c11baaa9c53fac4d9e0",
+    "cumulative_steps": 10000000,
+    "seed": 830002,
+    "path": "checkpoints/p5adapt/Flight-Respond/step-2000000"
+  }
+}

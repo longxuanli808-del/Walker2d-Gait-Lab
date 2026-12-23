@@ -1,0 +1,32 @@
+{
+  "version": "Phase 3 pilot v1",
+  "scope": "Exploratory screening. Specified using the archived seed 42 only, after training began and before scoring the new diagnostic starts. These thresholds have no clinical interpretation.",
+  "units": "s, m, N. The force trace uses fractions of body weight and is sampled at 500 Hz. Positions use the 125 Hz control grid.",
+  "specification": {
+    "warmup_s": 1,
+    "minimum_progress_m_s": 0.5,
+    "minimum_mean_normal_bw": 0.5,
+    "threshold_bw": 0.05,
+    "contact_min_s": 0.008,
+    "exclusive_min_s": 0.02,
+    "window_s": 2,
+    "stride_s": 0.5,
+    "windows": 3,
+    "window_minority_max": 0.1,
+    "overall_minority_max": 0.15,
+    "slip_exclude_initial_s": 0.02,
+    "slip_speed_m_s": 0.2,
+    "slip_min_s": 0.08,
+    "min_speed": 1,
+    "max_speed": 1.6,
+    "max_mean_abs_tilt_deg": 10,
+    "max_flight_share": 0.1,
+    "min_foot_share": 0.3,
+    "min_switches_s": 1,
+    "max_sustained_slip_share": 0.1
+  },
+  "screen": "Full 8 s and progress >=0.5 m/s after the 1 s warmup with sufficient foot loading. Eligible episodes only for asymmetry. One leg must carry at least 85% of integrated load AND at least 90% in three consecutive, overlapping 2 s windows at 0.5 s stride. The same leg must dominate. Record short and low-progress trials separately.",
+  "gait_success": "Full episode, eligible and all pace, absolute tilt, unloaded time, impulse balance, alternation and slip criteria met. Failures stay in the denominator.",
+  "decision": "Screen each independent seed separately at 10M. B stability requires >=16/20 gait passes in both seeds. For the specific unilateral support case, require >=10 eligible episodes per policy, A unilateral in >=30% and B unilateral in <=10% of their eligible episodes in both pairs, plus B stability. Treat 2M as secondary. No later stage automatically authorized.",
+  "sensitivity": "Also show 3/5/10% body-weight gates, a looser one-sided criterion (20% overall and 15% per window), and a stricter one (10% overall and 5% per window)."
+}

@@ -1,0 +1,782 @@
+{
+  "trials": 240,
+  "valid": 214,
+  "falls": 9,
+  "other_invalid": 17,
+  "target_events": 0,
+  "joint": 154,
+  "arms": {
+    "Rapid-U": {
+      "trials": 20,
+      "valid": 20,
+      "falls": 0,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 0,
+      "decision": "maintained",
+      "passed": false,
+      "order_joint": {
+        "slow-first": 0,
+        "fast-first": 0
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.17797545835,
+        "speed_gap_m_s": 0.0135939628
+      },
+      "failure_reasons": {},
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 20,
+        "hard_landing": 0
+      }
+    },
+    "Rapid-C": {
+      "trials": 20,
+      "valid": 19,
+      "falls": 1,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 19,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 9,
+        "fast-first": 10
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.09862224810526315,
+        "speed_gap_m_s": 0.20202970484210525
+      },
+      "failure_reasons": {
+        "fall": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 19,
+        "hard_landing": 17
+      }
+    },
+    "Rapid-H": {
+      "trials": 20,
+      "valid": 19,
+      "falls": 1,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 19,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 9,
+        "fast-first": 10
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.09862224810526315,
+        "speed_gap_m_s": 0.20202970484210525
+      },
+      "failure_reasons": {
+        "fall": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 19,
+        "hard_landing": 17
+      }
+    },
+    "Rapid-F": {
+      "trials": 20,
+      "valid": 19,
+      "falls": 1,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 19,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 9,
+        "fast-first": 10
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.09862224810526315,
+        "speed_gap_m_s": 0.20202970484210525
+      },
+      "failure_reasons": {
+        "fall": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 19,
+        "hard_landing": 17
+      }
+    },
+    "Toe-U": {
+      "trials": 20,
+      "valid": 20,
+      "falls": 0,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 0,
+      "decision": "maintained",
+      "passed": false,
+      "order_joint": {
+        "slow-first": 0,
+        "fast-first": 0
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.1232753925,
+        "speed_gap_m_s": 0.001157859
+      },
+      "failure_reasons": {},
+      "flags_on_valid": {
+        "fast_short": 20,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Toe-C": {
+      "trials": 20,
+      "valid": 13,
+      "falls": 2,
+      "other_invalid": 5,
+      "target_events": 0,
+      "joint": 13,
+      "decision": "unassessable",
+      "passed": false,
+      "order_joint": {
+        "slow-first": 6,
+        "fast-first": 7
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.047763126615384614,
+        "speed_gap_m_s": 0.4042705249230769
+      },
+      "failure_reasons": {
+        "drag_ok": 4,
+        "fall": 2,
+        "period_ok": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 12,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Toe-H": {
+      "trials": 20,
+      "valid": 16,
+      "falls": 0,
+      "other_invalid": 4,
+      "target_events": 0,
+      "joint": 16,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 8,
+        "fast-first": 8
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.0436631115,
+        "speed_gap_m_s": 0.3317385068125
+      },
+      "failure_reasons": {
+        "drag_ok|period_ok": 1,
+        "period_ok": 1,
+        "drag_ok": 2
+      },
+      "flags_on_valid": {
+        "fast_short": 16,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Toe-F": {
+      "trials": 20,
+      "valid": 16,
+      "falls": 0,
+      "other_invalid": 4,
+      "target_events": 0,
+      "joint": 16,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 8,
+        "fast-first": 8
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.0436631115,
+        "speed_gap_m_s": 0.3317385068125
+      },
+      "failure_reasons": {
+        "drag_ok|period_ok": 1,
+        "period_ok": 1,
+        "drag_ok": 2
+      },
+      "flags_on_valid": {
+        "fast_short": 16,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Flight-U": {
+      "trials": 20,
+      "valid": 20,
+      "falls": 0,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 0,
+      "decision": "maintained",
+      "passed": false,
+      "order_joint": {
+        "slow-first": 0,
+        "fast-first": 0
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.14334189175,
+        "speed_gap_m_s": 0.00068952395
+      },
+      "failure_reasons": {},
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Flight-C": {
+      "trials": 20,
+      "valid": 20,
+      "falls": 0,
+      "other_invalid": 0,
+      "target_events": 0,
+      "joint": 20,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 10,
+        "fast-first": 10
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.0707876472,
+        "speed_gap_m_s": 0.21834665955000002
+      },
+      "failure_reasons": {},
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Flight-H": {
+      "trials": 20,
+      "valid": 16,
+      "falls": 2,
+      "other_invalid": 2,
+      "target_events": 0,
+      "joint": 16,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 9,
+        "fast-first": 7
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.08446705775,
+        "speed_gap_m_s": 0.1832060975625
+      },
+      "failure_reasons": {
+        "fall": 2,
+        "symmetry_ok": 1,
+        "drag_ok": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    },
+    "Flight-F": {
+      "trials": 20,
+      "valid": 16,
+      "falls": 2,
+      "other_invalid": 2,
+      "target_events": 0,
+      "joint": 16,
+      "decision": "maintained",
+      "passed": true,
+      "order_joint": {
+        "slow-first": 9,
+        "fast-first": 7
+      },
+      "valid_means": {
+        "speed_mae_m_s": 0.08446705775,
+        "speed_gap_m_s": 0.1832060975625
+      },
+      "failure_reasons": {
+        "fall": 2,
+        "symmetry_ok": 1,
+        "drag_ok": 1
+      },
+      "flags_on_valid": {
+        "fast_short": 0,
+        "persistent_toe": 0,
+        "excess_flight": 0,
+        "hard_landing": 0
+      }
+    }
+  },
+  "pairs": {
+    "Rapid-F-C": {
+      "both": 19,
+      "gain": 0,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        },
+        "placement_cm": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        }
+      }
+    },
+    "Rapid-F-H": {
+      "both": 19,
+      "gain": 0,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        },
+        "placement_cm": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        }
+      }
+    },
+    "Rapid-C-U": {
+      "both": 0,
+      "gain": 19,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": -0.18982432300000004,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        },
+        "placement_cm": {
+          "mean_delta": -2.469476947157895,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        }
+      }
+    },
+    "Rapid-F-U": {
+      "both": 0,
+      "gain": 19,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": -0.18982432300000004,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        },
+        "placement_cm": {
+          "mean_delta": -2.469476947157895,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        }
+      }
+    },
+    "Rapid-H-C": {
+      "both": 19,
+      "gain": 0,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        },
+        "placement_cm": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 19
+        }
+      }
+    },
+    "Rapid-H-U": {
+      "both": 0,
+      "gain": 19,
+      "loss": 0,
+      "neither": 1,
+      "paired_valid": 19,
+      "differences": {
+        "cadence_hz": {
+          "mean_delta": -0.18982432300000004,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        },
+        "placement_cm": {
+          "mean_delta": -2.469476947157895,
+          "higher": 0,
+          "lower": 19,
+          "ties": 0
+        }
+      }
+    },
+    "Toe-F-C": {
+      "both": 11,
+      "gain": 5,
+      "loss": 2,
+      "neither": 2,
+      "paired_valid": 11,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": -0.18411948145454546,
+          "higher": 0,
+          "lower": 11,
+          "ties": 0
+        },
+        "high_heel_pct": {
+          "mean_delta": -1.1918919706363635,
+          "higher": 2,
+          "lower": 9,
+          "ties": 0
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.4784688995454545,
+          "higher": 1,
+          "lower": 0,
+          "ties": 10
+        }
+      }
+    },
+    "Toe-F-H": {
+      "both": 16,
+      "gain": 0,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 16
+        },
+        "high_heel_pct": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 16
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 16
+        }
+      }
+    },
+    "Toe-C-U": {
+      "both": 0,
+      "gain": 13,
+      "loss": 0,
+      "neither": 7,
+      "paired_valid": 13,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": -0.16556291507692308,
+          "higher": 0,
+          "lower": 13,
+          "ties": 0
+        },
+        "high_heel_pct": {
+          "mean_delta": 9.716524129769232,
+          "higher": 13,
+          "lower": 0,
+          "ties": 0
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 13
+        }
+      }
+    },
+    "Toe-F-U": {
+      "both": 0,
+      "gain": 16,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": -0.35431853668749996,
+          "higher": 0,
+          "lower": 16,
+          "ties": 0
+        },
+        "high_heel_pct": {
+          "mean_delta": 8.611281114875,
+          "higher": 16,
+          "lower": 0,
+          "ties": 0
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.657894736875,
+          "higher": 2,
+          "lower": 0,
+          "ties": 14
+        }
+      }
+    },
+    "Toe-H-C": {
+      "both": 11,
+      "gain": 5,
+      "loss": 2,
+      "neither": 2,
+      "paired_valid": 11,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": -0.18411948145454546,
+          "higher": 0,
+          "lower": 11,
+          "ties": 0
+        },
+        "high_heel_pct": {
+          "mean_delta": -1.1918919706363635,
+          "higher": 2,
+          "lower": 9,
+          "ties": 0
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.4784688995454545,
+          "higher": 1,
+          "lower": 0,
+          "ties": 10
+        }
+      }
+    },
+    "Toe-H-U": {
+      "both": 0,
+      "gain": 16,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "loaded_heel_cm": {
+          "mean_delta": -0.35431853668749996,
+          "higher": 0,
+          "lower": 16,
+          "ties": 0
+        },
+        "high_heel_pct": {
+          "mean_delta": 8.611281114875,
+          "higher": 16,
+          "lower": 0,
+          "ties": 0
+        },
+        "missed_lowering_pct": {
+          "mean_delta": 0.657894736875,
+          "higher": 2,
+          "lower": 0,
+          "ties": 14
+        }
+      }
+    },
+    "Flight-F-C": {
+      "both": 16,
+      "gain": 0,
+      "loss": 4,
+      "neither": 0,
+      "paired_valid": 16,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": 0.6160714285,
+          "higher": 13,
+          "lower": 3,
+          "ties": 0
+        },
+        "longest_ms": {
+          "mean_delta": 12.5,
+          "higher": 12,
+          "lower": 4,
+          "ties": 0
+        }
+      }
+    },
+    "Flight-F-H": {
+      "both": 16,
+      "gain": 0,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 16
+        },
+        "longest_ms": {
+          "mean_delta": 0.0,
+          "higher": 0,
+          "lower": 0,
+          "ties": 16
+        }
+      }
+    },
+    "Flight-C-U": {
+      "both": 0,
+      "gain": 20,
+      "loss": 0,
+      "neither": 0,
+      "paired_valid": 20,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": -0.53000000005,
+          "higher": 2,
+          "lower": 18,
+          "ties": 0
+        },
+        "longest_ms": {
+          "mean_delta": -24.7,
+          "higher": 1,
+          "lower": 18,
+          "ties": 1
+        }
+      }
+    },
+    "Flight-F-U": {
+      "both": 0,
+      "gain": 16,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": 0.11249999987499999,
+          "higher": 8,
+          "lower": 8,
+          "ties": 0
+        },
+        "longest_ms": {
+          "mean_delta": -9.375,
+          "higher": 4,
+          "lower": 12,
+          "ties": 0
+        }
+      }
+    },
+    "Flight-H-C": {
+      "both": 16,
+      "gain": 0,
+      "loss": 4,
+      "neither": 0,
+      "paired_valid": 16,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": 0.6160714285,
+          "higher": 13,
+          "lower": 3,
+          "ties": 0
+        },
+        "longest_ms": {
+          "mean_delta": 12.5,
+          "higher": 12,
+          "lower": 4,
+          "ties": 0
+        }
+      }
+    },
+    "Flight-H-U": {
+      "both": 0,
+      "gain": 16,
+      "loss": 0,
+      "neither": 4,
+      "paired_valid": 16,
+      "differences": {
+        "unsupported_pct": {
+          "mean_delta": 0.11249999987499999,
+          "higher": 8,
+          "lower": 8,
+          "ties": 0
+        },
+        "longest_ms": {
+          "mean_delta": -9.375,
+          "higher": 4,
+          "lower": 12,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "identical_policy_and_trace": [
+    [
+      "Rapid-U"
+    ],
+    [
+      "Rapid-C",
+      "Rapid-H",
+      "Rapid-F"
+    ],
+    [
+      "Toe-U"
+    ],
+    [
+      "Toe-C"
+    ],
+    [
+      "Toe-H",
+      "Toe-F"
+    ],
+    [
+      "Flight-U"
+    ],
+    [
+      "Flight-C"
+    ],
+    [
+      "Flight-H",
+      "Flight-F"
+    ]
+  ]
+}

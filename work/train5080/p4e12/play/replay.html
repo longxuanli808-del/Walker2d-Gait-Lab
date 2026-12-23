@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Gait comparison · Walker2d-v5 · Phase %TAG%</title>
+<style>
+:root{color-scheme:light;--navy:#13294b;--muted:#52657e;--edge:#d9e0e9;--soft:#eaf0f6;--orange:#f35b15;--left:#4ea9ff;--right:#ff812e;--green:#16cd94}
+*{box-sizing:border-box}
+body{margin:0;color:var(--navy);background:#f3f6fa;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+main{max-width:1660px;margin:auto;padding:clamp(15px,2vw,34px) clamp(16px,3vw,54px) 22px}
+header,.checkpoint,.panelTitle,.controls,.legend,h2,.choices,.buttons,.rate,.footnotes,.brand,.cluster{display:flex;align-items:center}
+header,.panelTitle,.panelTitle>h2,.footnotes,.legend,.controls,.cluster{justify-content:space-between}
+header{gap:18px;flex-wrap:wrap;margin:0 0 20px}
+.brand{gap:14px}
+.logo{height:51px;width:51px;background:var(--navy);padding:4px;border-radius:13px;flex-shrink:0}
+.line{font-size:11px;letter-spacing:.13em;font-weight:700;color:var(--muted);text-transform:uppercase}
+h1,h2{margin:0;font-weight:680;letter-spacing:-.035em}
+h1{font-size:clamp(25px,2.3vw,33px);line-height:1.16;margin-top:2px}
+.checkpoint{gap:13px}
+.checkpoint>span{font-size:13px;font-weight:600;color:var(--muted)}
+.choices,.rate{border-radius:10px;padding:4px;gap:2px;background:#e5ebf3}
+button,input{cursor:pointer;font:inherit;color:inherit;font-weight:620;margin:0}
+button{line-height:1.2;font-size:14px;display:inline-flex;align-items:center;justify-content:center;min-height:36px;border:none;gap:7px;border-radius:7px;padding:7px 13px;background:transparent;-webkit-tap-highlight-color:transparent}
+button:hover{background:#ffffff99}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #367cd6;outline-offset:2px}
+.choices button[aria-pressed=true]{background:var(--navy);color:#fff}
+.rate button[aria-pressed=true]{background:white;color:var(--navy);box-shadow:0 1px 3px #0a1c391a}
+#capture{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
+.panel,.transport{background:#fff;border:1px solid var(--edge);box-shadow:0 2px 5px #0b203806;border-radius:15px;min-width:0;overflow:hidden}
+.arm0{--color:#175ba4;--tint:#e7f1ff}
+.arm1{--color:#be440d;--tint:#ffede1}
+.panelTitle{padding:13px 19px;gap:8px}
+.panelTitle h2{font-size:clamp(16px,1.36vw,21px);gap:12px;letter-spacing:-.023em}
+.key{font-size:.92em;letter-spacing:0;display:inline-grid;place-items:center;color:var(--color);background:var(--tint);width:40px;height:35px;border-radius:9px;flex-shrink:0}
+.episode{font-size:13px;white-space:nowrap;color:var(--muted);font-weight:550}
+.scene{position:relative;background:#2c404f}
+canvas{display:block;width:100%}
+.motion{aspect-ratio:5/3;height:auto}
+.stamp{position:absolute;left:50%;top:5%;transform:translateX(-50%);color:white;border-radius:5px;font-size:13px;font-weight:600;background:#932f0e;padding:4px 10px;white-space:nowrap}
+.telemetry{padding:13px 19px 15px}
+dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0}
+dl>div{text-align:center;padding:0 3px}
+dl>div+div{border-left:1px solid var(--soft)}
+dt{font-size:13px;color:var(--muted)}
+dt span{font-size:.91em;color:#62758c}
+dd{font-size:clamp(19px,1.55vw,24px);font-weight:650;margin:2px 0 0;line-height:1.2;letter-spacing:-.015em}
+.events{margin-top:13px;display:grid;grid-template-columns:13px minmax(0,1fr);align-items:center;gap:6px}
+.sides{display:grid;gap:3px;font-size:10px;line-height:11px;font-weight:750;color:var(--muted)}
+.strips{position:relative}
+.strips canvas{height:23px;cursor:crosshair;touch-action:none;border-radius:3px}
+.cursor{display:block;position:absolute;top:-3px;bottom:-3px;left:0;width:2px;background:var(--navy);box-shadow:0 0 0 1px #fff;border-radius:2px;transform:translateX(-50%);pointer-events:none}
+.transport{margin-top:16px;padding:13px 20px}
+.controls{gap:20px}
+.buttons{gap:3px}
+.buttons button{padding:10px 8px}
+.btnIcon{width:18px;height:18px;fill:currentColor}
+.buttons #play{background:var(--navy);color:#fff;min-width:103px;font-size:15px}
+.buttons #play:hover{background:#224877}
+.buttons button:hover{background:var(--soft)}
+.time{display:flex;align-items:center;gap:17px;flex:1;min-width:150px}
+#clock{font-size:14px;white-space:nowrap;color:var(--muted)}
+#clock b{font-size:16px;color:var(--navy);font-weight:655}
+input[type=range]{appearance:none;background:transparent;height:36px;width:100%;min-width:55px;--filled:0%;--track:linear-gradient(to right,var(--orange) var(--filled),#d6e0eb var(--filled))}
+input[type=range]::-webkit-slider-runnable-track{background:var(--track);height:6px;border-radius:3px}
+input[type=range]::-moz-range-track{background:var(--track);height:6px;border-radius:3px}
+input[type=range]::-webkit-slider-thumb{appearance:none;margin-top:-6px;width:18px;height:18px;border-radius:50%;border:2px solid white;background:var(--orange);box-shadow:0 0 0 1px #dc4b0f}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;border:2px solid white;background:var(--orange);box-shadow:0 0 0 1px #dc4b0f}
+.rate{background:#eaf0f6}
+.rate button{padding:6px 11px;min-height:31px;font-size:13px}
+.legend{margin-top:12px;padding-top:12px;border-top:1px solid var(--soft);gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.cluster{gap:18px}
+.cluster span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.cluster i{display:inline-block;width:19px;height:5px;border-radius:5px}
+.footnotes{font-size:13px;color:var(--muted);margin:14px 3px 0;align-items:flex-start;gap:14px;flex-wrap:wrap}
+#description{font-weight:550}
+summary{font-weight:620;cursor:pointer}
+details{margin:0}
+details[open]{flex-basis:100%}
+details p{max-width:850px;margin:7px 0}
+[hidden]{display:none!important}
+@media (min-width:801px) and (max-height:820px){main{padding-block:14px}header{margin-bottom:12px}.panelTitle{padding-block:10px}.telemetry{padding-block:10px 12px}.events{margin-top:11px}.transport{margin-top:12px;padding-block:10px}.legend{margin-top:9px;padding-top:9px}.footnotes{margin-top:10px}}
+@media (max-width:1000px){.checkpoint>span{display:none}.controls{gap:12px}.panelTitle{padding:10px 12px}.panelTitle h2{gap:8px}.key{width:32px;height:32px}.telemetry{padding:12px 9px}.episode,dt{font-size:12px}.rate button{padding-inline:8px}.transport{padding:12px}.choices button{font-size:13px;padding-inline:10px}.time{gap:10px}.legend{font-size:12px}}
+@media (max-width:800px){main{max-width:660px;padding:12px}header{gap:12px;margin-bottom:12px}.brand{gap:11px}.logo{width:42px;height:42px;border-radius:9px}.line{font-size:10px}.checkpoint,.choices{width:100%}.choices button{flex:1;padding:4px}.choices{padding:3px}#capture{grid-template-columns:1fr}.panelTitle{padding-block:8px}.panelTitle h2{font-size:17px}.panel,.transport{border-radius:12px}.transport{margin-top:12px}.controls{flex-wrap:wrap;gap:5px}.time{order:-1;flex-basis:100%;padding-inline:4px}.buttons #play{min-width:76px;font-size:13px}.rate button{font-size:12px;padding:6px 8px}.buttons button{padding:8px 6px}.cluster{gap:13px}.legend{display:grid;justify-content:start}.footnotes{gap:8px}.telemetry{padding-block:9px}.events{margin-top:9px}.footnotes{font-size:12px}.transport{padding:5px 10px 11px}}
+@media (max-width:430px){.panelTitle h2{font-size:15px}.rate button{padding:6px}.buttons #play{min-width:65px;gap:3px}.buttons button{padding:8px 3px}dt,.episode{font-size:11px}.telemetry{padding-inline:6px}.btnIcon{width:15px;height:15px}.cluster{gap:8px}.cluster i{width:13px}.legend{font-size:11px}.stamp{font-size:11px;padding:3px 7px}.choices button{font-size:12px}.events{gap:2px}dd{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M20 7l4 14" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M24 21l-1 12-14 4 3 5" stroke="#4ea9ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M24 21l11 6-2 13h7" stroke="#ff812e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="24" cy="21" r="3.3" fill="white"/>
+      </svg>
+      <div><div class="line">Walker2d-v5 · Phase %TAG%</div><h1>Gait comparison</h1></div>
+    </div>
+    <div class="checkpoint">
+      <span>Checkpoint</span><div class="choices" role="group" aria-label="Cumulative steps since policy C">%MARKS%</div>
+    </div>
+  </header>
+  <noscript>Enable JavaScript to play the two recorded trajectories.</noscript>
+  <section id="capture" aria-label="Side-by-side motion replays">%PANELS%</section>
+  <section class="transport" aria-label="Synchronized playback">
+    <div class="controls">
+      <div class="buttons">
+        <button id="back" title="Previous frame (←)" aria-label="Previous frame"><svg class="btnIcon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h2v14H3zM17 3 6 10l11 7Z"/></svg></button>
+        <button id="play" title="Play or pause (Space)">
+          <svg class="btnIcon" viewBox="0 0 20 20" aria-hidden="true"><path id="symbol" d="M5 3v14l12-7Z"/></svg><span id="playText">Play</span>
+        </button>
+        <button id="next" title="Next frame (→)" aria-label="Next frame"><svg class="btnIcon" viewBox="0 0 20 20" aria-hidden="true"><path d="M15 3h2v14h-2zM3 3l11 7-11 7Z"/></svg></button>
+      </div>
+      <div class="time">
+        <input id="scrub" type="range" min="0" max="199" step="1" value="0" aria-label="Synchronized replay frame">
+        <div id="clock"><b id="now">0.00</b> / 8.00 s</div>
+      </div>
+      <div class="rate" role="group" aria-label="Playback speed">
+        <button id="rate0" aria-pressed="false">0.25×</button>
+        <button id="rate1" aria-pressed="false">0.5×</button>
+        <button id="rate2" aria-pressed="true">1×</button>
+        <button id="rate3" aria-pressed="false">2×</button>
+      </div>
+    </div>
+    <div class="legend">
+      <div class="cluster">
+        <span><i style="background:var(--left)"></i>Left leg</span>
+        <span><i style="background:var(--right)"></i>Right leg</span>
+        <span><i style="background:var(--green)"></i>Foot contact</span>
+      </div>
+      <span>Same clock · 25 fps · Independent episode resets</span>
+    </div>
+  </section>
+  <div class="footnotes">
+    <div id="description" aria-live="polite"></div>
+    <details>
+      <summary>Reading the replay</summary>
+      <p>Both policies start from %SOURCE% at +%START%M and finish at +%LAST%M. The step count starts at policy C. Each eight-second clip starts with preview seed %SEED%. Formal evaluations use separate trials.</p>
+      <p>Each skeleton uses the same recorded hip, knee and ankle positions as its avatar. Arm swing is decorative. Heel height measures the rear of the foot above the floor, including during swings. Contact can occur anywhere along the foot.</p>
+      <p>The strips mark left and right foot contacts. Vertical red lines mark episode resets. Select a strip to inspect a frame. Use the left and right arrows to step one frame at a time, or press Space to play or pause.</p>
+    </details>
+  </div>
+</main>
+<script>%ART%</script>
+<script type="application/json" id="clips">%DATA%</script>
+<script>%CODE%</script>
+</body>
+</html>

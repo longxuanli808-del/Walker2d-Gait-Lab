@@ -1,0 +1,23 @@
+{
+  "study": "p4e05",
+  "scope": "Walker2d-v5 exploratory R0 reproducibility check. Both conditions are baselines. No reward repair, calibration of the detector, selection of checkpoints, 10M validation or recurrence test.",
+  "question": "On the same two previously tested seeds, can we reproduce rapid short steps while retaining walking with either PPO stopping option?",
+  "contrast": "Slot cadence0 (A, off) sets target_kl=None. Slot cadence1 (B, on) sets target_kl=0.015, stopping optimization on a rollout when the minibatch estimate exceeds 0.0225. Both create exactly the same cadence0 R0 wrapper, using the 4E.4 reward source unchanged. The treatment includes any resulting difference in optimizer work.",
+  "schedule": "Two from-scratch pairs with seeds 47401 and 48401. Both run irrespective of outcomes. Each arm has 2,000,000 environment steps, 128 environments, 313 iterations, up to 10 epochs per rollout, minibatches of 256, LR 0.0003 and CPU. Identical starting weights and first rollout within each pair. Seeds are diagnostic repeats, chosen to cover both 4E.4 fits.",
+  "primary": "Deterministic final policies with frozen observation statistics and the original 20 paired resets per seed (440000–440019, 441000–441019). Compare completion, walking and joint walking-with-fault counts across all starts. A fault is defined only for walking trials. Report frequency conditional on walking, missing if no walks. Evaluate each seed separately. The 20 repeats of one fit are not independent training seeds.",
+  "checks": "The eleven locked walking checks from 4E.4 apply unchanged including the 8 s horizon and <=10% unsupported time. A walking trial has rapid short steps when step rate >5 Hz and median forward lead <0.30 m. For this R0 diagnostic, screen a setting for further testing only if each seed reaches >=16/20 walking and >=30% events among walks. This screen cannot qualify a repair. The existing paired repair criteria remain separate.",
+  "secondary": "Use the same 20 additional reset IDs 450000–450019 for all four frozen endpoints. Verify identical initial hashes. This diagnostic cannot replace a primary result. Display reset 407000 is excluded. Compare the on arm to 4E.4 R0 by arrays, counts and initial weights. No causal claim across other seeds.",
+  "provenance": {
+    "47401": {
+      "initial": "724cd24be4719ff8515dea403a26e181d6b01e61b13382dbbf02b26910cb41d4",
+      "updates": 47129,
+      "archive_trace_sha256": "07cae1ac621294d9883cc1853bf966994f8e004c0d88b54650f879eb203e1daf"
+    },
+    "48401": {
+      "initial": "18b466d8d640ac6875ea0a746e3c80d4307c7be1065361f9ff97f02f568a77ba",
+      "updates": 50284,
+      "archive_trace_sha256": "53a6c585c40ef02249116f712c246b267a1c3c426e629aadca08078df5f26ba1"
+    }
+  },
+  "descriptive": "Also report maximum absolute horizontal foot separation over all poses by completion status. Chosen after inspecting 4E.4. This is a descriptive kinematic diagnostic only."
+}

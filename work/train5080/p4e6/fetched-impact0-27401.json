@@ -1,0 +1,20 @@
+{
+  "results/p4e06/diagnostics/s27401-impact0-2M.json": "62c621f78718283b31ce1f19172b7e6b877acf2a127bc549eaec4eee44824c0c",
+  "results/p4e06/diagnostics/s27401-impact0-2M.npz": "ac6551d86cdea7ab6e20358282e367944bee493c3c8dbff1eab6db0d8e882c77",
+  "results/p4e06/diagnostics/s27401-impact0-2M.scores.json": "9ac683e242e09d8ea3933e110904eaa87eb17cd4c9d50bbe3aa2bafead2da3f9",
+  "results/p4e06/impact0-27401/checkpoints.json": "2b8e1137a950d8456a6d508e538592b20f42b9962e79024ac9ef3ed4eb275824",
+  "results/p4e06/impact0-27401/metrics.jsonl": "5825fefe5f830e3b48023d00ab360468d8aeecfb648e38942a53364540bd5680",
+  "results/p4e06/impact0-27401/summary.json": "0733ef910d7832cc18dbb63e629e3638904208f89385b5bac3ff5b985ae99994",
+  "results/p4e06/impact0-27401/config.json": "6354d0772f3228426599169aa7e9fe8a1ebf368458d023840bf5bc3558ed23f0",
+  "results/p4e06/impact0-27401/state.json": "ca5a1dd7998b955b5157b31141ac35ee31ca17b07b9f2aa5e34092e1d50e4f5d",
+  "results/p4e06/impact0-27401/progress.log": "fec66f88260189e7d28f0840ed7902dfa61f49666254b1c449af091606fd716b",
+  "checkpoints/p4e06/impact0-27401/step-0.pkl": "c586aeb7c9b7e1bf3474e2089c16d245245e4790f0ee6eb89163073376024cdc",
+  "checkpoints/p4e06/impact0-27401/step-0.zip": "7899564de9b47cc658c39f66a024be9826f419946dd1cf8b0f1de09d57e4cfd0",
+  "checkpoints/p4e06/impact0-27401/step-512000.pkl": "ac531cf6bfef5240535ac839bf5bf0a57db47d5669d5c1b2e9fb4be4a796df34",
+  "checkpoints/p4e06/impact0-27401/step-512000.zip": "7cb9ee4f4f2a76227050f409b47a4c643c1b354cbc412e83abeeb4140290205d",
+  "checkpoints/p4e06/impact0-27401/step-1024000.pkl": "4f3abd42c319a04567baa6bb05cd13ffd8289bb4b07a9da4f6cc6f998dbe5354",
+  "checkpoints/p4e06/impact0-27401/step-1024000.zip": "20d111864cff1451b04d527336b6cfc19f8e72b7d3f339c0433fb29750e64422",
+  "checkpoints/p4e06/impact0-27401/step-2000000.pkl": "9c129a802608385a5b8cb30ab0769aafb252c6155a9f0bec9eea5ad37c9e767a",
+  "checkpoints/p4e06/impact0-27401/step-2000000.zip": "248347c502e98357c0a7c0a1c103ab147eee55474f27a0509e478c50f9cf3af4",
+  "logs/p4e06/impact0-27401.log": "fec66f88260189e7d28f0840ed7902dfa61f49666254b1c449af091606fd716b"
+}

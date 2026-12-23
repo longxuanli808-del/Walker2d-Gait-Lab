@@ -1,0 +1,12 @@
+<meta charset='utf-8'>
+<style>*{padding:0;margin:0}canvas{display:block}</style>
+<script src=../player/art.js></script>
+<canvas width=960 height=540></canvas>
+<script>
+const canvas=document.querySelector("canvas")
+const ctx=canvas.getContext("2d");
+let legs=[[[0,.56],[0,.06],[0,.06],[.2,.06]],[[0,.56],[0,.06],[0,.06],[.2,.06]]];
+let standing={hip:[0,1.01],shoulder:[0,1.41],legs,camera:0};
+let stride={hip:[0,.89],shoulder:[.04,1.285],legs:[[[.28,.53],[.49,.06],[.49,.06],[.685,.10]],[[-.13,.47],[-.52,.15],[-.52,.15],[-.34,.06]]],camera:.02};
+let fall={hip:[0,.66],shoulder:[.32,.875],legs:[[[.29,.35],[-.1,.06],[-.1,.06],[.1,.06]],[[.28,.32],[-.14,.05],[-.14,.05],[.06,.05]]],camera:.16};
+window.drawB2(ctx,960,540,[standing,stride,fall][Number(location.hash.slice(1))],"b2");</script>

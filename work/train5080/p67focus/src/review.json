@@ -1,0 +1,48 @@
+{
+  "cases": {
+    "Toe": {
+      "record": "A",
+      "matched": 20,
+      "exceptions": [],
+      "passed": true,
+      "automated": true
+    },
+    "Flight": {
+      "record": "B",
+      "matched": 20,
+      "exceptions": [],
+      "passed": true,
+      "automated": true
+    },
+    "Rapid": {
+      "record": "C",
+      "matched": 19,
+      "exceptions": [
+        {
+          "trial": "2x",
+          "start": 51010005,
+          "arm": "R3",
+          "retained": true,
+          "reason": "Confirmed early failure also excluded by existing matched-walk detector."
+        }
+      ],
+      "passed": true,
+      "automated": true
+    }
+  },
+  "reviewer": "Independent blinded AI review of pose strips and contacts using full raw trajectories. No independent human sign-off.",
+  "hashes": {
+    "assessment.json": "a0a889303de82fb9846d329f48aa23871a278cfc0bee103509d664ddce9ea0fa",
+    "hashes.json": "7b48efd7b1271ca10896ab4ff6414b35ef19dfb40d3a22df42b8b7e330b71729"
+  },
+  "mapping_sha256": "a45df6ef9fb9f1fa1ba981bce028bf2c4944445d9844729858df5902e15171bf",
+  "reused": "Identical 17-input archive pairs. Rechecked raw trajectory files against the previous anonymous review.",
+  "trajectory_hashes": {
+    "R0": "36679e35e968b0b0383b7c942acd99d96d7683073f565e18789f19a64af4ef4f",
+    "R3": "561693d378844265a1bcfb812175bb9e770c5be5cafda24bb5913f1d5c1cafb5",
+    "T0": "513f9c982888a632f66e4409456c11aea14cd61bf07fb7d528a816c4839f13bc",
+    "T1": "872495c61731dff517cf5f7b34c1a29bcb346f020e38125cb2c94a1e1ffc9b8f",
+    "F0": "1e91673e91f652a9047729bd8a3c48749cb3c07522996dcdd7888a92c6334cf8",
+    "F1": "ef6f66aa7e2d792302afef485823daf2aa4bcb975213a57d8e0fe91503304302"
+  }
+}

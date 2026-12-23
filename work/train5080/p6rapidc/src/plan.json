@@ -1,0 +1,60 @@
+{
+  "jobs": {
+    "Rapid-C": {
+      "track": "Rapid",
+      "label": "Rapid-C",
+      "seed": 710002,
+      "variant": "C",
+      "edit": {
+        "speed_weight": 1.0,
+        "motion_weight": 0.0
+      },
+      "total": 2000000,
+      "starts": [
+        65010000,
+        65010001,
+        65010002,
+        65010003,
+        65010004,
+        65010005,
+        65010006,
+        65010007,
+        65010008,
+        65010009,
+        65010010,
+        65010011,
+        65010012,
+        65010013,
+        65010014,
+        65010015,
+        65010016,
+        65010017,
+        65010018,
+        65010019
+      ],
+      "gain": 1.25,
+      "control": "Rapid-V2"
+    }
+  },
+  "order": [
+    "Rapid-C"
+  ],
+  "parallelism": 1,
+  "source": {
+    "steps": 10000000,
+    "model": "65f234394328ac97ed5acdb5f884475a87deefa86215adc292227d7e73067f52",
+    "norm": "3e571d3fd55e24f62c8d69521103c05e779b851f64255a101d538107b39afa4e",
+    "weights": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af",
+    "path": "checkpoints/p6v2/Rapid-V2/step-10000000",
+    "adam": 859430
+  },
+  "archived_score_hash": "7913bd3a37413a85929b8ce2fb05b4b90974f24512ab784970b3f50b59d007f3",
+  "archived_state_hash": "df57c3ea9d914be94578384ec7e68be852d8f6af5cfddf015d1413ed3240c76e",
+  "start_hashes": {
+    "initial": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af",
+    "initial_norm": "a16e7aa8f5aab890cb237b77968d6ca73352d2442ece7677d36a0dd19dac2381",
+    "initial_adam_hash": "a84b67bf44126102efbb1adf94940845353119ad2c4afe30b5570dae198200ee",
+    "common_rollout": "31145c36a55e62b205809f1da160d10f79bf4d1e82fe1a00088b8ea32f57f0bd",
+    "first_rollout": "085876e8febe9808398420a86d0bfd28270968edf76ea9026a7436905871992c"
+  }
+}

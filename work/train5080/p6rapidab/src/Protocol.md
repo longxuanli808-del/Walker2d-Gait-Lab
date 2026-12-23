@@ -1,0 +1,9 @@
+# Phase 6 · Rapid short steps · Paired continuation
+
+Both arms restore the same 10M Rapid-V2 checkpoint, optimizer and normalization statistics. They restart the simulator on an identical reset sequence with PPO seed 710002 and physics seeds beginning at 711001. Both execute 2M additional transitions on 128 CPU environments (313 updates, rollout 50 with a final 25, learning rate 0.000075, 10 epochs, minibatch 256). The original command schedule is fully active throughout. Checkpoints are labeled by additional transitions. PPO counts 12M transitions at the endpoint.
+
+A retains V2 rewards. B only discounts the additional placement bonus when the slow cue is active and the last 25 actions have all been under that cue. Discount fraction = min(0.50, 1.25 × max(0, mean speed over 0.2 seconds − 1.10)). This is 25% at 1.30 m/s and saturates at 1.50 m/s. It affects each current payout without changing the stored bonus. The V2 dynamic step references, heel-independent Rapid objective, gait safeguards and speed penalties stay unchanged. The first rollout is neutral, and its policy, optimizer, normalization and rollout hashes must match.
+
+## Evaluation
+
+Compare final frozen checkpoints on the same 20 development starts and command orders as Rapid-V2. Use the existing 1.25 inference gain, unit training gain, and a separate process for independent rescoring. A trial requires basic walking, no rapid-short-step fault, speed MAE ≤ 0.15 m/s, and fast minus slow mean speed ≥ 0.15 m/s. The policy requires 16 joint passes out of 20, complete measurements on valid walks, and a Rapid fault rate ≤ 10% among valid walks. Other symptoms remain descriptive. Compare B with A on matched valid starts, and report every failed trial. A vs the 10M parent also reflects a simulator restart. This fixed-seed comparison does not test generalization across training seeds. No other cases or phases are scheduled.

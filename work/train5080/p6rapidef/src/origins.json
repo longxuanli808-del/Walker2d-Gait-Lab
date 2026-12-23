@@ -1,0 +1,48 @@
+{
+  "R0": {
+    "steps": 4000000,
+    "model": "0bbe4b5054712455a37703f5af9c9a8dea987821db4abdd26bd7bb617754ebf7",
+    "norm": "9bbaa908c2d754005c72409a6857d480c35c8939c7e626e408049f3323e1e45a",
+    "path": "checkpoints/p4e17/710002/R0/step-4000000"
+  },
+  "source": {
+    "steps": 8000000,
+    "model": "56e898710e1292065f8c175d9d3f1fade2feecb00c343e1ff3c6fc6e19c099f4",
+    "norm": "b9dc51ec259bfdd3dbc6de11ae530bfd26c8539fbbd84cb8d2b0a38a448b8517",
+    "path": "checkpoints/p4e07/cadence0-47401/step-8000000"
+  },
+  "R3": {
+    "steps": 4000000,
+    "model": "304393187c7572c332ff88b5cdbdd8435cc82c2a7e3cd7c84be3562aae6f22da",
+    "norm": "a202a19a84deaa2c81881aa01d5b7ebab4c2d688bb262768c2acae9fce7cff50",
+    "path": "checkpoints/p4e19/710002/R3/step-4000000"
+  },
+  "T0": {
+    "steps": 8000000,
+    "model": "176eff0bd4fd2b159531ddaf663ab72357c2722841534e2a943ca53a15822d92",
+    "norm": "618feb0a0368e315ff8f38d6fdd49d8a6278de7c1d2f632353cec0d41f0346f1",
+    "weights": "db15fd01b30abb92726f821e98bad262733ce32461aff6bf352656844d3c6ea9",
+    "path": "checkpoints/p4e20/840001/T0/step-8000000"
+  },
+  "T1": {
+    "steps": 8000000,
+    "model": "f408627994ca773d1dbcc0b728776421b0496acb38524c5a735f554f85f71109",
+    "norm": "59a433b6e55f330a3752f7ad9bd5a6bd2edf1f98c9342938f458abe84b8c0ea2",
+    "weights": "2bc49bff755827f6dc60d1da3c8a1cfa93d60f13876125017767dfc0ef257bda",
+    "path": "checkpoints/p4e21/840001/T1/step-8000000"
+  },
+  "F0": {
+    "steps": 8000000,
+    "model": "3cd5f3c0c14496560839f7d56cb6a155d36962d8c8c0433af72568b6527eb73f",
+    "norm": "225c1de70323c146fb0df85c93cde240e51eb34b24bbd8d71143853c018515fe",
+    "weights": "ffe7744e50c847a10e66d56acc842c7c162921af9de5dfc936cdfa2adc46867c",
+    "path": "checkpoints/p4e19/830002/F0/step-8000000"
+  },
+  "F1": {
+    "steps": 8000000,
+    "model": "8bdcefcf9f3ebbdf3ee5600b743874c0df30e4ee2606b5b3039b87c39efcbf59",
+    "norm": "128fd2097e4cdf8d6ada4d6546bcc397af8a5dfa509527e4fa4bf292409f1604",
+    "weights": "24ea8ec0f59a09757c93dd19f9791b343171cec88e52d64a4d6dab63d9fab912",
+    "path": "checkpoints/p4e20/830002/F1/step-8000000"
+  }
+}

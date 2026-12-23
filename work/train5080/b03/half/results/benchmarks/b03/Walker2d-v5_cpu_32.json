@@ -1,0 +1,291 @@
+{
+  "run": "b03",
+  "env": "Walker2d-v5",
+  "device": "cpu",
+  "n_envs": 32,
+  "group": "3/20",
+  "workers": 8,
+  "steps": 128000,
+  "seconds": 12.16440560000001,
+  "fps": 10522.503458779762,
+  "mean_update_seconds": 0.35975196000001686,
+  "time_utc": "2026-12-15T05:18:04.419511+00:00",
+  "gpu_peak_mib": 2074,
+  "gpu_util_max": 29,
+  "gpu_temp_max": 45,
+  "cpu_avg": 30.6,
+  "ram_peak_pct": 42.9,
+  "ram_min_avail_gib": 17.79,
+  "torch_alloc_mib": null,
+  "torch_reserved_mib": null,
+  "seed": 42,
+  "warmup": 6400,
+  "rollout": 6400,
+  "batch_size": 256,
+  "n_epochs": 10,
+  "weights_changed": true,
+  "finite": true,
+  "steps_per_rollout": 6400,
+  "threads": 1,
+  "samples": [
+    {
+      "seconds": 0.001,
+      "cpu": 0.0,
+      "ram": 42.7,
+      "free": 17.852123260498047,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 1.0098,
+      "cpu": 25.3,
+      "ram": 42.7,
+      "free": 17.836833953857422,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 2.0216,
+      "cpu": 27.5,
+      "ram": 42.7,
+      "free": 17.84500503540039,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 3.035,
+      "cpu": 25.3,
+      "ram": 42.7,
+      "free": 17.847698211669922,
+      "gpu_mib": 2074,
+      "gpu_util": 7,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 4.0481,
+      "cpu": 23.1,
+      "ram": 42.7,
+      "free": 17.84090805053711,
+      "gpu_mib": 2074,
+      "gpu_util": 7,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 5.0628,
+      "cpu": 25.8,
+      "ram": 42.7,
+      "free": 17.84395980834961,
+      "gpu_mib": 2074,
+      "gpu_util": 7,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 6.0742,
+      "cpu": 31.8,
+      "ram": 42.9,
+      "free": 17.79037857055664,
+      "gpu_mib": 2074,
+      "gpu_util": 7,
+      "gpu_temp": 45
+    },
+    {
+      "seconds": 7.088,
+      "cpu": 26.1,
+      "ram": 42.7,
+      "free": 17.84749984741211,
+      "gpu_mib": 2074,
+      "gpu_util": 7,
+      "gpu_temp": 44
+    },
+    {
+      "seconds": 8.1034,
+      "cpu": 30.0,
+      "ram": 42.7,
+      "free": 17.85055160522461,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 44
+    },
+    {
+      "seconds": 9.1222,
+      "cpu": 50.0,
+      "ram": 42.8,
+      "free": 17.820640563964844,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 44
+    },
+    {
+      "seconds": 10.1257,
+      "cpu": 56.0,
+      "ram": 42.8,
+      "free": 17.811176300048828,
+      "gpu_mib": 2074,
+      "gpu_util": 29,
+      "gpu_temp": 44
+    },
+    {
+      "seconds": 11.138,
+      "cpu": 24.1,
+      "ram": 42.7,
+      "free": 17.827224731445312,
+      "gpu_mib": 2074,
+      "gpu_util": 8,
+      "gpu_temp": 44
+    },
+    {
+      "seconds": 12.15,
+      "cpu": 22.2,
+      "ram": 42.7,
+      "free": 17.82392120361328,
+      "gpu_mib": 2074,
+      "gpu_util": 28,
+      "gpu_temp": 44
+    }
+  ],
+  "iterations": [
+    {
+      "steps": 6400,
+      "elapsed": 0.5862904000000526,
+      "update": 0.3506962999999814,
+      "rollout_and_overhead": 0.2355941000000712,
+      "fps": 10916.092093609968
+    },
+    {
+      "steps": 12800,
+      "elapsed": 1.1700553999999102,
+      "update": 0.35127809999994497,
+      "rollout_and_overhead": 0.23248689999991257,
+      "fps": 10939.652942929868
+    },
+    {
+      "steps": 19200,
+      "elapsed": 1.7622412000000622,
+      "update": 0.36122960000011517,
+      "rollout_and_overhead": 0.23095620000003692,
+      "fps": 10895.216840917874
+    },
+    {
+      "steps": 25600,
+      "elapsed": 2.346014700000069,
+      "update": 0.35310279999998784,
+      "rollout_and_overhead": 0.23067070000001877,
+      "fps": 10912.12258814885
+    },
+    {
+      "steps": 32000,
+      "elapsed": 2.9259815000000344,
+      "update": 0.34752240000011625,
+      "rollout_and_overhead": 0.23244439999984934,
+      "fps": 10936.501136456134
+    },
+    {
+      "steps": 38400,
+      "elapsed": 3.5074910999999247,
+      "update": 0.3457010999998147,
+      "rollout_and_overhead": 0.23580850000007558,
+      "fps": 10947.996418294782
+    },
+    {
+      "steps": 44800,
+      "elapsed": 4.094373700000006,
+      "update": 0.35592879999990146,
+      "rollout_and_overhead": 0.2309538000001794,
+      "fps": 10941.844414446083
+    },
+    {
+      "steps": 51200,
+      "elapsed": 4.68154410000011,
+      "update": 0.3537975000001552,
+      "rollout_and_overhead": 0.23337289999994937,
+      "fps": 10936.562575582444
+    },
+    {
+      "steps": 57600,
+      "elapsed": 5.268752599999971,
+      "update": 0.3546719999999368,
+      "rollout_and_overhead": 0.23253649999992376,
+      "fps": 10932.378946773913
+    },
+    {
+      "steps": 64000,
+      "elapsed": 5.861147300000084,
+      "update": 0.3574502000001303,
+      "rollout_and_overhead": 0.23494449999998324,
+      "fps": 10919.363859017683
+    },
+    {
+      "steps": 70400,
+      "elapsed": 6.4639841000000615,
+      "update": 0.35795870000015384,
+      "rollout_and_overhead": 0.24487809999982346,
+      "fps": 10891.11589862966
+    },
+    {
+      "steps": 76800,
+      "elapsed": 7.055184000000054,
+      "update": 0.3561243999999988,
+      "rollout_and_overhead": 0.23507549999999355,
+      "fps": 10885.612621867753
+    },
+    {
+      "steps": 83200,
+      "elapsed": 7.652048899999954,
+      "update": 0.3564441999999417,
+      "rollout_and_overhead": 0.24042069999995874,
+      "fps": 10872.904902633398
+    },
+    {
+      "steps": 89600,
+      "elapsed": 8.243435500000032,
+      "update": 0.3542316000000483,
+      "rollout_and_overhead": 0.23715500000002976,
+      "fps": 10869.254693628603
+    },
+    {
+      "steps": 96000,
+      "elapsed": 8.847185200000013,
+      "update": 0.3665270999999848,
+      "rollout_and_overhead": 0.2372225999999955,
+      "fps": 10850.908829172002
+    },
+    {
+      "steps": 102400,
+      "elapsed": 9.776847699999962,
+      "update": 0.4501528999999209,
+      "rollout_and_overhead": 0.4795096000000285,
+      "fps": 10473.72354997413
+    },
+    {
+      "steps": 108800,
+      "elapsed": 10.373594500000081,
+      "update": 0.3518082000000504,
+      "rollout_and_overhead": 0.24493860000006862,
+      "fps": 10488.167818782502
+    },
+    {
+      "steps": 115200,
+      "elapsed": 10.969271200000094,
+      "update": 0.3562360000000808,
+      "rollout_and_overhead": 0.2394406999999319,
+      "fps": 10502.065077942372
+    },
+    {
+      "steps": 121600,
+      "elapsed": 11.56603629999995,
+      "update": 0.35696819999998297,
+      "rollout_and_overhead": 0.23979689999987386,
+      "fps": 10513.54127256202
+    },
+    {
+      "steps": 128000,
+      "elapsed": 12.16440560000001,
+      "update": 0.357209100000091,
+      "rollout_and_overhead": 0.24116019999996752,
+      "fps": 10522.503458779762
+    }
+  ]
+}

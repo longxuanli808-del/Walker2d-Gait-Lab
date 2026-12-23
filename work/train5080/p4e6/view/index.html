@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Phase 4E.6 · Walker2d repair pilots</title>
+<style>
+:root{--ink:#13294b;--text:#334966;--muted:#526780;--line:#dbe3ec;--wash:#f2f5f9;--blue:#1862b6;--orange:#ce5009;--green:#087452;--space:clamp(10px,1.15vw,20px);--pad:clamp(12px,1.3vw,22px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+main{width:min(96%,1510px);margin:auto;padding:0 0 24px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,1.75vw,28px);font-weight:720;line-height:1.18;letter-spacing:-.04em}
+h2{font-size:clamp(16px,1.3vw,20px);font-weight:680;letter-spacing:-.02em}
+small,.muted{font-size:12px;color:var(--muted)}
+strong,b{font-weight:680}
+.mono{font:550 12px ui-monospace,SFMono-Regular,Consolas,monospace}
+.row,.line,.group,.badge,.key,label{display:flex;align-items:center;gap:9px}
+.row{justify-content:space-between}.line,.row,.group{flex-wrap:wrap}
+.group{gap:6px}.right{margin-left:auto}
+[hidden]{display:none!important}
+header{padding:15px 0 14px}
+.brand{flex-wrap:nowrap;gap:12px}
+.brand svg{flex-shrink:0}
+.eyebrow{font-size:11px;letter-spacing:.095em;color:var(--muted);text-transform:uppercase;font-weight:750}
+.badge{font-size:12px;gap:7px;font-weight:680;padding:6px 11px;border-radius:30px;background:#e3eaf3;color:var(--text);white-space:nowrap}
+.badge:before{content:'';background:currentColor;width:7px;height:7px;border-radius:50%}
+.badge.live{background:#daefe7;color:var(--green)}
+.badge.err,.alert{background:#fff0df;color:#933a0b}
+.alert{padding:9px 12px;margin-bottom:10px;border-radius:8px;font-size:13px}
+.box{border-radius:13px;border:1px solid var(--line);background:white;overflow:hidden;box-shadow:0 2px 4px #15385504}
+#telemetry{background:var(--ink);color:white;display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px;border:0;padding:12px var(--pad)}
+#telemetry small{color:#c2d1e2;display:block;letter-spacing:.015em;font-size:11px}
+#telemetry b{font-size:15px}
+#telemetry .data{display:flex;gap:9px clamp(14px,2.1vw,34px);flex-wrap:wrap;justify-content:space-between}
+#queue{flex:1 1 240px}
+#queue small{font-size:12px}
+#queue b{font-size:14px}
+.track{height:5px;border-radius:4px;background:#e4ebf3;overflow:hidden;margin-top:7px}
+.track>i{display:block;width:0;height:100%;background:var(--accent);border-radius:4px;transition:width .3s ease}
+#queue .track{background:#435673;--accent:#ff7626}
+label{font-size:12px;color:var(--muted);font-weight:650}
+input,button,select{font:inherit;font-size:13px;line-height:1.25;font-weight:610;color:var(--ink);border:none;cursor:pointer;touch-action:manipulation}
+button,select{border:1px solid transparent;border-radius:8px;padding:7px 10px;background:#e7edf5;white-space:nowrap;max-width:100%}
+select{background:white;border-color:#ccd8e6}
+button:hover:not(:disabled),select:hover:not(:disabled){border-color:#95acc8}
+:focus-visible{outline:3px solid #497dc5;outline-offset:2px}
+:disabled{opacity:.5;cursor:default}
+button[aria-pressed=true],button.active{background:var(--ink);color:white}
+.toolbar{margin:var(--space) 0;gap:10px 15px}
+.toolbar .group{gap:6px}
+#pair{max-width:58vw}
+#step{min-width:112px}
+#follow{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+#follow[aria-pressed=true]{color:#056b50;background:#d6eee6;border-color:#acdccc}
+#follow[aria-pressed=true]:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor}
+.dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space)}
+.arm0{--accent:var(--blue);--tint:#e6f0fc}
+.arm1{--accent:var(--orange);--tint:#fff0e6}
+.title{padding:11px var(--pad)}
+.title .tag{display:grid;place-items:center;min-width:35px;height:35px;font-weight:800;font-size:17px;border-radius:9px;background:var(--tint);color:var(--accent)}
+.title .line{flex-wrap:nowrap}
+.title .stats{line-height:1.25;text-align:right}
+.title .stats b{color:var(--accent);font-size:16px}
+.window{position:relative;width:100%;aspect-ratio:16/9;background:#23384d;color:white}
+canvas{display:block;width:100%;height:100%}
+.placeholder{position:absolute;inset:0;background:#263d55;display:grid;place-items:center;text-align:center;padding:8px}
+.reset{position:absolute;top:12px;right:12px;background:#13294bd9;padding:4px 8px;border-radius:6px;font-size:12px}
+.instant{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:9px 0;text-align:center}
+.instant>div+div{border-left:1px solid var(--line)}
+.instant b{display:block;font-size:clamp(14px,1.25vw,19px)}
+.instant small{display:block}
+.footChart{margin:0 var(--pad);padding:8px 0 7px;border-top:1px solid var(--line)}
+.footChart .row{gap:4px 8px;font-size:13px;margin-bottom:4px}
+.footChart .row b{font-size:15px}
+.footChart b[data-foot=R]{color:#b54707}
+.footChart b[data-foot=L]{color:#15589f}
+.footChart .line{gap:6px;flex-wrap:nowrap}
+.footChart .line small{font:700 10px/2.7 system-ui;text-align:right}
+.footChart .line svg{width:100%;display:block;height:54px;background:linear-gradient(#fff4e9 0 49%,#b0bece 49% 51%,#eaf4ff 51% 100%)}
+.footChart .line .signal,.strip .signal{cursor:crosshair}
+.footChart .line small,.strip small{width:8px}
+.tests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line)}
+.test{background:white;padding:10px 14px}
+.test p{margin-top:3px;font-size:12px;color:var(--muted)}
+.test b{font-size:13px}
+.test .meter{display:flex;gap:2px;margin:6px 0 0;align-items:center}
+.test .meter i{height:4px;flex:1;background:#e0e7ef;border-radius:1px}
+.test .meter i.filled{background:#168069}
+.test .meter i.empty{background:#e69754}
+.test .row{gap:3px 8px}
+.test .readout{font-size:12px;font-weight:650;white-space:nowrap}
+.checkfoot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:7px}
+#allChecks{font-weight:650}
+.test small{display:block}
+.statNote{font-size:12px;color:var(--muted);margin-top:6px}
+.strip{padding:0 var(--pad) 10px;gap:6px}
+.strip small{font:600 10px/1.25 system-ui;text-align:right}
+.signal{flex:1;position:relative}
+.signal svg{width:100%;height:9px;display:block;background:#edf1f6;margin:3px 0}
+.marker{position:absolute;height:100%;top:0;width:2px;background:var(--ink);box-shadow:0 0 0 1px #fff}
+.transport{padding:10px var(--pad);margin-top:var(--space)}
+.transport .line{gap:12px}
+.shared{flex:1 1 260px}
+#play{min-width:74px}
+#clock{font-size:12px;white-space:nowrap}
+#scrub{flex:1;min-width:20px;width:100%;accent-color:var(--orange);margin:0;height:23px}
+.pills{background:#edf2f7;display:flex;gap:2px;padding:3px;border-radius:9px}
+.pills button{font-size:12px;padding:5px 9px;border-radius:6px;background:none}
+.pills button[aria-pressed=true]{background:#fff;box-shadow:0 1px 4px #13294b20;color:var(--ink)}
+.legend{font-size:12px;color:var(--muted);margin:9px 0 0;gap:5px 16px}
+.key{gap:6px;white-space:nowrap}
+.swatch{display:inline-block;width:17px;height:4px;border-radius:3px;background:var(--col)}
+.section{padding:20px 0 9px;gap:8px}
+.chart{position:relative;padding:13px var(--pad) 10px}
+.chart select{font-size:14px;padding:5px 7px}
+.chart .values{font-size:13px;gap:10px}
+.chart .plot{height:166px;position:relative;touch-action:pan-y}
+.plot svg{width:100%;height:100%;display:block;overflow:visible;font:11px system-ui;cursor:crosshair}
+.hint{position:absolute;pointer-events:none;white-space:nowrap;font-size:12px;line-height:1.6;top:10px;background:#13294bf5;color:white;border-radius:9px;padding:7px 10px;box-shadow:0 4px 14px #13294b24}
+.chart p{color:var(--muted);font-size:12px;margin-top:5px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:13px}
+td,th{padding:10px 16px;border-bottom:1px solid #e7edf4}
+th{font-weight:640;color:var(--text);font-size:12px;background:#fafbfd}
+td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}
+tbody tr:last-child td{border:0}
+tr.selected{background:#eef6ff}
+td button{padding:3px 8px;font-size:12px;background:transparent;border-color:#cad9ed}
+.pass{color:var(--green)}.miss{color:#a4400c}
+footer{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+footer p+p{margin-top:4px}
+@media(max-width:1000px){
+ .tests{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #telemetry{gap:10px 15px}#telemetry .data{flex:1 1 100%}
+ .title{padding:10px}.title .tag{min-width:30px;height:30px;font-size:14px}
+ .title .stats b{font-size:14px}.toolbar{gap:8px}.chart .plot{height:150px}
+ .shared{flex-basis:100%}.transport .line{gap:9px}.transport .pills{margin-left:auto}
+}
+@media(max-width:810px){
+ #charts{grid-template-columns:1fr}.title .stats{width:100%;display:flex;justify-content:space-between;align-items:center}.title .stats small{font-size:11px}
+ .instant{grid-template-columns:repeat(2,1fr);gap:7px 0}.instant>div:nth-child(3){border:0}
+ .instant b{font-size:14px}.instant small{font-size:11px}
+ .toolbar .right{margin-left:0}.toolbar .group{flex-wrap:wrap}
+ .title .line{gap:6px}.title h2{font-size:15px}.title .muted{font-size:11px}
+ .legend{font-size:11px}.legend .right{margin:0}
+ #telemetry .data{gap:9px 15px}
+}
+@media(max-width:600px){
+ .footChart{margin:0 6px;padding:5px 0}.footChart .row{gap:1px;flex-direction:column;align-items:flex-start}.footChart .row b{font-size:12px}.footChart .row small{font-size:10px}
+ .footChart .line{gap:4px}.footChart .line small{font-size:9px;line-height:2.3}.footChart .line svg{height:42px}
+ .tests{grid-template-columns:1fr}.test{padding:9px 10px}
+ body{font-size:13px}main{width:calc(100% - 20px)}.brand{gap:8px}.brand svg{width:30px}.brand .eyebrow{font-size:10px}h1{font-size:18px}
+ header{padding:10px 0;gap:5px}header .line{gap:4px}header .muted{font-size:11px}
+ #telemetry .data{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#telemetry b{font-size:13px}#queue b{font-size:13px}#queue small{font-size:11px}
+ button,select,.chart select{font-size:12px;padding:6px}.pills button{font-size:11px;padding:4px 6px}
+ .toolbar label{font-size:11px;flex:1 1 auto;gap:4px}.toolbar label select{flex:1 1 auto}.toolbar .group{width:100%;justify-content:space-between}.toolbar #pair{max-width:100%}
+ .title .stats small{font-size:10px}.title .muted{display:none}.title{padding:7px}.title h2{font-size:13px}.title .tag{min-width:24px;height:25px;font-size:12px}.title .row{gap:6px}.title .stats{flex-wrap:wrap}.title .stats b{font-size:13px}
+ #players{gap:6px}.box{border-radius:10px}.instant small{font-size:10px}.instant b{font-size:12px}.strip{padding:0 6px 5px;gap:4px}.strip small{font-size:9px}.signal svg{height:7px}.reset{padding:2px 4px;top:3px;right:3px;font-size:10px}
+ .transport{padding:9px}.transport .line{gap:6px}.transport .pills{margin-left:0}.transport .shared{gap:5px}
+ #play{min-width:58px}#clock{font-size:11px}.legend{gap:4px 9px}.badge{font-size:11px;padding:4px 7px}
+ .chart .values{font-size:12px}.chart{padding:10px}.section{padding:14px 0 8px}
+}
+.check-summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:9px var(--pad);background:#fff;margin-top:var(--space)}
+.check-summary small{line-height:1.5}
+.check-summary strong{font-size:14px}
+.walk{display:flex;align-items:baseline;gap:5px 10px;flex-wrap:wrap;margin:0 var(--pad);padding:9px 0 10px;border-top:1px solid var(--line);font-size:12px}
+.walk b{font-size:13px}
+.walk span:last-child{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--text)}
+.test .paired{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0}
+.test .meter{margin:3px 0 0}
+.test .readout{white-space:normal}
+.signaltext{margin-top:3px;min-height:2.4em}
+td:last-child{white-space:normal;min-width:170px;max-width:320px;line-height:1.35}
+td:last-child small{display:block}
+td,th{padding:10px 12px}
+@media(max-width:830px){.walk span:last-child{width:100%;margin:0}.walk{display:block}.walk span{display:block}}
+#cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space);margin-top:var(--space)}
+#cases button{background:white;white-space:normal;text-align:left;border:1px solid var(--line);padding:10px 14px;line-height:1.35;font-weight:500;min-width:0}
+#cases button[aria-pressed=true]{border-color:#1862b6;background:#edf5ff;color:var(--ink);box-shadow:inset 0 0 0 1px #1862b6}
+#cases button:hover{border-color:#1862b6}
+#cases button .row{gap:3px}
+#cases .track{margin-top:0;min-width:20px;flex:1 1 24px}
+#cases b{font-size:14px}
+#cases .mini{display:flex;gap:8px;align-items:center;margin-top:6px;font-size:12px;color:var(--text)}
+#cases .mini span:last-child{min-width:70px;text-align:right}
+@media(max-width:710px){#cases{gap:5px}#cases button{padding:7px}#cases b{font-size:12px}#cases small{font-size:10px}#cases .mini{font-size:10px;gap:3px;flex-wrap:wrap}#cases .mini span:last-child{min-width:0}#cases .track{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header class="row">
+<div class="line brand">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#13294b"/><path fill="#ff7626" d="M5 28L15 12H22L12 28Z"/><path fill="white" d="M18 28L28 12H35L25 28Z"/></svg>
+<div><div class="eyebrow">Phase 4E.6 &nbsp; / &nbsp; Walker2d-v5 &nbsp; / &nbsp; PPO</div><h1>Walking baselines and proposed repairs</h1></div></div>
+<div class="line"><span class="muted" id="sync"></span><span class="badge" id="status" role="status">Connecting</span></div>
+</header>
+<p class="alert" id="error" hidden role="alert"></p>
+<section class="box" id="telemetry" aria-label="Training queue and computer resources">
+<div id="queue"><div class="row"><b id="now">Waiting for the training host</b><small id="total"></small></div>
+<div class="track"><i id="fill"></i></div></div>
+<div class="data"><div><small>CPU use</small><b id="cpu">—</b></div><div><small>Available RAM</small><b id="ram">—</b></div>
+<div><small>GPU use</small><b id="gpu">—</b></div><div><small>GPU temp.</small><b id="temp">—</b></div>
+<div><small>VRAM used</small><b id="vram">—</b></div><div><small>GPU power</small><b id="watts">—</b></div></div>
+</section>
+<nav id="cases" aria-label="All training cases"></nav>
+<div class="line toolbar">
+<label>Case <select id="pair" disabled><option>Loading…</option></select></label>
+<label>Replay step <select id="step" disabled><option>—</option></select></label>
+<div class="group"><button id="follow" aria-pressed="true" title="Follow the selected case as new clips arrive">Follow latest</button>
+<button id="tour" aria-pressed="false" title="Play available clips in case order, starting at the first available step">Play from start</button></div>
+<small id="source" class="right">Waiting for motion</small>
+</div>
+<div class="box check-summary">
+ <strong id="decision">Waiting for a case</strong>
+ <small id="condition">Each case starts with a baseline screen.</small>
+</div>
+<p class="alert" id="clipError" hidden role="alert"></p>
+<div id="players" class="dual"></div>
+<section class="box transport" aria-label="Synchronized motion controls">
+<div class="line">
+<div class="line shared"><button class="active" id="play" disabled>Pause</button>
+<input type="range" aria-label="Synchronized frame" id="scrub" min="0" max="199" step="1" value="0" disabled><span id="clock">0.00 / 8.00 s</span></div>
+<div id="rates" class="pills" role="group" aria-label="Playback speed">
+<button data-v=".25" aria-pressed="false">0.25×</button><button data-v=".5" aria-pressed="false">0.5×</button><button data-v="1" aria-pressed="true">1×</button><button data-v="2" aria-pressed="false">2×</button>
+</div>
+<div id="mode" class="pills" role="group" aria-label="View mode">
+<button data-v="both" aria-pressed="true">Both</button><button data-v="b2" aria-pressed="false">Avatar</button><button data-v="raw" aria-pressed="false">Skeleton</button>
+</div></div>
+<div class="line legend">
+<span class="key"><i class="swatch" style="--col:#4ea9ff"></i>Left leg</span>
+<span class="key"><i class="swatch" style="--col:#ff812e"></i>Right leg</span>
+<span class="key"><i class="swatch" style="--col:#16bd84"></i>Ground contact</span>
+<span class="right" id="replaynote">Synchronized policy replays · 25 fps · Independent resets</span></div>
+<p class="statNote">The upper trace compares foot centers. Orange above the line means the right foot leads. Blue below it means the left foot leads. The two strips below show when each foot touches the floor. Click a trace to inspect that frame.</p>
+</section>
+<div class="row section"><h2>Walking criteria</h2><small id="testContext">Waiting for a case</small></div>
+<div class="box tests" id="tests" aria-label="Independent walking checks"></div>
+<div class="checkfoot"><span id="allChecks"></span><small>Preview values describe one replay at the selected step. R0 and R1 counts summarize 20 separate starts per policy at the fixed endpoint. The bars show totals. L/R lists the left foot first. A dash marks unavailable data.</small></div>
+<div class="row section"><h2>Training curves</h2><small id="chartContext">Select a metric to inspect its history.</small></div>
+<div class="dual" id="charts"></div>
+<p class="muted" style="margin-top:8px">Motion curves use the first preview episode. Full episodes exclude the first second. Short episodes include startup and omit force and stride measurements. Chart values show the latest sample. The dashed line tracks the replay.</p>
+<div class="row section"><h2>Experiment log</h2><small id="summary">Waiting for evaluation results</small></div>
+<div class="box scroll"><table aria-label="Evaluation results"><thead>
+<tr><th>Case</th><th>Seed</th><th>R0 walks</th><th>R1 walks</th><th>R0 faults / walks</th><th>R1 faults / walks</th><th>Matched</th><th>Matched faults · R0 → R1</th><th>Pilot</th></tr></thead><tbody id="results"></tbody></table></div>
+<footer>
+<p id="design"></p>
+<p id="criteria"></p>
+<p>Each pilot uses 2M steps per policy. The R1 job starts only if R0 passes the baseline screen. Each pair uses the same 20 evaluation starts. The matched column counts starts where both policies walk within 0.20 m/s of each other. Fault counts use walking trials only. A dash indicates an unavailable result. Pilot results require independent verification.</p>
+<p>Clips use simulated joint positions. The arms and hood are illustrative. The L and R strips show geometric contacts. Scoring uses force traces from separate evaluation starts.</p>
+</footer>
+</main>
+<script src="/art.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),set=(id,t)=>$(id).textContent=t;
+const fmt=n=>Number(n).toLocaleString('en-US'),finite=n=>typeof n==='number'&&Number.isFinite(n);
+const num=(n,d=0,unit='')=>finite(n)?n.toFixed(d)+unit:'—';
+const arms=[0,1],pair=$('pair'),step=$('step'),scrub=$('scrub');
+const labels=['R0','R1'],settings=labels;
+const dims=['Episode','Velocity (m/s)','Torso tilt','Foot contact'];
+for(const i of arms){
+ $('players').insertAdjacentHTML('beforeend',`<article class="box arm${i}">
+ <div class="title"><div class="row"><div class="line"><span class="tag">${labels[i]}</span><div><h2>${i?'Proposed repair':'Baseline'}</h2><div class="muted" id="stats${i}">Waiting for a policy</div></div></div><div class="stats"><b id="steps${i}">—</b><small style="display:block" id="iters${i}">Waiting</small></div></div>
+ <div class="track"><i id="progress${i}"></i></div><small id="updates${i}" style="display:block;margin-top:4px"></small></div>
+ <div class="window"><canvas width="960" height="540" id="scene${i}" aria-label="Policy ${labels[i]} replay"></canvas><div class="placeholder" id="waiting${i}">Waiting for synchronized motion</div><div class="reset" id="reset${i}" hidden>Episode reset</div></div>
+ <div class="instant">${dims.map((d,j)=>`<div><small>${d}</small><b id="v${i}-${j}">—</b></div>`).join('')}</div>
+ <div class="walk"><b id="walk${i}">Walking · waiting</b><span id="fault${i}"></span><span id="target${i}"></span></div>
+ <div class="footChart"><div class="row"><b data-foot="" id="foot${i}">Foot lead —</b><small id="scale${i}">Right − left · cm</small></div>
+ <div class="line"><small>R<br>L</small><div class="signal" id="trace${i}"><svg id="lead${i}" role="img" aria-label="Right foot minus left foot center, in centimeters" viewBox="0 0 200 100" preserveAspectRatio="none"></svg><div class="marker" id="position${i}" hidden></div></div></div></div>
+ <div class="line strip"><small>L<br>R</small><div class="signal" aria-label="Left and right ground contact timeline"><svg id="left${i}" viewBox="0 0 200 1" preserveAspectRatio="none" fill="#4ea9ff"></svg><svg id="right${i}" viewBox="0 0 200 1" preserveAspectRatio="none" fill="#ff812e"></svg><div class="marker" id="mark${i}" hidden></div></div></div></article>`);
+}
+function warn(id,t=''){set(id,t);$(id).hidden=!t}
+function pressed(el,on){el.setAttribute('aria-pressed',String(on))}
+function pct(id,n){$(id).style.width=Math.max(0,Math.min(100,n*100))+'%'}
+function duration(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+function prepare(id,options,value){
+ const key=JSON.stringify(options);
+ if($(id).dataset.key!==key){$(id).replaceChildren(...options.map(([v,t])=>new Option(t,String(v))));$(id).dataset.key=key}
+ $(id).value=String(value);$(id).disabled=options.length<1
+}
+async function get(path){
+ const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),14000);
+ try{
+  const r=await fetch(path,{cache:'no-store',signal:ctl.signal});
+  if(!r.ok)throw Error('HTTP '+r.status);
+  return await r.json();
+ }finally{clearTimeout(timer)}
+}
+let current=null,loading='',serial=0,following=true,tour=false,playing=true,mode='both',speed=1,elapsed=0,last=0,frame=-1;
+function leadCm(f){
+ // The simulator stores [knee, ankle, ankle, toe] for the right and then left leg.
+ const [r,l]=f.legs;
+ return 50*((r[1][0]+r[3][0])-(l[1][0]+l[3][0]));
+}
+function leadTrace(i){
+ const data=current.clips[i].frames;
+ const bars=[];
+ for(let j=0;j<data.length;j++){
+   const d=leadCm(data[j]),h=50*Math.abs(d)/current.bound;
+   bars.push('<rect x="'+j+'" width="1.06" y="'+(d>=0?50-h:50).toFixed(2)+'" height="'+h.toFixed(2)+'" fill="'+(d>=0?'#e46618':'#287cc8')+'"/>');
+   if(j>0&&data[j].episode!==data[j-1].episode)bars.push('<rect x="'+(j-.2)+'" width=".4" y="0" height="100" fill="#8798ac"/>');
+ }
+ const svg=$('lead'+i);
+ svg.setAttribute('viewBox','0 0 '+data.length+' 100');
+ svg.innerHTML=bars.join('');
+ $('position'+i).hidden=false;
+ const meta=view.metrics[i]?.find(r=>r.steps===current.t);
+  const detail=finite(meta?.right_ahead)?'Right ahead '+num(meta.right_ahead,1,'%')+' · ':'';
+ set('scale'+i,detail+'±'+current.bound+' cm');
+}
+function inspect(e){
+ if(!current||loading)return;
+ const rect=e.currentTarget.getBoundingClientRect();
+ scrub.value=Math.max(0,Math.min(current.n-1,Math.floor((e.clientX-rect.left)/rect.width*current.n)));
+ scrub.oninput();
+}
+for(const i of arms)for(const key of ['trace','left','right'])$(key+i).onclick=inspect;
+function strips(i){
+ leadTrace(i);
+ const frames=current.clips[i].frames;
+ for(const [name,k] of [['left',1],['right',0]]){
+   const runs=[];
+   for(let j=0;j<frames.length;j++){
+    if(!frames[j].contact[k])continue;
+    const start=j;
+    while(frames[j+1]?.contact[k])j++;
+    runs.push('<rect x="'+start+'" width="'+(j-start+1)+'" height="1"/>');
+   }
+   $(name+i).setAttribute('viewBox','0 0 '+frames.length+' 1');
+   $(name+i).innerHTML=runs.join('');
+ }
+ $('mark'+i).hidden=false;
+}
+function repaint(){
+ for(const i of arms){
+  const c=$('scene'+i),density=Math.min(2,window.devicePixelRatio||1);
+  c.width=Math.max(1,Math.round(c.clientWidth*density));
+  c.height=Math.max(1,Math.round(c.clientHeight*density));
+ }
+ frame=-1;draw();
+}
+function draw(){
+ if(!current)return;
+ const index=Math.min(current.n-1,Math.floor(elapsed*current.fps+1e-6));
+ if(index===frame)return;
+ frame=index;scrub.value=index;
+ set('clock',(index/current.fps).toFixed(2)+' / '+current.time.toFixed(2)+' s');
+ for(const i of arms){
+  if(!current.clips[i])continue;
+  const c=$('scene'+i),frames=current.clips[i].frames;
+  const f=frames[index],feet=f.contact;
+  try{window.drawAB(c.getContext('2d'),c.width,c.height,f,mode)}
+  catch(e){warn('clipError','Unable to draw the replay. '+e.message);return}
+  const tilt=Math.abs(f.tilt)<.05?'Upright':(f.tilt<0?'Back ':'Fwd ')+Math.abs(f.tilt).toFixed(1)+'°';
+  const label=feet[0]?(feet[1]?'Both':'Right'):(feet[1]?'Left':'None');
+  [f.episode,f.speed.toFixed(2),tilt,label].forEach((value,j)=>set('v'+i+'-'+j,value));
+  const delta=leadCm(f),a=Math.abs(delta),d=a<.05?'':delta>0?'R':'L';
+  $('foot'+i).dataset.foot=d;
+  set('foot'+i,d?(d==='R'?'Right':'Left')+' leads by '+num(a,1,' cm'):'Feet level');
+  pctMarker($('position'+i),(index+.5)/current.n);
+  pctMarker($('mark'+i),(index+.5)/current.n);
+  $('reset'+i).hidden=frames[Math.max(0,index-8)].episode===f.episode;
+  $('waiting'+i).hidden=true;
+ }
+}
+function pctMarker(el,v){el.style.left=(v*100)+'%'}
+function tick(t){
+ if(playing&&current){
+  if(last)elapsed+=Math.min(150,t-last)*speed/1000;
+  if(elapsed>=current.time){
+   if(tour){elapsed=current.time;advance()}else elapsed%=current.time;
+  }
+  draw();
+ }
+ last=t;requestAnimationFrame(tick);
+}
+for(const id of ['rates','mode'])$(id).onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ for(const x of $(id).children)pressed(x,x===b);
+ if(id==='rates')speed=Number(b.dataset.v);else{mode=b.dataset.v;frame=-1;draw()}
+};
+const colors=['#1862b6','#ce5009'];
+const tests=[
+ ['lead_ok','Alternating lead','Each foot leads for ≥25% of samples. At least 7 changes of lead reach 10 cm for ≥40 ms.'],
+ ['symmetry_ok','Step symmetry','≥3 strikes per foot. On each side, ≥75% land ≥10 cm ahead and the median is ≥15 cm. Median step lengths differ by ≤25% of their mean.'],
+ ['clearance_ok','Foot clearance','Both sides have median peak clearance ≥2 cm. At least 75% of swings on each side clear 1 cm.'],
+ ['pace','Forward speed','Average speed is 1.0–1.6 m/s.'],
+ ['upright','Upright torso','Mean absolute tilt is ≤10°.'],
+ ['ground','Ground support','Time without effective support is ≤10%.'],
+ ['balanced','Weight distribution','Each foot contributes ≥30% of the combined vertical impulse.'],
+ ['alternating','Alternating support','Support switches between feet at least once per second on average.'],
+ ['low_slip','Loaded foot slip','Sustained slipping during support occupies ≤10% of the interval.'],
+ ['drag_ok','Foot drag','Neither foot skims or slides near the floor for 120 ms or more in a row.'],
+ ['period_ok','Step timing','≥3 forward landings per foot over ≥5 s. Step intervals have a coefficient of variation ≤30%.'],
+ ['gait','All walking checks','The first episode must last 8 s and meet all walking criteria in the final 7 s.']
+];
+const resultRows=()=>Array.isArray(state?.results?.results)?state.results.results:Array.isArray(state?.results)?state.results:[];
+function checks(p,t){
+ const row=result(p);
+ const decision=decisionText(row,p);
+ set('decision',decision);
+ $('decision').className=row?.passed===true?'pass':row?.passed===false||missed(p)?'miss':'';
+ set('condition',condition[p.case]+(p.reused?' · Reused R0':'')+' · Seed '+p.seed);
+ const previews=p.metrics.map(a=>a.find(r=>r.steps===t));
+ const info=previews.map((r,i)=>!r?labels[i]+' waiting':r.preview_full===false?labels[i]+' short episode':labels[i]+' preview');
+ for(const i of arms){
+   const x=previews[i];
+   const score=x?.preview_full===false?0:x?.gait;
+   const fault=score===1?x?.symptom:null;
+   set('walk'+i,!x?'No preview':x.preview_full===false?'Short episode':!finite(score)?'Walk pending':score?'Walk pass':'Walk miss');
+   $('walk'+i).className=!finite(score)?'muted':score?'pass':'miss';
+   set('fault'+i,!x?'':fault==null?'Fault unscored':fault?'Fault present':'Fault absent');
+   set('target'+i,x&&x.preview_full!==false?targetMetric(p.case,x):'');
+ }
+ set('testContext','Case '+p.index+(valid(t)?' · '+fmt(t)+' steps':'')+' · '+info.join(' / '));
+ function mark(r,k,i){
+   const v=r?.preview_full===false?(k==='gait'?0:null):r?.[k];
+   const color=finite(v)?(v?'pass':'miss'):'muted';
+   const note=r?{
+     lead_ok:num(r.lead_changes,0,' changes'),
+     symmetry_ok:'L/R '+num(r.step_l,1)+' / '+num(r.step_r,1)+' cm',
+     clearance_ok:'L/R '+num(r.clear_l,1)+' / '+num(r.clear_r,1)+' cm',
+     pace:num(r.speed,2,' m/s'),upright:num(r.tilt,1,'°'),ground:num(r.unloaded,1,'%'),
+     balanced:num(r.minor,1,'%'),alternating:num(r.switch_hz,2,'/s'),
+     low_slip:num(r.slip_fraction,1,'%'),period_ok:num(r.period_cv,1,'% CV'),
+     drag_ok:finite(r.drag_l_s)&&finite(r.drag_r_s)?'L/R '+num(r.drag_l_s)+' / '+num(r.drag_r_s)+' ms':'—'
+   }[k]:'';
+   return '<span class="readout '+color+'">'+labels[i]+' '+(finite(v)?v?'Pass':'Miss':'—')+(finite(v)&&note&&note!=='—'?' · '+note:'')+'</span>';
+ }
+ const body=tests.map(([key,title,desc])=>{
+   if(key==='ground'&&p.case==='flight')desc='Flight screen allows ≤20% unsupported time. The strict check retains the 10% limit.';
+   const fields=arms.map(i=>{
+     const score=row?.[settings[i]];
+     const n=score?.checks?.[key]??(key==='gait'?score?.walking:null);
+     const count=finite(n)?n+'/20':'—';
+     const bars=Array.from({length:20},(_,idx)=>'<i class="'+(finite(n)?idx<n?'filled':'empty':'')+'"></i>').join('');
+     return '<div><small>'+labels[i]+' eval '+count+'</small><div class="meter" aria-hidden="true">'+bars+'</div></div>';
+   }).join('');
+   return '<article class="test"><b>'+title+'</b><div class="paired">'+fields+'</div><div class="line statNote">'+
+     previews.map((r,i)=>mark(r,key,i)).join('')+'</div><p>'+desc+'</p></article>';
+ }).join('');
+ if($('tests').dataset.body!==body){$('tests').innerHTML=body;$('tests').dataset.body=body}
+ const strict=labels.map(k=>k+' '+walkText(row?.[k],'strict_walks')).join(' · ');
+ set('allChecks',row?'Walking · '+labels.map(k=>k+' '+walkText(row?.[k])).join(' · ')+(p.case==='flight'?'   /   Strict · '+strict:''):'Evaluation pending');
+}
+const chartDefs={
+ step_hz:['Alternating steps','steps/s',2,'Reciprocal of the mean interval between alternating forward landings.'],
+ placement_m:['Forward placement','cm',1,'Median lead at alternating forward landings. Short placements alone do not establish the rapid-step fault.'],
+ landing_bw:['Landing force · p90','BW',2,'Lower empirical 90th percentile across landings. Each measurement is the peak 20 ms average for that foot in the first 80 ms after touchdown. BW means body weights.'],
+ landing_max_bw:['Highest single landing peak','BW',2,'Largest 20 ms average during a qualifying touchdown.'],
+ landings_l:['Left forward landings','',0,'Qualifying left landings in the alternating sequence.'],
+ landings_r:['Right forward landings','',0,'Qualifying right landings in the alternating sequence.'],
+ step_span_s:['Landing sequence duration','s',2,'Time from first to last qualifying alternating touchdown. The minimum is 5 seconds.'],
+ landing_l_bw:['Left landing force · p90','BW',2,'Left-foot peak loads during the first 80 ms of stance, summarized across landings.'],
+ landing_r_bw:['Right landing force · p90','BW',2,'Right-foot peak loads during the first 80 ms of stance, summarized across landings.'],
+ period_cv:['Step timing variability','%',1,'Standard deviation of step intervals divided by their mean. The limit is 30%.'],
+ drag_l_s:['Left foot drag','ms',0,'Longest continuous skim or slide for the left foot.'],
+ drag_r_s:['Right foot drag','ms',0,'Longest continuous skim or slide for the right foot.'],
+
+ right_ahead:['Right foot ahead','%',1,'Percentage of samples with the right foot center ahead. Each foot must lead for at least 25% of the interval.'],
+ left_ahead:['Left foot ahead','%',1,'Percentage of samples with the left foot center ahead. Each foot must lead for at least 25% of the interval.'],
+ slip_fraction:['Sustained slip','%',1,'Share of time with sustained slip during support.'],
+ lead_changes:['Lead changes','',0,'Changes of lead that reach 10 cm for at least 40 ms. The minimum is 7 in the final 7 seconds.'],
+ step_asym:['Step asymmetry','%',1,'Difference between left and right median step lengths divided by their mean. The limit is 25%.'],
+ step_r:['Right step length','cm',1,'Median right step length at weight-bearing strikes.'],
+ step_l:['Left step length','cm',1,'Median left step length at weight-bearing strikes.'],
+ clear_r:['Right foot clearance','cm',1,'Median peak clearance during right-foot swings.'],
+ clear_l:['Left foot clearance','cm',1,'Median peak clearance during left-foot swings.'],
+ lead_ok:['Alternating lead check','',0,'A 1 indicates a passing preview. A 0 indicates a miss.'],
+ symmetry_ok:['Step symmetry check','',0,'A 1 indicates a passing preview. A 0 indicates a miss.'],
+ clearance_ok:['Clearance check','',0,'A 1 indicates a passing preview. A 0 indicates a miss.'],
+ stride_ok:['All stride checks','',0,'A 1 requires alternating lead, step symmetry and foot clearance in the same preview.'],
+ gait:['All walking checks','',0,'A 1 indicates a passing preview. A 0 indicates a miss. The separate evaluation counts appear below.'],
+ length:['Episode length','steps',0,'Mean over recent completed training episodes. Longer episodes can include stationary behavior.'],
+ reward:['Reward per step','',3,'Mean raw reward in the latest rollout. Rewards differ between the two policies.'],
+ fps:['Throughput','steps/s',0,'Average environment steps per second within each training job.'],
+ falls:['Early terminations','%',1,'Cumulative share of completed training episodes ending before the time limit.'],
+ speed:['Forward speed','m/s',2,'Preview episode · Mean horizontal velocity. The training target is 1.30 m/s.'],
+ switch_hz:['Support switches','Hz',2,'Effective changes in support per second. The rapid-step test also requires evidence from forward landings.'],
+ peak20_bw:['Peak foot load','BW',2,'Maximum combined foot load over 20 ms anywhere in stance.'],
+ tilt:['Torso tilt','°',1,'Preview episode · Mean absolute torso tilt.'],
+ unloaded:['Lost support','%',1,'Preview episode · Fraction of time without effective foot support.'],
+ minor:['Weaker foot share','%',1,'Preview episode · Smaller share of vertical foot impulse.'],
+ iterations:['PPO iterations','',0,'Completed rollout and policy update cycles.'],
+ loss:['PPO loss','',3,'Training objective recorded at the latest PPO update.'],
+ policy_loss:['Policy loss','',4,'Policy gradient loss recorded at each sampled update.'],
+ value_loss:['Value loss','',3,'Value prediction loss recorded at each sampled update.'],
+ clip_fraction:['Clip fraction','%',1,'Share of policy ratios outside the clipping range.'],
+ preview_steps:['Preview duration','s',2,'Time until the first episode reset or the eight-second preview limit.'],
+ kl:['Approximate KL','',4,'Logged estimate of divergence for each sampled update. '],
+ entropy:['Policy entropy','',3,'Distribution entropy recorded during training.'],
+ std:['Policy noise','',3,'Action distribution standard deviation during training.'],
+ explained:['Explained variance','',3,'Fraction of return variance explained by the value network.']
+};
+let state=null,view=null,charts=[{},{}],wanted=[null,null];
+for(const j of arms){
+ $('charts').insertAdjacentHTML('beforeend',`<article class="box chart"><div class="row"><select id="metric${j}" aria-label="Chart ${j+1} metric"></select>
+ <div class="line values">${arms.map(i=>`<span class="key" style="color:${colors[i]}"><i class="swatch" style="--col:currentColor"></i><b id="tail${j}-${i}">${labels[i]} —</b></span>`).join('')}</div></div>
+ <div class="plot" id="plot${j}"><svg id="svg${j}" role="img"></svg><div class="hint" id="hint${j}" hidden></div></div>
+ <p id="desc${j}"></p></article>`);
+ $('metric'+j).onchange=()=>{wanted[j]=$('metric'+j).value;plot(j)};
+ const el=$('svg'+j),hint=$('hint'+j);
+ function hover(e,click=false){
+   const g=charts[j];if(!g.maxX)return;
+   const rect=el.getBoundingClientRect(),dx=e.clientX-rect.left;
+   const x=Math.min(g.maxX,Math.max(0,(dx-g.left)/(rect.width-g.left-9)*g.maxX));
+   const near=(a,b)=>Math.abs(a-x)<Math.abs(b-x)?a:b;
+   if(click&&view.steps.length){
+    hint.hidden=true;
+    return selectManual(view,view.steps.reduce(near));
+   }
+   const data=g.rows.map(s=>s.length?s.reduce((a,b)=>near(a[0],b[0])===a[0]?a:b):null);
+   if(!data.some(Boolean))return;
+   const lines=data.map((d,i)=>labels[i]+' &nbsp; '+(d?g.print(d[1])+' · '+fmt(d[0])+' steps':'—'));
+   hint.innerHTML=lines.join('<br>');
+   hint.hidden=false;hint.style.left=Math.min(rect.width-hint.offsetWidth,Math.max(0,dx+12))+'px';
+ }
+ el.onpointermove=e=>hover(e);
+ el.onpointerleave=()=>hint.hidden=true;
+ el.onclick=e=>hover(e,true);
+}
+function short(n){const m=n>=1e6?1e6:n>=1000?1000:1;return +((n/m).toFixed(2))+(m===1e6?'M':m===1000?'k':'')}
+function plot(j){
+ const select=$('metric'+j),el=$('svg'+j);
+ const entries=view?.metrics||[[],[]];
+ const available=Object.keys(chartDefs).filter(k=>entries.some(points=>points.some(v=>finite(v[k]))));
+ if(!available.length){
+  prepare('metric'+j,[],'');el.innerHTML='';charts[j]={};
+  for(const i of arms)set('tail'+j+'-'+i,labels[i]+' —');
+  set('desc'+j,'Waiting for training samples.');return;
+ }
+ const defaults={cadence:['step_hz','placement_m'],impact:['landing_bw','step_hz'],flight:['unloaded','step_hz']};
+ const k=[wanted[j],defaults[view?.case]?.[j],...(j===0?['step_hz','length','speed']:['placement_m','right_ahead','reward','kl','fps']),...available].find(key=>available.includes(key));
+ prepare('metric'+j,available.map(o=>[o,chartDefs[o][0]]),k);
+ const [name,unit,dec,desc]=chartDefs[k],print=x=>num(x,dec,unit?(unit==='%'||unit==='°'?'':' ')+unit:'');
+ set('desc'+j,desc);
+ el.setAttribute('aria-label',name+' by environment steps');
+ const rows=entries.map(pts=>pts.filter(p=>finite(p.steps)&&finite(p[k])).map(p=>[p.steps,p[k]]));
+ for(const i of arms)set('tail'+j+'-'+i,labels[i]+' '+print(entries[i].at(-1)?.[k]));
+ const w=Math.max(160,el.clientWidth),h=el.clientHeight||166;
+ const values=rows.flat(),ys=values.map(v=>v[1]);
+ const maxX=Math.max(4,...entries.flat().map(v=>v.steps).filter(finite));
+ const lo=Math.min(...ys),hi=Math.max(...ys),pad=hi===lo?Math.max(.01,Math.abs(hi)*.15):.07*(hi-lo);
+ const bottom=lo>=0?Math.max(0,lo-pad):lo-pad,top=hi+pad;
+ const left=53,base=h-24,scale=x=>left+x*(w-left-9)/maxX;
+ const Y=y=>base-(y-bottom)*(base-16)/(top-bottom);
+ const label=y=>top-bottom<.001?y.toExponential(1):top-bottom<.05?y.toFixed(4):top-bottom<1?y.toFixed(3):top-bottom<20?y.toFixed(1):fmt(Math.round(y));
+ charts[j]={rows,maxX,left,print};
+ let s='';
+ for(let a=0;a<=4;a++){
+   const y=bottom+(top-bottom)*a/4,d=Y(y).toFixed(1);
+   s+='<path d="M'+left+' '+d+'H'+(w-9)+'" stroke="#dfe6ef"/><text x="'+(left-7)+'" y="'+(+d+4)+'" text-anchor="end" fill="#526780">'+label(y)+'</text>';
+ }
+ const n=w<380?2:4;
+ for(let a=0;a<=n;a++){
+   const step=maxX*a/n;
+   s+='<text x="'+scale(step)+'" y="'+(h-5)+'" fill="#526780" text-anchor="'+(a===0?'start':a===n?'end':'middle')+'">'+short(step)+(a===n?' steps':'')+'</text>';
+ }
+ if(current&&current.index===view.index&&current.t<=maxX){
+  s+='<path d="M'+scale(current.t)+' 9 V'+base+'" stroke="#697d96" stroke-dasharray="4 4"/>';
+ }
+ for(const i of arms){
+  const pts=rows[i];if(!pts.length)continue;
+  const xy=(p)=>[scale(p[0]).toFixed(2),Y(p[1]).toFixed(2)];
+  const [x,y]=xy(pts[pts.length-1]);
+  let gap=true,path='';
+  for(const v of entries[i]){
+   if(!finite(v.steps)||!finite(v[k])){gap=true;continue}
+   const coords=xy([v.steps,v[k]]);
+   if(gap&&pts.length>1)s+='<circle cx="'+coords[0]+'" cy="'+coords[1]+'" r="2.2" fill="'+colors[i]+'"/>';
+   path+=(gap?'M':'L')+coords.join(',');gap=false;
+  }
+  s+='<path d="'+path+'" stroke="'+colors[i]+'" stroke-width="1.8" stroke-linejoin="round" fill="none"/>';
+  s+='<circle cx="'+x+'" cy="'+y+'" r="3.5" stroke="white" stroke-width="1.5" fill="'+colors[i]+'"/>';
+ }
+ el.innerHTML=s;
+}
+function plotAll(){for(const j of arms)plot(j)}
+
+const names={cadence:'Rapid short steps',impact:'Landing impact',flight:'Excess flight'};
+const condition={cadence:'Above 5 steps/s and median placement below 30 cm',impact:'Landing force p90 above 4 body weights',flight:'Unsupported time above 10% · Screen ceiling 20%'};
+function targetMetric(kind,x){
+ if(kind==='impact')return num(x.landing_bw,2,' BW')+' · p90';
+ if(kind==='flight')return num(x.unloaded,2,'% unsupported');
+ return num(x.step_hz,2,' steps/s')+' · '+num(x.placement_m,1,' cm');
+}
+const result=p=>resultRows().find(o=>o.seed===p.seed&&o.case===p.case);
+const missed=p=>p.phase==='screen missed'||result(p)?.R0?.eligible_baseline===false;
+function walkText(s,k='walking'){return finite(s?.[k])?s[k]+'/20':'—'}
+function eventText(s){return s?.walking&&finite(s.symptom_n)?s.symptom_n+'/'+s.walking:'—'}
+function decisionText(row,p){
+ if(p.phase==='failed')return 'Case interrupted';
+ if(missed(p))return 'R0 screen missed · R1 skipped';
+ if(row?.passed===true)return 'Pilot criteria met · Verification pending';
+ if(row?.R1&&row.passed===false)return 'Pilot criteria missed';
+ if(row?.R0?.eligible_baseline)return 'R0 screen met · '+p.phase;
+ return names[p.case]+' · '+p.phase;
+}
+function safeText(text){
+ return String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+}
+
+const label=p=>p.index+' · '+names[p.case];
+const valid=n=>Number.isSafeInteger(n)&&n>=0;
+const pairedAt=(p,t)=>p.available[1].includes(t);
+const clipKey=(p,t)=>p.index+'/'+t+'/'+(pairedAt(p,t)?'both':'baseline');
+const cache=new Map();
+function iterations(n){return Math.floor(n/2000000)*313+Math.floor(n%2000000/6400)}
+function normalize(m){
+ const pairs=m.pairs.map((p,z)=>{
+  const jobs=p.jobs||[{},{}],source=p.metrics||[[],[]];
+  const metrics=arms.map(i=>(source[i]||[]).map(row=>{
+    const normalized={...row,preview_steps:finite(row.preview_steps)?row.preview_steps/125:null,falls:row.episodes?100*row.falls/row.episodes:null};
+    for(const key of ['clip_fraction','unloaded','minor','step_r','step_l','clear_r','clear_l','step_asym','right_ahead','left_ahead','slip_fraction','placement_m','period_cv']){
+      normalized[key]=finite(row[key])?100*row[key]:null;
+    }
+    for(const key of ['drag_l_s','drag_r_s'])normalized[key]=finite(row[key])?row[key]*1000:null;
+    for(const key of ['stride_ok',...tests.map(([name])=>name)]){
+      normalized[key]=typeof row[key]==='boolean'?Number(row[key]):finite(row[key])?row[key]:null;
+    }
+    return normalized;
+  }));
+  const steps=[...new Set((p.steps||[]).filter(valid))].sort((a,b)=>a-b);
+  const info=m.queue?.cases?.[p.case]||{};
+  return {...p,index:p.index??z+1,jobs,metrics,steps,total:p.total||2000000,available:p.available||[steps,steps],phase:p.phase||info.phase||'queued',reused:p.reused??info.reused??false}
+ });
+ return {...m,pairs,queue:m.queue||{}};
+}
+const clipURL=(p,i,t)=>'/'+encodeURIComponent(p.keys[i])+'/clip-'+t+'.json';
+async function clipsFor(p,t){
+ const key=clipKey(p,t);
+ if(cache.has(key))return cache.get(key);
+ const request=Promise.all((pairedAt(p,t)?arms:[0]).map(i=>get(clipURL(p,i,t)))).then(clips=>{
+  if(clips.some(x=>x.steps!==t||!x.fps||!x.frames?.length||x.fps!==clips[0].fps||x.frames.length!==clips[0].frames.length||x.seed!==clips[0].seed))throw Error('Unmatched checkpoints');
+  return clips;
+ });
+ cache.set(key,request);if(cache.size>10)cache.delete(cache.keys().next().value);
+ try{return await request}catch(err){cache.delete(key);throw err}
+}
+function controls(){
+ pressed($('follow'),following);pressed($('tour'),tour);
+ $('play').disabled=scrub.disabled=!current;
+ set('play',playing?'Pause':'Play');
+ set('tour',tour?'Stop sequence':'Play from start');
+ $('tour').disabled=!state?.pairs.some(p=>p.steps.length);
+ set('replaynote',tour?'Sequence · Advances through every available clip' :current?.clips.length===1?'Baseline replay · 25 fps':'Synchronized replays · 25 fps · Independent resets');
+}
+function renderSelected(p,t){
+ view=p;
+ prepare('pair',state.pairs.map(x=>[x.index,label(x)]),p.index);
+ checks(p,t);
+ const options=valid(t)&&!p.steps.includes(t)?[...p.steps,t].sort((a,b)=>a-b):p.steps;
+ prepare('step',options.map(x=>[x,fmt(x)]),t);
+ if(!p.steps.length)step.replaceChildren(new Option('Waiting',''));
+ for(const i of arms){
+   const job=p.jobs[i]||{},n=job.steps;
+   const skip=i===1&&missed(p);
+   const idle=i===0&&p.reused?'reused':skip?'skipped':i===1&& !job.status?'awaiting R0':job.status||'queued';
+   set('steps'+i,finite(n)?fmt(n)+' / '+short(p.total)+' steps':'—');
+   set('iters'+i,finite(n)?fmt(job.iterations??iterations(n))+' / '+fmt(iterations(p.total))+' iterations':skip?'Skipped':'Waiting');
+   const info=[idle,job.fps&&idle==='running'?fmt(Math.round(job.fps))+' steps/s':'',job.status==='running'&&job.fps?'ETA '+duration((p.total-n)/job.fps):''].filter(Boolean);
+   set('stats'+i,info.join(' · '));
+   set('updates'+i,finite(job.adam_steps)?fmt(job.adam_steps)+' optimizer steps'+(finite(job.kl)?' · KL '+num(job.kl,4):''):'');
+   pct('progress'+i,(n||0)/p.total);
+ }
+ set('chartContext','Case '+p.index+' · Seed '+p.seed+' · Hover to inspect. Click to replay the nearest step.');
+ for(const b of $('cases').children)pressed(b,Number(b.dataset.pair)===p.index);
+ for(const r of $('results').children)r.className=Number(r.dataset.pair)===p.index?'selected':'';
+ plotAll();
+}
+function clearArm(i,text){
+  set('waiting'+i,text);
+  $('waiting'+i).hidden=false;$('reset'+i).hidden=true;
+  for(let j=0;j<4;j++)set('v'+i+'-'+j,'—');
+  $('left'+i).replaceChildren();$('right'+i).replaceChildren();$('mark'+i).hidden=true;
+  $('lead'+i).replaceChildren();$('position'+i).hidden=true;
+  set('foot'+i,'Foot lead —');$('foot'+i).dataset.foot='';set('scale'+i,'Right − left · cm');
+}
+function clearMotion(text){
+ current=null;frame=-1;elapsed=last=0;scrub.value=0;set('clock','0.00 / 8.00 s');
+ for(const i of arms)clearArm(i,text);
+ controls();
+}
+async function pick(p,t,force=false){
+ if(!p)return;
+ const key=clipKey(p,t);
+ renderSelected(p,t);
+ if(loading===key&&!force)return;
+ if(current?.key===key&&!loading&&!force){
+   if(current.clips.length===1)set('waiting1',r1Hint(p));
+   return;
+ }
+ const ticket=++serial;loading=key;
+ warn('clipError');
+ if(!valid(t)){loading='';clearMotion('Waiting for a saved preview');set('source','Waiting for motion');return}
+ set('source','Loading replay…');
+ if(current?.index!==p.index)clearMotion('Loading paired clips');
+ try{
+  const clips=await clipsFor(p,t);
+  if(ticket!==serial)return;
+  const n=clips[0].frames.length,fps=clips[0].fps;
+  const bound=Math.max(60,Math.ceil(Math.max(...clips.flatMap(c=>c.frames.map(f=>Math.abs(leadCm(f)))))/10)*10);
+  current={index:p.index,key,t,clips,n,fps,time:n/fps,bound};
+  elapsed=last=0;frame=-1;scrub.max=n-1;
+  for(const i of arms)clips[i]?strips(i):clearArm(i,r1Hint(p));
+  controls();draw();plotAll();
+  set('source',(clips.length===1?'R0 preview':'Paired preview')+' · '+fmt(t)+' steps · '+current.time.toFixed(1)+' s');
+  const next=nextClip();
+  if(tour&&next)clipsFor(...next).catch(()=>{});
+ }catch(e){
+  if(ticket!==serial)return;
+  warn('clipError','Replay unavailable. '+e.message+'. Select a different step or follow latest.');
+  clearMotion('Replay unavailable');set('source','No clip');tour=false;controls();
+ }finally{if(ticket===serial)loading=''}
+}
+function r1Hint(p){
+ if(missed(p))return 'R0 missed the walking or fault threshold. R1 skipped.';
+ if(p.phase==='failed')return 'Case interrupted';
+ if(p.jobs[1]?.status)return 'R1 preview pending at this step';
+ return 'R1 starts after R0 passes the screen';
+}
+function latest(){
+ const p=state?.pairs.find(x=>x.index===view?.index)??state?.pairs.find(x=>x.index===state.queue.index)??state?.pairs[0];
+ if(p)pick(p,p.steps.at(-1))
+}
+function nextClip(){
+ if(!current||!state)return;
+ for(const p of state.pairs){
+  if(p.index<current.index)continue;
+  const t=p.steps.find(n=>p.index>current.index||n>current.t);
+  if(valid(t))return [p,t]
+ }
+}
+function advance(){
+ if(loading)return;
+ const next=nextClip();
+ if(next)return pick(...next);
+ tour=false;following=true;elapsed=0;controls();latest();
+}
+function choose(p){
+ if(!p)return;
+ tour=false;playing=following=true;controls();pick(p,p.steps.at(-1),true);
+}
+function selectManual(p,t){
+ tour=following=false;playing=true;controls();pick(p,t,true)
+}
+pair.onchange=()=>{const p=state.pairs.find(p=>p.index===Number(pair.value));choose(p)};
+step.onchange=()=>selectManual(view,Number(step.value));
+$('cases').onclick=$('results').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const p=state.pairs.find(p=>p.index===Number(b.dataset.pair));choose(p)
+};
+$('play').onclick=()=>{playing=!playing;if(!playing)following=false;controls()};
+$('follow').onclick=()=>{
+ following=!following;tour=false;
+ if(following){playing=true;latest()}
+ controls()
+};
+$('tour').onclick=()=>{
+ if(tour){tour=false;controls();return}
+ const p=state?.pairs.find(p=>p.steps.length);if(!p)return;
+ following=false;tour=true;playing=true;controls();pick(p,p.steps[0],true)
+};
+scrub.oninput=()=>{
+ if(!current)return;
+ playing=following=tour=false;elapsed=Number(scrub.value)/current.fps;draw();controls()
+};
+function log(){
+ const text=state.pairs.map(p=>{
+  const row=result(p);
+  const title=label(p);
+  const tag='<button data-pair="'+p.index+'">'+title+'</button>';
+  const match=finite(row?.matched)?row.matched+'/20':'—';
+  const hits=row?.matched>0?row.R0_hits+'/'+row.matched+' → '+row.R1_hits+'/'+row.matched:'—';
+  const decision='<b class="'+(row?.passed?'pass':missed(p)||row?.passed===false?'miss':'')+'">'+safeText(decisionText(row,p))+'</b>';
+  const columns=[walkText(row?.R0),walkText(row?.R1),eventText(row?.R0),eventText(row?.R1),match,hits,decision];
+  return '<tr data-pair="'+p.index+'"><td>'+tag+'</td><td>'+p.seed+'</td>'+columns.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+ }).join('');
+ if($('results').dataset.stamp!==text){$('results').innerHTML=text;$('results').dataset.stamp=text}
+ const cards=state.pairs.map(p=>{
+  const lines=arms.map(i=>{
+   const job=p.jobs[i]||{},n=job.steps;
+   const message=i===0&&p.reused?'Reused':i===1&&missed(p)?'Skipped':finite(n)?short(n)+' / 2M':'Waiting';
+   return '<span class="mini arm'+i+'"><span>'+labels[i]+'</span><span class="track"><i style="width:'+Math.min(100,100*(n||0)/p.total)+'%"></i></span><span>'+message+'</span></span>';
+  });
+  return '<button data-pair="'+p.index+'" aria-pressed="'+(view?.index===p.index)+'"><span class="row"><b>'+names[p.case]+'</b><small>'+safeText(p.phase)+'</small></span>'+lines.join('')+'</button>';
+ }).join('');
+ if($('cases').dataset.stamp!==cards){$('cases').innerHTML=cards;$('cases').dataset.stamp=cards}
+ set('summary','20 starts per policy · Faults scored only on walking trials');
+}
+function system(){
+ const q=state.queue,h=state.hardware||{},age=state.age;
+ const doneCount=q.completed??state.pairs.filter(p=>['complete','screen missed'].includes(p.phase)).length;
+ const concurrent=state.pairs.reduce((cnt,p)=>cnt+p.jobs.filter(j=>j.status==='running').length,0);
+ set('now',q.status==='done'?'Queue complete':concurrent+' training jobs running');
+ pct('fill',doneCount/(q.maximum||3));
+ set('total',doneCount+' / '+(q.maximum||3)+' cases closed');
+ set('cpu',num(h.cpu,0,'%'));set('ram',num(h.availableGiB,1,' GiB'));set('gpu',num(h.gpu,0,'%'));
+ set('temp',num(h.temp,0,' °C'));set('vram',num(h.vram,0,' MiB'));set('watts',num(h.watts,0,' W'));
+ const done=q.status==='done',failed=q.status==='failed',offline=state.connected===false||age>30;
+ const stale=q.status==='training'&&state.pairs.some(p=>p.jobs.some(job=>job.status==='running'&&state.asof-Date.parse(job.updated)/1000>90));
+ set('sync',finite(age)?'Synced '+(age>=60?duration(age)+' min':Math.floor(age)+' s')+' ago':'Refreshed '+new Date().toLocaleTimeString());
+ set('status',failed?'Interrupted':done?'Complete':offline?'Cached data':stale?'No step updates':q.status==='evaluating'?'Evaluating':q.status==='training'?'Live training':'Waiting');
+ $('status').className='badge '+(failed||stale||(!done&&offline)?'err':done?'':'live');
+ warn('error',failed?'Training stopped. '+(q.error||'Check the queue log.'):offline&&!done?'Host updates paused. Showing the last available data.':stale?'No new training steps for over 90 seconds. The replay shows the latest available pair.':'');
+}
+async function poll(){
+ try{
+   state=normalize(await get('/status.json'));
+   system();log();
+   if(following||!view)latest();
+   else if(!loading){
+    const p=state.pairs.find(p=>p.index===view.index);
+    if(p&&(!current||(!p.steps.includes(current.t)&&!p.available[0].includes(current.t))))pick(p,p.steps.at(-1));
+    else if(p&&current&&pairedAt(p,current.t)&&current.clips.length===1)pick(p,current.t,true);
+    else if(p)renderSelected(p,current?.t)
+   }
+   controls();
+ }catch(e){
+   set('status',state?'Cached data':'Connecting');$('status').className='badge err';
+   warn('error','Waiting for the training host. '+e.message+'. Retrying automatically.');
+ }finally{setTimeout(poll,3000)}
+}
+set('design','CPU PPO · 128 environments per policy · Minibatch 256 · Up to 10 epochs per iteration · Learning rate 0.0003 · γ 0.99 · GAE λ 0.95 · Target 1.30 m/s.');
+set('criteria','The R0 screen requires at least 16 walks in 20 starts and the specified fault on at least 30% of walking starts. Unsuccessful walks leave the fault unscored. The flight screen uses a 20% unsupported-time ceiling for both policies. R1 must also pass at least 16 of 20 starts with the strict 10% ceiling.');
+new ResizeObserver(repaint).observe($('scene0'));
+new ResizeObserver(plotAll).observe($('plot0'));
+window.addEventListener('ab-ready',repaint);
+repaint();controls();requestAnimationFrame(tick);poll();
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Walker2d • Blind motion review</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f3f6f9;color:#162d42;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1350px;margin:auto;padding:22px}h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:-.6px}h2{font-size:18px;line-height:1.35}
+header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}
+header p,small,footer{font-size:13px;color:#536b81}button,select,textarea{font:inherit;color:inherit;border-radius:8px;background:white;border:1px solid #cbd6df;padding:7px 13px;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){border-color:#2763c6}button.primary{background:#173c68;color:white;border-color:#173c68}
+nav{margin:16px 0}.count{margin-left:auto;color:#425c70}.meter{width:120px;height:7px;border-radius:10px;background:#d7e2ea;overflow:hidden}.meter div{height:100%;background:#108363}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) 322px;align-items:start;gap:17px}
+article,aside{background:#fff;border:1px solid #dae2e9;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px #19344a05}
+canvas{display:block;width:100%;height:auto}#scene{background:#142d41}#bands{cursor:crosshair}
+.legend{padding:9px 16px;font-size:13px;background:#f5f8fb;color:#40586b;gap:16px}
+.legend span:before{display:inline-block;content:'';width:11px;height:11px;background:var(--c);border-radius:3px;vertical-align:-1px;margin-right:6px}
+#position{width:100%;margin:9px 0;cursor:pointer;accent-color:#1167a4}.controls{padding:0 18px 14px}#toggle{min-width:78px}#stamp{margin-left:auto;font-size:14px}
+aside{padding:19px}aside p{margin:9px 0;font-size:14px;color:#364e63}.choices{display:grid;gap:5px;margin-top:12px}
+.choices label{border-radius:7px;padding:8px;background:#eff4f8;cursor:pointer}.choices label:has(:checked){color:#1a4f91;background:#e1edff;box-shadow:inset 0 0 0 1px #82ade1}input{accent-color:#17579e}
+fieldset{margin:16px 0 10px;padding:0;border:0;display:grid;gap:5px;font-size:14px}legend{font-weight:600;padding:0;margin-bottom:5px}fieldset label{cursor:pointer}
+textarea{resize:vertical;width:100%;margin:0 0 7px;cursor:text;font-size:14px;padding:8px}#save{margin-top:13px;display:block}footer{margin:14px 2px}#packet{font-family:monospace;font-size:13px}
+@media(max-width:930px){main{padding:12px}.columns{grid-template-columns:1fr}.meter{display:none}#stamp{margin-left:0}button{padding:7px 9px}}
+</style></head><body>
+<main>
+<header><div><h1>Blind motion review</h1><p>Walker2d • Packet <span id="packet"></span></p></div>
+<div class="row"><button id="load">Load ratings</button><input type="file" accept=".json" id="import" hidden><button id="json">Save backup</button><button id="csv" class="primary">Export ratings</button></div></header>
+<nav><button id="prev">← Previous</button><select id="trial" aria-label="Select trial"></select><button id="next">Next →</button><button id="open">Next unrated</button><span class="count" id="count"></span><div class="meter"><div id="fill"></div></div></nav>
+<div class="columns">
+<article><canvas id="scene" width="1400" height="582" aria-label="Side view of the recorded motion"></canvas>
+<div class="row legend"><span style="--c:#2783cf">Left</span><span style="--c:#e96722">Right</span><span style="--c:#149977">Loaded foot</span><span style="--c:#c0ccd5">First second</span></div>
+<canvas id="bands" width="1400" height="178" aria-label="Left and right contact and forward lead over time. Click to seek."></canvas>
+<div class="controls"><input id="position" aria-label="Time in pose frames" type="range" min="0" value="0">
+<div class="row"><button id="toggle" class="primary">Play</button><button id="back" title="Back 8 ms">−1 frame</button><button id="forward" title="Advance 8 ms">+1 frame</button>
+<select aria-label="Playback speed" id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<label><input type="checkbox" id="loop" checked>Loop</label><span id="stamp"></span></div></div>
+</article>
+<aside><h2 id="heading">Review</h2><p>After the first second, do both feet take turns landing ahead during sustained forward walking?</p>
+<div class="choices"><label><input name="vote" type="radio" value="yes"> Yes, alternating steps</label>
+<label><input name="vote" type="radio" value="no"> No, compromised gait</label>
+<label><input name="vote" type="radio" value="uncertain"> Unclear</label></div>
+<fieldset id="tags"><legend>What did you see? <small>Optional</small></legend></fieldset>
+<textarea id="notes" rows="2" maxlength="800" aria-label="Observations" placeholder="Observations, e.g. at 3.2 s"></textarea>
+<div class="row"><button id="clear">Clear trial</button><button class="primary" id="advance">Save &amp; next</button></div>
+<small id="save"></small></aside>
+</div>
+<footer><p>Recorded poses at 125 Hz. Contact requires at least 5% body weight for 8 ms at 500 Hz. Lead marks the foot at least 10 cm ahead. Gaps in the lead bar mean neither foot leads by that much. Contact bars show timing only.</p>
+<p>Review all trials before looking at the answer key. Ratings are manual. Export includes unrated trials and observations. Save a backup before closing. Use Space for playback and the arrow keys for single frames.</p></footer>
+</main>
+<script type="application/json" id="data">__PACKET__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),{packet,trials}=JSON.parse($('data').textContent),N=trials.length;
+const labels=['Repeated leading foot','Uneven step lengths','Near-floor swing or drag','One-foot hopping','Loss of balance','Stall or fall'];
+const votes=[...document.querySelectorAll('[name=vote]')],checks=labels.map(tag=>{
+ const e=document.createElement('label'),box=document.createElement('input');box.type='checkbox';e.append(box,' '+tag);$('tags').append(e);return box});
+const key='walker.review.v1.'+packet,empty=()=>({vote:'',tags:[],notes:''});
+let ratings=trials.map(empty),ix=0,frame=0,clock=0,paused=true,last=0;
+$('packet').textContent=packet;
+trials.forEach((r,i)=>$('trial').add(new Option(r.id,i)));
+function valid(rows){
+ return Array.isArray(rows)&&rows.length===N&&rows.every((r,i)=>r&&r.trial===trials[i].id&&['','yes','no','uncertain'].includes(r.vote)&&typeof r.notes==='string'&&r.notes.length<=800&&Array.isArray(r.tags)&&r.tags.every(t=>labels.includes(t)))}
+function record(){return {packet,rows:ratings.map((x,i)=>({...x,trial:trials[i].id}))}}
+function remember(){
+ try{localStorage.setItem(key,JSON.stringify(record()));$('save').textContent='Saved in this browser. Export to keep a copy.'}
+ catch(e){$('save').textContent='Session only. Save a backup before closing.'}}
+try{const d=JSON.parse(localStorage.getItem(key));if(d&&d.packet===packet&&valid(d.rows))ratings=d.rows}catch(e){}
+function update(){
+ ratings[ix]={vote:votes.find(r=>r.checked)?.value||'',tags:labels.filter((t,j)=>checks[j].checked),notes:$('notes').value};refresh();remember()}
+function refresh(){
+ const done=ratings.filter(r=>r.vote).length;
+ $('count').textContent=done+' of '+N+' rated';$('fill').style.width=100*done/N+'%';
+ $('open').disabled=done===N;$('advance').disabled=!ratings[ix].vote;
+ $('advance').textContent=done===N?'Export ratings':'Save & next';
+ ratings.forEach((x,i)=>$('trial').options[i].textContent=trials[i].id+(x.vote?'   ✓':''));
+}
+function download(name,text,type){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download='review-'+packet+name;
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),15000)}
+$('json').onclick=()=>download('.json',JSON.stringify(record()),'application/json');
+$('load').onclick=()=>$('import').click();
+$('import').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;e.target.value='';
+ try{const d=JSON.parse(await f.text());if(d.packet!==packet||!valid(d.rows))throw Error();
+ if(!confirm('Replace this packet’s current ratings with the backup?'))return;
+ ratings=d.rows;remember();pick(ix,false)}
+ catch(err){alert('Choose a valid backup for this packet. No changes made.')}};
+function exportCSV(){
+ const cell=v=>{let s=String(v);if(/^\s*[=+\-@]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ const rows=[['packet','trial','rating',...labels,'notes'],...ratings.map((x,i)=>[packet,trials[i].id,x.vote,...labels.map(t=>Number(x.tags.includes(t))),x.notes])];
+ download('.csv',rows.map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n','text/csv;charset=utf-8')}
+$('csv').onclick=exportCSV;
+const ctx=$('scene').getContext('2d'),band=$('bands').getContext('2d');
+const cache=document.createElement('canvas');cache.width=1400;cache.height=178;
+const blue='#2783cf',orange='#e96722',feet=[orange,blue],left=187,width=1183;
+function line(c,x,y,xx,yy,w,color){c.beginPath();c.moveTo(x,y);c.lineTo(xx,yy);c.strokeStyle=color;c.lineWidth=w;c.stroke()}
+function timeline(){
+ const c=cache.getContext('2d'),r=trials[ix],n=r.p.length-1;c.fillStyle='white';c.fillRect(0,0,1400,178);
+ c.font='21px system-ui';c.textAlign='left';
+ ['Left contact','Right contact','Foot in front'].forEach((s,j)=>{
+  const y=15+40*j,seq=j===2?r.l:r.c,mask=[2,1,0][j];c.fillStyle='#40556b';c.fillText(s,17,y+19);
+  c.fillStyle='#ecf1f5';c.fillRect(left,y,width,25);
+  for(let a=0,b;a<seq.length;a=b){b=a+1;while(b<seq.length&&seq[b]===seq[a])b++;
+   const state=Number(seq[a]);if(j===2?state:state&mask){c.fillStyle=j===2?feet[state-1]:feet[1-j];c.fillRect(left+width*a/seq.length,y,width*(b-a)/seq.length+.3,25)}}
+ });
+ c.fillStyle='rgba(105,125,146,.22)';c.fillRect(left,8,width*Math.min(125/n,1),118);
+ c.fillStyle='#41566a';c.textAlign='center';c.font='20px system-ui';
+ for(let i=0;i<=8;i++){const x=left+width*i/8;line(c,x,126,x,132,1,'#8694a7');c.fillText((i*n/1000).toFixed(n===1000?0:2)+'s',x,157)}
+}
+function draw(){
+ const r=trials[ix],p=r.p[frame],n=r.p.length-1,contact=Number(r.c[4*frame])||0;
+ const W=1400,H=582,base=502,z=r.scale,anchor=p[2];
+ const X=x=>W/2+(x-anchor)*z,Y=h=>base-h*z;
+ ctx.lineCap='butt';ctx.fillStyle='#1d354b';ctx.fillRect(0,0,W,H);ctx.fillStyle='#132b3e';ctx.fillRect(0,base,W,H-base);
+ for(let x=Math.floor((anchor-700/z)/500)*500;X(x)<W;x+=500){
+  line(ctx,X(x),0,X(x),base,1.4,'#2b465f');line(ctx,X(x),base,X(x),base+16,2,'#7593a8');
+  if(x%1000===0){ctx.fillStyle='#b7cad7';ctx.font='21px system-ui';ctx.textAlign='center';ctx.fillText((x/1000)+' m',X(x),base+47)}}
+ for(let h=500;Y(h)>0;h+=500)line(ctx,0,Y(h),W,Y(h),1.5,'#2b465f');
+ line(ctx,0,base,W,base,3,'#7893a7');
+ ctx.lineCap='round';const joint=(a,w,col)=>{ctx.beginPath();ctx.arc(X(p[a]),Y(p[a+1]),w,0,Math.PI*2);ctx.fillStyle=col;ctx.fill()};
+ const bone=(a,b,w,col)=>line(ctx,X(p[a]),Y(p[a+1]),X(p[b]),Y(p[b+1]),w,col);
+ for(const k of [1,0]){
+  const a=k?10:4,col=k?'#4caeff':'#ff9045';
+  for(const [i,j] of [[2,a],[a,a+2],[a+2,a+4]]){const w=i===a+2?120*z:19;bone(i,j,w+5,'#112a41');bone(i,j,w,col)}
+  for(const j of [a,a+2]){joint(j,13,col);joint(j,6,'#18314b')}
+  if(contact&(1<<k)){const x=X((p[a+2]+p[a+4])/2);line(ctx,x-24,base+5,x+24,base+5,8,'#4ae1af')}
+ }
+ bone(2,0,35,'#0b2237');bone(2,0,24,'#e6eff7');joint(2,14,'#fff');joint(2,7,'#174068');
+ ctx.font='bold 25px system-ui';ctx.fillStyle='#ebf5ff';ctx.textAlign='left';ctx.fillText(r.id+'   /   '+(frame<125?'First second':'Motion review'),26,43);
+ ctx.textAlign='right';ctx.fillText((frame/125).toFixed(3)+' s',W-28,43);
+ band.drawImage(cache,0,0);line(band,left+width*frame/n,4,left+width*frame/n,128,4,'#132e45');
+ $('position').value=frame;$('stamp').textContent=(frame/125).toFixed(3)+' / '+(n/125).toFixed(3)+' s';
+}
+function play(value){paused=!value;last=performance.now();$('toggle').textContent=value?'Pause':'Play'}
+function seek(t){frame=Math.max(0,Math.min(trials[ix].p.length-1,Math.round(t)));clock=frame;draw()}
+function pick(i,go=true){
+ ix=i;const r=trials[ix],a=ratings[ix];$('trial').value=i;$('heading').textContent='Trial '+r.id;
+ r.scale??=Math.min(.241,431/Math.max(1,...r.p.map(p=>Math.max(...p.filter((v,j)=>j%2)))));
+ $('prev').disabled=i===0;$('next').disabled=i===N-1;$('position').max=r.p.length-1;
+ votes.forEach(v=>v.checked=v.value===a.vote);checks.forEach((v,j)=>v.checked=a.tags.includes(labels[j]));$('notes').value=a.notes;
+ refresh();timeline();seek(0);play(go)
+}
+function tick(t){
+ if(!paused){
+ const end=trials[ix].p.length-1;clock+=Math.max(0,t-last)*.125*Number($('speed').value);
+ if(clock>end){if($('loop').checked)clock%=end;else{clock=end;play(false)}}
+ if(frame!==Math.round(clock)){frame=Math.round(clock);draw()}}
+ last=t;requestAnimationFrame(tick)}
+votes.concat(checks).forEach(v=>v.onchange=update);$('notes').oninput=update;
+$('clear').onclick=()=>{ratings[ix]=empty();pick(ix,false);remember()};
+$('prev').onclick=()=>pick(ix-1);$('next').onclick=()=>pick(ix+1);
+$('trial').onchange=e=>pick(Number(e.target.value));
+$('open').onclick=()=>{for(let i=1;i<=N;i++)if(!ratings[(i+ix)%N].vote){pick((i+ix)%N);break}};
+$('advance').onclick=()=>{update();if($('open').disabled)exportCSV();else $('open').click()};
+$('toggle').onclick=()=>{if(paused&&frame===trials[ix].p.length-1)seek(0);play(paused)};
+$('position').oninput=e=>{play(false);seek(Number(e.target.value))};
+$('bands').onclick=e=>{play(false);seek((e.offsetX*1400/$('bands').clientWidth-left)/width*(trials[ix].p.length-1))};
+$('back').onclick=()=>{play(false);seek(frame-1)};$('forward').onclick=()=>{play(false);seek(frame+1)};
+document.onkeydown=e=>{if(/INPUT|BUTTON|TEXTAREA|SELECT/.test(e.target.tagName))return;
+ const k={' ':'toggle',ArrowLeft:'back',ArrowRight:'forward'}[e.key];if(k){e.preventDefault();$(k).click()}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)});
+pick(0);requestAnimationFrame(tick);
+</script></body></html>

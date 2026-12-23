@@ -1,0 +1,9 @@
+# Retrospective reanalysis plan
+
+This plan governs the new audit of completed experiments. The training outcomes and summary counts were known when this plan was written. It is not a preregistration of training or a fresh confirmatory test.
+
+Use the archived scores for exactly three Walker2d-v5 cases and all four reward conditions per case. Use all 20 evaluation starts per condition in both command orders combined. Match conditions by case, start and command order, and verify the recorded initial state hashes. Keep earlier development runs separate. Do not select endpoints, tune thresholds, retrain, run a new policy rollout or replace a failed trial.
+
+First count valid walks, falls and other invalid walks. Report the historical target event only among valid walks, and apply the existing 16-of-20 minimum for an arm-level maintenance judgment. Count joint successes over all 20 attempts, using the original speed and gait tests. Keep other faults separate from the case-specific target. Compare success rates within each case on matched starts, including gains and losses. Compare the continuous gait measurements on matched valid walks, retaining their units and paired sample sizes. Check the two history formats for duplicate trajectories. Treat repeated trajectories and repeated start states as dependent. Do not infer training-seed generalization, causal effects of history format when edits coincide, or equivalence from zero observed events.
+
+The fixed budget is one deterministic CPU reanalysis of saved records plus an independent verification against the 12 score files and archived summaries. Fail closed on a missing file, hash mismatch, unmatched start, changed decision or inconsistent endpoint. Correct implementation errors transparently and rerun only the calculations. Record missing evidence explicitly. No release, submission, or change to the source files is part of this audit.

@@ -1,0 +1,9 @@
+# Portable CPU training dependencies. See README.md for the archived versions.
+gymnasium[mujoco]>=1.0,<2
+mujoco>=3.2,<4
+stable-baselines3>=2.4,<3
+# Tested with CPython 3.12 on Apple silicon. PyTorch 2.16.0 failed at import in a sandbox.
+torch==2.8.0; sys_platform == "darwin" and platform_machine == "arm64"
+torch>=2.3,<3; sys_platform != "darwin" or platform_machine != "arm64"
+numpy>=1.26,<3
+psutil>=5.9,<8

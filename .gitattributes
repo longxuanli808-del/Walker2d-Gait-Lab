@@ -1,0 +1,12 @@
+* -text
+*.zip binary
+*.npz binary
+*.gz binary
+*.pkl binary
+*.mp4 binary
+*.glb binary
+*.png binary
+*.webp binary
+outputs/** linguist-generated=true
+work/train5080/b2/three/** linguist-vendored=true
+work/train5080/hoodie3d/shots/** linguist-generated=true

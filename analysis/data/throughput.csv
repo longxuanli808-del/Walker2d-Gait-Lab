@@ -1,0 +1,3 @@
+run,env,device,n_envs,workers,steps,seconds,fps,seed,warmup,rollout,batch_size,n_epochs,threads
+b03,Walker2d-v5,cpu,128,8,128000,10.46824,12227.46707,42,6400,6400,256,10,1
+b03,Walker2d-v5,cuda,128,8,128000,22.5781,5669.21063,42,6400,6400,256,10,1

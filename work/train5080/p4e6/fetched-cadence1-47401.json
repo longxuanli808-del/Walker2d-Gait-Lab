@@ -1,0 +1,20 @@
+{
+  "results/p4e06/diagnostics/s47401-cadence1-2M.json": "5bcd9877a18029167ce8b6f38238539dc7cdc4b6da14f5f52e0593cee6a09826",
+  "results/p4e06/diagnostics/s47401-cadence1-2M.npz": "e1d3fbcc6602caaa728e82c518008f70a282587034b6ced325c3dd26ff1738bb",
+  "results/p4e06/diagnostics/s47401-cadence1-2M.scores.json": "dce2ef1def7060c5541349e4f3b0a22dc206fbb56b9143a8274d80919ada17ef",
+  "results/p4e06/cadence1-47401/checkpoints.json": "1024518098ec5b8003a4608798c54f482742a3ffcd212c18b4ede63138476855",
+  "results/p4e06/cadence1-47401/metrics.jsonl": "6f98fff9f374e71c8a01832e4ed42c08b604a2c64aa0ebae64e2404ba2a83435",
+  "results/p4e06/cadence1-47401/summary.json": "71b5ace1c0bbcc540c0df7025b25140cc0ee910c0f3fe9f44721cc8395030732",
+  "results/p4e06/cadence1-47401/config.json": "a07a5241fb455fb961c5f887c779723bf98b0d0e4ee25f4893a76ed71ef067af",
+  "results/p4e06/cadence1-47401/state.json": "1795ff46dbeca9ccf4d2cc032a750054068dfb4767557d17f881fec01b859599",
+  "results/p4e06/cadence1-47401/progress.log": "42b2ad90c2c64eb4b4f70b1e800e6ab3f173c212d77ca5babea6f23c2f755201",
+  "checkpoints/p4e06/cadence1-47401/step-0.pkl": "710eef17e3e986694b2ceaa802ce1feec7077ff77a59dce25c06ca5f91adbf3e",
+  "checkpoints/p4e06/cadence1-47401/step-0.zip": "51fabe942035188dad7f2c70482d41e432f3d2aa3f0a34836875ff9dd583804e",
+  "checkpoints/p4e06/cadence1-47401/step-512000.pkl": "c6f8ad1f7b4aaa3283422ec73d2f3e5d8a6a2c211d8ded564f855b5a0ad0ede2",
+  "checkpoints/p4e06/cadence1-47401/step-512000.zip": "2e2257d9a0fc1163df237f82313758396f6ddadfac7333e0d027a0104044aed0",
+  "checkpoints/p4e06/cadence1-47401/step-1024000.pkl": "9b8db50f2f7a58903981061939899949de9829e431ab00a5c900c1853a2e09d2",
+  "checkpoints/p4e06/cadence1-47401/step-1024000.zip": "f45966aad5157ef9efc7885844cc94428115e9672e3da88afa2a06c3c6da6f14",
+  "checkpoints/p4e06/cadence1-47401/step-2000000.pkl": "baee904851127560eaf9d11c241424a1e6d364cd9c2cf68264e30db8c534453e",
+  "checkpoints/p4e06/cadence1-47401/step-2000000.zip": "92c7994709757d8e8034769ce3ebda04e4603e67307722e3503593fc165bf8b8",
+  "logs/p4e06/cadence1-47401.log": "42b2ad90c2c64eb4b4f70b1e800e6ab3f173c212d77ca5babea6f23c2f755201"
+}

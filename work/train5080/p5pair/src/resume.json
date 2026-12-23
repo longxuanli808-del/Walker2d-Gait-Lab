@@ -1,0 +1,20 @@
+{
+  "Rapid": {
+    "steps": 2000000,
+    "model": "b2f76a4db184a2702a8d93718c50c0a724c91da719e81f0b25c9614d99ba110a",
+    "norm": "b57b816db8e4c5247891fb8f26993d2ed2e389fa5e3480ea3e34dbdcd2c58639",
+    "weights": "002440f7208cd3a9af11f6ba0cd1ef5e7ef8b8869a0c5c2cd2bfa6bda252f5c0",
+    "cumulative_steps": 16000000,
+    "seed": 710002,
+    "path": "checkpoints/p5ab/Rapid-A/step-2000000"
+  },
+  "Toe": {
+    "steps": 2000000,
+    "model": "97965a5b0216e6d4969ae188f1b4499c57dcfa04a47a4f0a461a1ebfe106692c",
+    "norm": "90540a06a85d4241137598db259fbd2ff5d6810c3ea8d4e127b8a1d1469ce10b",
+    "weights": "73efad58a966517d3e5a624bb7ec79c3921f6097accdeb234791cba223cd8567",
+    "cumulative_steps": 12000000,
+    "seed": 840001,
+    "path": "checkpoints/p5ab/Toe-B/step-2000000"
+  }
+}

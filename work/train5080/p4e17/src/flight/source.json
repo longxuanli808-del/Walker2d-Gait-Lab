@@ -1,0 +1,41 @@
+{
+  "run": "p4e16",
+  "seed": 610001,
+  "checkpoints": [
+    {
+      "stage": "F1",
+      "steps": 2000000,
+      "model": "add4104679ee9945737151d1389cc4304f1a215b8367e033bf2ce89965857e02",
+      "norm": "6ffedb658103a86caa511e14575589df04dbdeca6b6091eb2c7c00bbd5110871",
+      "weights": "7a94133abbf5e23a095111dd4b5596b3c62cd8226ba8f4a93f9ad61083e15ba6"
+    },
+    {
+      "stage": "F1",
+      "steps": 4000000,
+      "model": "e5e8f60ed4dc934f6bbc177a1265e57be81b529b5a6b09b1aa99f19e33185970",
+      "norm": "bd4c640927c6d98ea4708ef2fa675ec6375c2003cd39061b5cb90b4cdf8bdc89",
+      "weights": "7745c957c699e7b14fd46b1a1b6efeeba8a4e4426f7d0c11e03c2ad446e17edf"
+    },
+    {
+      "stage": "F1",
+      "steps": 6000000,
+      "model": "c6eeca0f0911cd8fbce3a54b6c87eedfb88f676d55e947c753c040a645e43e09",
+      "norm": "5773b95738728ecaec5e56e43dbca3bdc765f9e809f5e20902ecb862d7703a2c",
+      "weights": "14090941e97af16ad2cd0be4ca45ff849a43ac486ed5c9a7f740487820910682"
+    },
+    {
+      "stage": "F1",
+      "steps": 8000000,
+      "model": "6482cce9c163d1f803f649472c9e4eafe495aaaf0599343d0b170fc725e158e4",
+      "norm": "861497dd43b10f897daa91479a6dfbf2720b86d1d1db346c578587c6f80defbc",
+      "weights": "5f03906a3f56516355e4d20f3ff846c15fa98c835daee7a7ca0bc8f40a287fd8"
+    },
+    {
+      "stage": "F0",
+      "steps": 8000000,
+      "model": "3c3b6b09e9e7e7676390618ce5b2e75f2b67fd2b07506ba8a10f2ac2a8d2d102",
+      "norm": "594e113bd2246c7e240741865078004410bb2a51c28e44d8c20d0a1f57348f5f",
+      "weights": "1d73dd262d1c3dd082d6c58f70e684ff77cf647c0570f8093b8c3ef6139e68ff"
+    }
+  ]
+}

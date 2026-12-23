@@ -1,0 +1,19 @@
+{
+  "results/p4e06/diagnostics/s37401-flight0-2M.json": "ed068ee9b75c9148bbdf34b1e9b3496baceebd5a4c2e692952211a44e953f52d",
+  "results/p4e06/diagnostics/s37401-flight0-2M.npz": "317b797ff03cb214ff78017a45178c94eb23bfbe03f07e2a494c3806811f079f",
+  "results/p4e06/diagnostics/s37401-flight0-2M.scores.json": "300ea0563763f4f0f49efe2c23c480951b1ce87c2120bd109ba83e3c3019d6de",
+  "results/p4e06/flight0-37401/checkpoints.json": "17948549907fae16baecc0fd85e27cf57f42583cf9f38715a062bf9cef04fe9d",
+  "results/p4e06/flight0-37401/metrics.jsonl": "bfbec3a6530b5bb842024410687b62f37a865af204384aa8640a5ab74ee8f295",
+  "results/p4e06/flight0-37401/summary.json": "e889cfdac99460572775080893d534ab45fe67ea457813d30772bfbe7cc9243c",
+  "results/p4e06/flight0-37401/config.json": "a60b6ac747bc980c1fa8a700f1f8bee39fe57fa2e7cd53a692e92550e9ba5b35",
+  "results/p4e06/flight0-37401/state.json": "6217b39efafe67dc791f762c91e9df3ba0cff62f8da0a728f0dd103bdfd4e8df",
+  "results/p4e06/flight0-37401/progress.log": "4ed13ecfefaa4152245a490e2b0d5425bb11a29d4eaccc5c28433af4851d4789",
+  "checkpoints/p4e06/flight0-37401/step-0.pkl": "43e1a3e3b30f326835b828530caaef2af8b66ba7765494acc6d5135f4f16496e",
+  "checkpoints/p4e06/flight0-37401/step-0.zip": "2e61631662a5483f9c502f8245b3729e87fcb16c32907ccd2ae3035e9677031c",
+  "checkpoints/p4e06/flight0-37401/step-512000.pkl": "19926f0b60087e29d07638c406653de9a70d797d8df12203a6ac9b8a67125634",
+  "checkpoints/p4e06/flight0-37401/step-512000.zip": "6c6349a43dd671456041d2969f145d1cce68ee3dafe93843908076ca71ed23e6",
+  "checkpoints/p4e06/flight0-37401/step-1024000.pkl": "4f96bb7f22c4a6f9d100a3dd96a26247b1036a052f28a7a95739d5b0d5cfd435",
+  "checkpoints/p4e06/flight0-37401/step-1024000.zip": "d08ec879000e90bbb97bb922b4fa586848d7b15a609b7f7a297e88fd8086e49e",
+  "checkpoints/p4e06/flight0-37401/step-2000000.pkl": "058a715fd82c24db517a0e2dd1e34f86e16d998f6291fc2042e699639f3b64f4",
+  "checkpoints/p4e06/flight0-37401/step-2000000.zip": "ea459d8c68b1c7add4f454c38b647a063ade02fd775ca472ad9e6136269fd306"
+}

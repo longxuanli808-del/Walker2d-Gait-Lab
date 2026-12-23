@@ -1,0 +1,10 @@
+{
+  "origin": "p4e07/cadence0-47401",
+  "checkpoint": {
+    "steps": 8000000,
+    "model": "56e898710e1292065f8c175d9d3f1fade2feecb00c343e1ff3c6fc6e19c099f4",
+    "norm": "b9dc51ec259bfdd3dbc6de11ae530bfd26c8539fbbd84cb8d2b0a38a448b8517"
+  },
+  "reward": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+  "bilateral": "07782af227a2a71c8568be1ee23240750ccb789fb8c4d53d9c826cf3a8869136"
+}

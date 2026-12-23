@@ -1,0 +1,10 @@
+track,seed,decision,control_walks,repair_walks,matched_pairs,control_rapid_trials,repair_rapid_trials,control_toe_trials,repair_toe_trials,control_unsupported_pct,repair_unsupported_pct,control_cadence_hz,repair_cadence_hz,control_placement_cm,repair_placement_cm,control_heel_cm,repair_heel_cm,control_speed_m_s,repair_speed_m_s,control_hard_landing_trials,repair_hard_landing_trials
+Rapid,710001,no baseline,20,19,19,0,0,0,0,2.38496,11.76692,4.72159,4.0297,18.76059,23.54135,5.62083,4.36692,1.29717,1.35777,0,0
+Rapid,710002,passed,20,20,20,20,0,0,0,1.67,10.55714,5.10217,3.94703,16.99781,23.04681,3.97705,3.9322,1.30642,1.31806,0,0
+Rapid,710003,passed,20,20,20,20,0,0,0,2.08571,11.43,5.27533,4.09808,16.44842,22.14834,3.07284,3.54236,1.335,1.32209,0,0
+Toe,840001,passed,20,20,20,0,20,20,0,3.23,0.13143,3.36894,5.51684,35.46008,17.02024,14.47353,1.80775,1.27233,1.30346,0,0
+Toe,841001,"control failed gait, repair skipped",0,,,,,,,,,,,,,,,,,,
+Toe,842001,passed,20,16,16,0,16,16,0,6.40714,0.60536,3.45861,6.53015,33.78092,16.04099,15.17613,0.54555,1.36204,1.32938,0,0
+Flight,830001,passed,20,19,19,0,0,19,19,13.89173,4.40902,3.49278,3.13423,35.24551,36.31892,15.02223,16.43,1.33961,1.33133,0,0
+Flight,830002,passed,20,20,20,0,0,0,0,18.35143,0.30714,3.25424,3.07643,34.21718,35.50053,6.91501,2.63063,1.30671,1.2984,0,0
+Flight,830003,passed,16,17,14,0,0,14,0,12.64082,1.05714,4.06309,2.86652,26.83611,35.35876,16.9882,5.91136,1.28727,1.30778,0,0

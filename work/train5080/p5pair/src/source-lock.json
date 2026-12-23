@@ -1,0 +1,15 @@
+{
+  "training/p5focus/manifest.json": "123f2ce098e25d54cde05e17009b3ecdee7a00a5357ed029c338ff11d6a05c3d",
+  "results/p5focus/lock.json": "a0396cb29dd2037ad44c5575b60191e3991cccf9e97cbc5a5f161d116bba9506",
+  "results/p5focus/results.json": "0179b1415e58147972617fa477546172474060a98088bc4535273575925bae54",
+  "results/p5focus/Rapid-Control/config.json": "a4e4d9def0844df632b63475bbde18fc119cfc42fc78949069d2b67a88cd33eb",
+  "results/p5focus/Rapid-Control/summary.json": "7b0b5dccf1e9bc50055ef42168d16ce786192db1000d5b6adb2bea88b08b23a9",
+  "results/p5focus/Rapid-Control/state.json": "949c459905f1c97b525dd9a150de15637985bca992cfac72f0361525b23e4430",
+  "results/p5focus/Rapid-Control/score.json": "79b36f073feafe0ad8a00cb0032cebbaba46d328e668884f30335ee9cc650250",
+  "results/p5focus/Rapid-Control/checkpoints.json": "3f6271f2dc5fa9a290fde8c6d7d99a8532cc53a4551413c9d185e00b6beadc43",
+  "results/p5focus/Toe-Control/config.json": "df792e9bb4edec71f97a6b0264bcab4933940402b11a841b463c4801df88f842",
+  "results/p5focus/Toe-Control/summary.json": "77a1284a0b68ecb7bf57b62e3837c357e8f401069684fdcd6ca9f0ee6f69c560",
+  "results/p5focus/Toe-Control/state.json": "df572c8242b8ea303def3b544c90f6ea74a7daf8db360da345bc3adcf04293e4",
+  "results/p5focus/Toe-Control/score.json": "b6b731c624082c7fcf3563cbc622e61ed882c961a43e9c85d4cb77193498f3f8",
+  "results/p5focus/Toe-Control/checkpoints.json": "2fe3a1d97d45f7eb56cc49b65af29794a23956508c02b31970839256d2a1b1dd"
+}

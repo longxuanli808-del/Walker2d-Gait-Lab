@@ -1,0 +1,7 @@
+{
+  "results/p4e07/diagnostics/s47401-cadence1-2M.json": "98391316abff2193d808c7f247f626c34d10e2452d0cbe89205146e9fd343973",
+  "results/p4e07/diagnostics/s47401-cadence1-2M.npz": "1e8566aeb81173da918831a4ca3517c5e76e4a551c650dc388d84a2175d2c753",
+  "results/p4e07/diagnostics/s47401-cadence1-2M.scores.json": "f1a6aef33f437b1fbda67b09f94c6167291f2b352f8650c08da5d19640cb4288",
+  "checkpoints/p4e07/cadence1-47401/step-2000000.zip": "1c8fc51cc8494a2c79813716c48fe47450b7e6b78a06ea4202e78967c524abc0",
+  "checkpoints/p4e07/cadence1-47401/step-2000000.pkl": "17a0e4b9855a9f81ec11c6852805064ce80aff63f7f7dcd78347d7521f197403"
+}

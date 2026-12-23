@@ -1,0 +1,1566 @@
+{
+  "Flight-C": {
+    "training": {
+      "checkpoint": {
+        "model": "abeed222540cd708aaf7870b8eb1ce6fe3e5f0be825379d01ef4b73f218b6bec",
+        "norm": "a60b3897bb7116becde69cb0c6182631105d3ae4c2a1a36dace0b5ff98ae0615",
+        "steps": 10000000,
+        "weights": "fb02fbfeced31d9ed48b275203a826e146ed06a454166f3de3354e4eb1bc3a6a"
+      },
+      "checkpoint_verified": true,
+      "cost_active_steps": 8000000,
+      "matched_through": 0,
+      "penalty_hits": 8000000,
+      "seed": 830002,
+      "stage": "Phase6-Next",
+      "steps": 10000000,
+      "track": "Flight",
+      "training_only": true,
+      "variant": "Adapt"
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "dea272380f4e9c08415508576ecc18f7469f5288497cd01edc1f46d7365a2c15",
+        "834f53ac4cdb7f177c7c39569e6025780d14aa2018e18e17be80955bcc6d5b51",
+        "34c200b803bad973d789fad1b18dfc334f79095401c07ed08053b47813544b18",
+        "60ca981b679d61080b26c32077fafa945eb165adcfb2022bfe3760381703f527",
+        "1b4d0743348d7a00776faff690598089983fa931f6c5da7efc546b37a8324223",
+        "55e43e6f3e6a80ba8eac35aecf04c4d0f941c567b1624a40d3e47bdc743a3051",
+        "ccb1ed35a7152d1f9b6252a61941db3213d6f83deb74602ef0e8f98eceb41291",
+        "ce2d73da2f6734e43827aa878eeb44bbd6f3ceafa76aa161e994cea0021e0c89",
+        "bc26f8b0c94443a7ee3bf3bf90fe5506c0f376eba11481a10545bfc85cb26e24",
+        "2603ce3cee8d7ce34cdb5d1adcd0dc3c8fe2f0f16e2104b77b8cf2ba86cc1473",
+        "71009d927a827cd4cba0323e3655774cb6a27bfc8e67e59e69afa1e582bcc1b5",
+        "624b37e99d83575910837a2ceadcba15af6e5d6dd5574cb29e71e4dbce1303c7",
+        "4e1b1091ae033fca7125fb9bf4f56253179da3f7e0d90ae22c561fe24aca25ea",
+        "d8fc72651e4ea93118cfb210b58b29e69d50e207bb08f0a856a9b7053ae42aef",
+        "7139e94356486fb00aeafaae79866dbaff9f8dd4ae9cca3a1cf67cefe7c59375",
+        "da5446120f601c037f34a84d1fa4420adf6df3ee13d13660fcb88aceee9f77fb",
+        "1f10978a0baa1a6ff734c676a10b1af3d04260566e3fcbfd75304a873be933cb",
+        "a594643e0457a577f507a479a1893c98f5843c2d52314bd628f570c23186471b",
+        "3720f38682d51741298094f1530044ae6dd989f89e95896654eccf40dc8dd064",
+        "d2a4b6fbd18e7f3021ded12c86e1252d8ed947d475c9803a155f39b82a058f26"
+      ],
+      "joint": 20,
+      "mae_m_s": 0.07078764717385015,
+      "passed": true,
+      "response_m_s": 0.21834665954122773,
+      "score_hash": "6c5bcea70d6a249dca3bfe78707347a2e4f80283ff47ed8c7d57974a6188355d",
+      "starts": [
+        66030000,
+        66030001,
+        66030002,
+        66030003,
+        66030004,
+        66030005,
+        66030006,
+        66030007,
+        66030008,
+        66030009,
+        66030010,
+        66030011,
+        66030012,
+        66030013,
+        66030014,
+        66030015,
+        66030016,
+        66030017,
+        66030018,
+        66030019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "8609b9a05850288ca5abdc19c7e7bf395fc88e6024222a15011e6d412920f25c",
+      "tracking": 20,
+      "unscored": 0,
+      "walking": 20
+    }
+  },
+  "Flight-F": {
+    "training": {
+      "checkpoint": {
+        "model": "e3c9cc365b2ce2fdc37a75aee33c74f76d590bda1b109f0c1b35ae096ba8a4af",
+        "norm": "0e280edb11d1275863a2979a6ae2852eab147d8e75da37e7c6e7ce1ba05c0532",
+        "steps": 10000000,
+        "weights": "5010693bc0c3709d0634ca7302d980acd142fe5731aa9834d4a920a63678592c"
+      },
+      "checkpoint_verified": true,
+      "cost_active_steps": 8000000,
+      "matched_through": 2000000,
+      "penalty_hits": 8000000,
+      "seed": 830002,
+      "stage": "Phase6-Next",
+      "steps": 10000000,
+      "track": "Flight",
+      "training_only": true,
+      "variant": "Adapt"
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 2,
+      "initial_hashes": [
+        "dea272380f4e9c08415508576ecc18f7469f5288497cd01edc1f46d7365a2c15",
+        "834f53ac4cdb7f177c7c39569e6025780d14aa2018e18e17be80955bcc6d5b51",
+        "34c200b803bad973d789fad1b18dfc334f79095401c07ed08053b47813544b18",
+        "60ca981b679d61080b26c32077fafa945eb165adcfb2022bfe3760381703f527",
+        "1b4d0743348d7a00776faff690598089983fa931f6c5da7efc546b37a8324223",
+        "55e43e6f3e6a80ba8eac35aecf04c4d0f941c567b1624a40d3e47bdc743a3051",
+        "ccb1ed35a7152d1f9b6252a61941db3213d6f83deb74602ef0e8f98eceb41291",
+        "ce2d73da2f6734e43827aa878eeb44bbd6f3ceafa76aa161e994cea0021e0c89",
+        "bc26f8b0c94443a7ee3bf3bf90fe5506c0f376eba11481a10545bfc85cb26e24",
+        "2603ce3cee8d7ce34cdb5d1adcd0dc3c8fe2f0f16e2104b77b8cf2ba86cc1473",
+        "71009d927a827cd4cba0323e3655774cb6a27bfc8e67e59e69afa1e582bcc1b5",
+        "624b37e99d83575910837a2ceadcba15af6e5d6dd5574cb29e71e4dbce1303c7",
+        "4e1b1091ae033fca7125fb9bf4f56253179da3f7e0d90ae22c561fe24aca25ea",
+        "d8fc72651e4ea93118cfb210b58b29e69d50e207bb08f0a856a9b7053ae42aef",
+        "7139e94356486fb00aeafaae79866dbaff9f8dd4ae9cca3a1cf67cefe7c59375",
+        "da5446120f601c037f34a84d1fa4420adf6df3ee13d13660fcb88aceee9f77fb",
+        "1f10978a0baa1a6ff734c676a10b1af3d04260566e3fcbfd75304a873be933cb",
+        "a594643e0457a577f507a479a1893c98f5843c2d52314bd628f570c23186471b",
+        "3720f38682d51741298094f1530044ae6dd989f89e95896654eccf40dc8dd064",
+        "d2a4b6fbd18e7f3021ded12c86e1252d8ed947d475c9803a155f39b82a058f26"
+      ],
+      "joint": 16,
+      "mae_m_s": 0.08446705771876613,
+      "passed": true,
+      "response_m_s": 0.18320609757869702,
+      "score_hash": "b5eca0afd9a2e175c2763797e7625de41b123cde7965137ef58b15c4e6c318e7",
+      "starts": [
+        66030000,
+        66030001,
+        66030002,
+        66030003,
+        66030004,
+        66030005,
+        66030006,
+        66030007,
+        66030008,
+        66030009,
+        66030010,
+        66030011,
+        66030012,
+        66030013,
+        66030014,
+        66030015,
+        66030016,
+        66030017,
+        66030018,
+        66030019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "726478364ab4ac02fccdbc0ebe29e272278e5c1b0cccd6e5080b64f56217a1f3",
+      "tracking": 16,
+      "unscored": 0,
+      "walking": 16
+    }
+  },
+  "Flight-H": {
+    "training": {
+      "checkpoint": {
+        "model": "79ac559cd7b3d675773dc339f6f25a86a3ccddef35c06477e0832c3491dada42",
+        "norm": "0e280edb11d1275863a2979a6ae2852eab147d8e75da37e7c6e7ce1ba05c0532",
+        "steps": 10000000,
+        "weights": "5010693bc0c3709d0634ca7302d980acd142fe5731aa9834d4a920a63678592c"
+      },
+      "checkpoint_verified": true,
+      "cost_active_steps": 8000000,
+      "matched_through": 2000000,
+      "penalty_hits": 8000000,
+      "seed": 830002,
+      "stage": "Phase6-Next",
+      "steps": 10000000,
+      "track": "Flight",
+      "training_only": true,
+      "variant": "Adapt"
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 2,
+      "initial_hashes": [
+        "dea272380f4e9c08415508576ecc18f7469f5288497cd01edc1f46d7365a2c15",
+        "834f53ac4cdb7f177c7c39569e6025780d14aa2018e18e17be80955bcc6d5b51",
+        "34c200b803bad973d789fad1b18dfc334f79095401c07ed08053b47813544b18",
+        "60ca981b679d61080b26c32077fafa945eb165adcfb2022bfe3760381703f527",
+        "1b4d0743348d7a00776faff690598089983fa931f6c5da7efc546b37a8324223",
+        "55e43e6f3e6a80ba8eac35aecf04c4d0f941c567b1624a40d3e47bdc743a3051",
+        "ccb1ed35a7152d1f9b6252a61941db3213d6f83deb74602ef0e8f98eceb41291",
+        "ce2d73da2f6734e43827aa878eeb44bbd6f3ceafa76aa161e994cea0021e0c89",
+        "bc26f8b0c94443a7ee3bf3bf90fe5506c0f376eba11481a10545bfc85cb26e24",
+        "2603ce3cee8d7ce34cdb5d1adcd0dc3c8fe2f0f16e2104b77b8cf2ba86cc1473",
+        "71009d927a827cd4cba0323e3655774cb6a27bfc8e67e59e69afa1e582bcc1b5",
+        "624b37e99d83575910837a2ceadcba15af6e5d6dd5574cb29e71e4dbce1303c7",
+        "4e1b1091ae033fca7125fb9bf4f56253179da3f7e0d90ae22c561fe24aca25ea",
+        "d8fc72651e4ea93118cfb210b58b29e69d50e207bb08f0a856a9b7053ae42aef",
+        "7139e94356486fb00aeafaae79866dbaff9f8dd4ae9cca3a1cf67cefe7c59375",
+        "da5446120f601c037f34a84d1fa4420adf6df3ee13d13660fcb88aceee9f77fb",
+        "1f10978a0baa1a6ff734c676a10b1af3d04260566e3fcbfd75304a873be933cb",
+        "a594643e0457a577f507a479a1893c98f5843c2d52314bd628f570c23186471b",
+        "3720f38682d51741298094f1530044ae6dd989f89e95896654eccf40dc8dd064",
+        "d2a4b6fbd18e7f3021ded12c86e1252d8ed947d475c9803a155f39b82a058f26"
+      ],
+      "joint": 16,
+      "mae_m_s": 0.08446705771876613,
+      "passed": true,
+      "response_m_s": 0.18320609757869702,
+      "score_hash": "b5eca0afd9a2e175c2763797e7625de41b123cde7965137ef58b15c4e6c318e7",
+      "starts": [
+        66030000,
+        66030001,
+        66030002,
+        66030003,
+        66030004,
+        66030005,
+        66030006,
+        66030007,
+        66030008,
+        66030009,
+        66030010,
+        66030011,
+        66030012,
+        66030013,
+        66030014,
+        66030015,
+        66030016,
+        66030017,
+        66030018,
+        66030019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "726478364ab4ac02fccdbc0ebe29e272278e5c1b0cccd6e5080b64f56217a1f3",
+      "tracking": 16,
+      "unscored": 0,
+      "walking": 16
+    }
+  },
+  "Flight-U": {
+    "training": {
+      "checkpoint": {
+        "model": "d64379538525b074a5bd71c6d6d538a4fb923b0f9cee5e29d2d4c1c15a2e0bab",
+        "norm": "8abff61c60a1e368f9ce5005d27a4c6798d9ae9369ee1bf647c2dfc573c7cb95",
+        "steps": 10000000,
+        "weights": "20e10488aff45c6b06564c39326542ccb95718b3b82b416d11d8e4f26e1d7e06"
+      },
+      "checkpoint_verified": true,
+      "cost_active_steps": 0,
+      "matched_through": 0,
+      "penalty_hits": 0,
+      "seed": 830002,
+      "stage": "Phase6-Next",
+      "steps": 10000000,
+      "track": "Flight",
+      "training_only": true,
+      "variant": "Original"
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "dea272380f4e9c08415508576ecc18f7469f5288497cd01edc1f46d7365a2c15",
+        "834f53ac4cdb7f177c7c39569e6025780d14aa2018e18e17be80955bcc6d5b51",
+        "34c200b803bad973d789fad1b18dfc334f79095401c07ed08053b47813544b18",
+        "60ca981b679d61080b26c32077fafa945eb165adcfb2022bfe3760381703f527",
+        "1b4d0743348d7a00776faff690598089983fa931f6c5da7efc546b37a8324223",
+        "55e43e6f3e6a80ba8eac35aecf04c4d0f941c567b1624a40d3e47bdc743a3051",
+        "ccb1ed35a7152d1f9b6252a61941db3213d6f83deb74602ef0e8f98eceb41291",
+        "ce2d73da2f6734e43827aa878eeb44bbd6f3ceafa76aa161e994cea0021e0c89",
+        "bc26f8b0c94443a7ee3bf3bf90fe5506c0f376eba11481a10545bfc85cb26e24",
+        "2603ce3cee8d7ce34cdb5d1adcd0dc3c8fe2f0f16e2104b77b8cf2ba86cc1473",
+        "71009d927a827cd4cba0323e3655774cb6a27bfc8e67e59e69afa1e582bcc1b5",
+        "624b37e99d83575910837a2ceadcba15af6e5d6dd5574cb29e71e4dbce1303c7",
+        "4e1b1091ae033fca7125fb9bf4f56253179da3f7e0d90ae22c561fe24aca25ea",
+        "d8fc72651e4ea93118cfb210b58b29e69d50e207bb08f0a856a9b7053ae42aef",
+        "7139e94356486fb00aeafaae79866dbaff9f8dd4ae9cca3a1cf67cefe7c59375",
+        "da5446120f601c037f34a84d1fa4420adf6df3ee13d13660fcb88aceee9f77fb",
+        "1f10978a0baa1a6ff734c676a10b1af3d04260566e3fcbfd75304a873be933cb",
+        "a594643e0457a577f507a479a1893c98f5843c2d52314bd628f570c23186471b",
+        "3720f38682d51741298094f1530044ae6dd989f89e95896654eccf40dc8dd064",
+        "d2a4b6fbd18e7f3021ded12c86e1252d8ed947d475c9803a155f39b82a058f26"
+      ],
+      "joint": 0,
+      "mae_m_s": 0.14334189179640586,
+      "passed": false,
+      "response_m_s": 0.0006895240116889467,
+      "score_hash": "7449a9b198c05de122dc146e3011bf67e0ecbbd0ee9b42b9da000149f64d1ff6",
+      "starts": [
+        66030000,
+        66030001,
+        66030002,
+        66030003,
+        66030004,
+        66030005,
+        66030006,
+        66030007,
+        66030008,
+        66030009,
+        66030010,
+        66030011,
+        66030012,
+        66030013,
+        66030014,
+        66030015,
+        66030016,
+        66030017,
+        66030018,
+        66030019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "97fb804e70d73866da6b1e25b106bdec08fb979726169e4c63ad8d3a540dd80c",
+      "tracking": 0,
+      "unscored": 0,
+      "walking": 20
+    }
+  },
+  "Rapid-C": {
+    "checkpoints": [
+      {
+        "model": "e1c1be2e390e97de17626640d58b9394647b5a6aba2df2f6c847c2a0bc2dd4b7",
+        "norm": "c6d250f4ae1c41335ed01c880d6b1a19f576ccf5e8e0850db9c0252d4e8dc473",
+        "steps": 0,
+        "weights": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88"
+      },
+      {
+        "model": "23c94849a42dc3b5d41928462fd22cc1f36e304c0b2e6818254ed537fb2d5777",
+        "norm": "75594cd55fc7426dd78a40de2575921b1806a1c3c410093eb5a8b6c8fa5212df",
+        "steps": 2000000,
+        "weights": "6ffee9412a591d61d72a182888df5deab7dbc5ccd7c854f403ad14a786180931"
+      },
+      {
+        "model": "890bc2f81778d683c76f0bc7a6931a683962dc261d5c6a21fb25969fa6474cbf",
+        "norm": "9e6a832da92c36c5b9c4f2f60a10cfa089cf94a28740d3e1686b2c4c976e1457",
+        "steps": 4000000,
+        "weights": "077877e6059eb3194cdda283f10cedf5e3a2ccfd90faa8d0b9806cf1f8e02e15"
+      },
+      {
+        "model": "46c10acd79a475405abb16b8abb58174b6dd2b2e0209e6c67350d02d4bdcce5d",
+        "norm": "bd1a86ee49f99e9433cb3b6611b3462581f93ae225b5dcd3d0de8c451faf3a27",
+        "steps": 6000000,
+        "weights": "905326a49073960b2c41ebc522e6abc40170f85eaa94ec376d82de69d6639f2b"
+      },
+      {
+        "model": "906744d80a383601c4f8a0514f1bb5dc4c7703927869282fc7cdd160449a750b",
+        "norm": "bdfa571b08c63ec933cbbe7c8a7fc39ecda47e83894d8cee2428dfde818aaab3",
+        "steps": 8000000,
+        "weights": "8789ed1565b35cd0a7e90861476e5abc3858096db436039381bf4f5943ecc9f3"
+      },
+      {
+        "model": "1cc3ce0cb0c73c9c806e6d5be47bb31d229aadd15bdbb59a3811ce157bbafd19",
+        "norm": "3e571d3fd55e24f62c8d69521103c05e779b851f64255a101d538107b39afa4e",
+        "steps": 10000000,
+        "weights": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af"
+      },
+      {
+        "model": "3bc81a29c905096bc112ca3b1cc8695cf2e3b5eea02a97ffa39820b384d7ff28",
+        "norm": "dd0d08c4a606f4402abf0a147010bd40526cac9cfa4df211063687fbdd1df127",
+        "steps": 12000000,
+        "weights": "c31bd8e1eda4902d65059ed7e08061366b1b2c6fb2321ffb45c34e205e3acd3e"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 4000000,
+        "command_gain": 1.0,
+        "discount_after": 10000000,
+        "discount_cap": 0.5,
+        "discount_slope": 1.35,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 1.25,
+        "fast_weight": 2.0,
+        "slow_weight": 3.0,
+        "variant": "Paired",
+        "window": 25
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 1.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 711001,
+      "restart_at": 10000000,
+      "rollout": 50,
+      "seed": 710002,
+      "steps": 12000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 937560,
+      "checkpoint_verified": true,
+      "common_rollout": "8d966a00a8b06fd26fd7c0ce8abbc381a3669c7aa7a481e96dc6d2c9dadbfe7d",
+      "discount_hits": 430313,
+      "extra_cost_steps": 8000000,
+      "first_rollout": "822b989d0f05462041e42406ca4d005a5ab2127b31e328ddcd177bffcafa6c17",
+      "initial": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88",
+      "initial_adam_hash": "9ba4425efa576800819b06ee93bbefb70417970ac3c119e24c33f62a0c86e438",
+      "initial_norm": "4c216548ab55fa7c1f4d02a85a7cbb095bc468fa1e8930dec57173138267df43",
+      "iterations": 1878,
+      "matched_start": true,
+      "penalty_hits": 3009140,
+      "restart_rollout": "085876e8febe9808398420a86d0bfd28270968edf76ea9026a7436905871992c",
+      "restart_verified": true,
+      "steps": 12000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 1,
+      "initial_hashes": [
+        "0eb5feb35ceb7dd8fc532713979cfef53eb7770979e8d6ab3ac49412b7d38d60",
+        "60469546a428d5f7179058a398806aadd339fe44262219466dfd94650dc02e53",
+        "3a3036042c701e1eea78f3516343524df21704676b0cf515403a21e38efe68f6",
+        "9939f913c96ba29f0abde0cb0b8b3171c5b0b6df0f123114188e1faa96a7bb21",
+        "fdb7596accb44965752555c6c2ca061294657ec12a963183c8a69eabca658e32",
+        "ce1751cc10e6216e68ed411dbd79e407c0617d379d083f9b54d832d783394a68",
+        "1e765baa930b255921b897a4c79bd9cd5a1c1f82f41d15c32c6667406303a882",
+        "b4d7a7d4e1ca7bf41e03911698e0039a3ca8c12f54ff82461f394cd1dacc16ef",
+        "77ece436921a84cd7354fdd937552cd0b4f6f27c178e72d30e665f0ca7330ff5",
+        "ce20935e1f5df54c0ec19ceda2139ea4624dcf165c322daee9302d3708bc2b23",
+        "bf84964849fb906c554adb33a219b70883061f682c5a338589822bb970655c04",
+        "0d83281d101ae36befd5b71dbccaf189ce62a37be9afc132cc40f3365825dc28",
+        "111bc9dc2770cbac4f4426115c91ed89acefc49e5bf9a453f58f502bdf5199ec",
+        "24273f26c90c7268f28bf9cde775ff1df421af3b6006e23ea5bf2858753a024f",
+        "fddca47e54409e94b9dcf3b388688181fce9c522a077c129ae6fbcf95c873839",
+        "79119774d591fe7d1586edcba69e5fc0617d0ffca5868883c381726affcdcafa",
+        "3501f5cb910353d71758ffc91ed20a8107f535ad3443ec25d5ca2d13ecd47ac3",
+        "aee095733b8583836c23bb9dad47fb1b0e71805b533913cf7280a65ae303e483",
+        "ac2aa236a1f62af089592ff4a33f0fc706cd3183155de4f1c3ea7a618657ac2f",
+        "a44bafce88f678083593a130ca82f23cce979db46aed20563fa5ccfea8352554"
+      ],
+      "joint": 19,
+      "mae_m_s": 0.09862224813169145,
+      "passed": true,
+      "response_m_s": 0.20202970475983195,
+      "score_hash": "9e937a0d64fb8ae3cd16e6e452c78deaed9f82702b2dd2f564cf1dc5a7ffb816",
+      "starts": [
+        68010000,
+        68010001,
+        68010002,
+        68010003,
+        68010004,
+        68010005,
+        68010006,
+        68010007,
+        68010008,
+        68010009,
+        68010010,
+        68010011,
+        68010012,
+        68010013,
+        68010014,
+        68010015,
+        68010016,
+        68010017,
+        68010018,
+        68010019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "22ec6937175cf540f1d59467c636e19edc2cd732c911fef935cb0e95e8f67e99",
+      "tracking": 19,
+      "unscored": 0,
+      "walking": 19
+    }
+  },
+  "Rapid-F": {
+    "checkpoints": [
+      {
+        "model": "e505cf896801d141ad687ced5acfef0ffb24a714337b5054f36ad71183f3540e",
+        "norm": "c6d250f4ae1c41335ed01c880d6b1a19f576ccf5e8e0850db9c0252d4e8dc473",
+        "steps": 0,
+        "weights": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88"
+      },
+      {
+        "model": "769e8e9771d8d738db7f2fcc39cc20e88af9dbafdd90744834eb6b17a4804122",
+        "norm": "75594cd55fc7426dd78a40de2575921b1806a1c3c410093eb5a8b6c8fa5212df",
+        "steps": 2000000,
+        "weights": "6ffee9412a591d61d72a182888df5deab7dbc5ccd7c854f403ad14a786180931"
+      },
+      {
+        "model": "ad2ffeb19a4e10e071228b7f6c25b3a2a3f3c3999f7f9dc6b473d68f4acf0396",
+        "norm": "9e6a832da92c36c5b9c4f2f60a10cfa089cf94a28740d3e1686b2c4c976e1457",
+        "steps": 4000000,
+        "weights": "077877e6059eb3194cdda283f10cedf5e3a2ccfd90faa8d0b9806cf1f8e02e15"
+      },
+      {
+        "model": "b90185b37e76e608461ccb5b7c402319f363be2b705e15931a57ce1b7d50cad6",
+        "norm": "bd1a86ee49f99e9433cb3b6611b3462581f93ae225b5dcd3d0de8c451faf3a27",
+        "steps": 6000000,
+        "weights": "905326a49073960b2c41ebc522e6abc40170f85eaa94ec376d82de69d6639f2b"
+      },
+      {
+        "model": "60a1dc990afa8adb93d3fc2245ba44211f88a6ce02f604479bc4906ebe98e88f",
+        "norm": "bdfa571b08c63ec933cbbe7c8a7fc39ecda47e83894d8cee2428dfde818aaab3",
+        "steps": 8000000,
+        "weights": "8789ed1565b35cd0a7e90861476e5abc3858096db436039381bf4f5943ecc9f3"
+      },
+      {
+        "model": "fcb9c92de38a15b63de04cd4998e00519a43f99cddf02b592168b6e0f5569b04",
+        "norm": "3e571d3fd55e24f62c8d69521103c05e779b851f64255a101d538107b39afa4e",
+        "steps": 10000000,
+        "weights": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af"
+      },
+      {
+        "model": "8aa7ac67f9cb1aa8b954ae3e734c5af7c755a9b2561e6b4bef03632c74b5c437",
+        "norm": "dd0d08c4a606f4402abf0a147010bd40526cac9cfa4df211063687fbdd1df127",
+        "steps": 12000000,
+        "weights": "c31bd8e1eda4902d65059ed7e08061366b1b2c6fb2321ffb45c34e205e3acd3e"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 4000000,
+        "command_gain": 1.0,
+        "discount_after": 10000000,
+        "discount_cap": 0.5,
+        "discount_slope": 1.35,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 1.25,
+        "fast_weight": 2.0,
+        "slow_weight": 3.0,
+        "variant": "Paired",
+        "window": 25
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 1.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 711001,
+      "restart_at": 10000000,
+      "rollout": 50,
+      "seed": 710002,
+      "steps": 12000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 937560,
+      "checkpoint_verified": true,
+      "common_rollout": "8d966a00a8b06fd26fd7c0ce8abbc381a3669c7aa7a481e96dc6d2c9dadbfe7d",
+      "discount_hits": 430313,
+      "extra_cost_steps": 8000000,
+      "first_rollout": "822b989d0f05462041e42406ca4d005a5ab2127b31e328ddcd177bffcafa6c17",
+      "initial": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88",
+      "initial_adam_hash": "9ba4425efa576800819b06ee93bbefb70417970ac3c119e24c33f62a0c86e438",
+      "initial_norm": "4c216548ab55fa7c1f4d02a85a7cbb095bc468fa1e8930dec57173138267df43",
+      "iterations": 1878,
+      "matched_start": true,
+      "penalty_hits": 3009140,
+      "restart_rollout": "085876e8febe9808398420a86d0bfd28270968edf76ea9026a7436905871992c",
+      "restart_verified": true,
+      "steps": 12000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 1,
+      "initial_hashes": [
+        "0eb5feb35ceb7dd8fc532713979cfef53eb7770979e8d6ab3ac49412b7d38d60",
+        "60469546a428d5f7179058a398806aadd339fe44262219466dfd94650dc02e53",
+        "3a3036042c701e1eea78f3516343524df21704676b0cf515403a21e38efe68f6",
+        "9939f913c96ba29f0abde0cb0b8b3171c5b0b6df0f123114188e1faa96a7bb21",
+        "fdb7596accb44965752555c6c2ca061294657ec12a963183c8a69eabca658e32",
+        "ce1751cc10e6216e68ed411dbd79e407c0617d379d083f9b54d832d783394a68",
+        "1e765baa930b255921b897a4c79bd9cd5a1c1f82f41d15c32c6667406303a882",
+        "b4d7a7d4e1ca7bf41e03911698e0039a3ca8c12f54ff82461f394cd1dacc16ef",
+        "77ece436921a84cd7354fdd937552cd0b4f6f27c178e72d30e665f0ca7330ff5",
+        "ce20935e1f5df54c0ec19ceda2139ea4624dcf165c322daee9302d3708bc2b23",
+        "bf84964849fb906c554adb33a219b70883061f682c5a338589822bb970655c04",
+        "0d83281d101ae36befd5b71dbccaf189ce62a37be9afc132cc40f3365825dc28",
+        "111bc9dc2770cbac4f4426115c91ed89acefc49e5bf9a453f58f502bdf5199ec",
+        "24273f26c90c7268f28bf9cde775ff1df421af3b6006e23ea5bf2858753a024f",
+        "fddca47e54409e94b9dcf3b388688181fce9c522a077c129ae6fbcf95c873839",
+        "79119774d591fe7d1586edcba69e5fc0617d0ffca5868883c381726affcdcafa",
+        "3501f5cb910353d71758ffc91ed20a8107f535ad3443ec25d5ca2d13ecd47ac3",
+        "aee095733b8583836c23bb9dad47fb1b0e71805b533913cf7280a65ae303e483",
+        "ac2aa236a1f62af089592ff4a33f0fc706cd3183155de4f1c3ea7a618657ac2f",
+        "a44bafce88f678083593a130ca82f23cce979db46aed20563fa5ccfea8352554"
+      ],
+      "joint": 19,
+      "mae_m_s": 0.09862224813169145,
+      "passed": true,
+      "response_m_s": 0.20202970475983195,
+      "score_hash": "9e937a0d64fb8ae3cd16e6e452c78deaed9f82702b2dd2f564cf1dc5a7ffb816",
+      "starts": [
+        68010000,
+        68010001,
+        68010002,
+        68010003,
+        68010004,
+        68010005,
+        68010006,
+        68010007,
+        68010008,
+        68010009,
+        68010010,
+        68010011,
+        68010012,
+        68010013,
+        68010014,
+        68010015,
+        68010016,
+        68010017,
+        68010018,
+        68010019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "22ec6937175cf540f1d59467c636e19edc2cd732c911fef935cb0e95e8f67e99",
+      "tracking": 19,
+      "unscored": 0,
+      "walking": 19
+    }
+  },
+  "Rapid-H": {
+    "checkpoints": [
+      {
+        "model": "b354aa49fb9831998c1ac3e32267cd87f2462c671073cc29dba5373e5ddbb5d3",
+        "norm": "c6d250f4ae1c41335ed01c880d6b1a19f576ccf5e8e0850db9c0252d4e8dc473",
+        "steps": 0,
+        "weights": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88"
+      },
+      {
+        "model": "a197476e298a23d8cd43093d2ce3c5fc59b31a296eea6c8efc9da56e515765f4",
+        "norm": "75594cd55fc7426dd78a40de2575921b1806a1c3c410093eb5a8b6c8fa5212df",
+        "steps": 2000000,
+        "weights": "6ffee9412a591d61d72a182888df5deab7dbc5ccd7c854f403ad14a786180931"
+      },
+      {
+        "model": "05cf7e3e6a71c6b6826b450e830989d38077925039e33c65816d8c099fd39f7c",
+        "norm": "9e6a832da92c36c5b9c4f2f60a10cfa089cf94a28740d3e1686b2c4c976e1457",
+        "steps": 4000000,
+        "weights": "077877e6059eb3194cdda283f10cedf5e3a2ccfd90faa8d0b9806cf1f8e02e15"
+      },
+      {
+        "model": "320eb5c727b11de72ed6c2c1dde203589a499b9959329c8314711aad5a420ac8",
+        "norm": "bd1a86ee49f99e9433cb3b6611b3462581f93ae225b5dcd3d0de8c451faf3a27",
+        "steps": 6000000,
+        "weights": "905326a49073960b2c41ebc522e6abc40170f85eaa94ec376d82de69d6639f2b"
+      },
+      {
+        "model": "6eb711e98edc030b7e24801af6037d45fbb92b7e02715b95c0fc7a3a6df78bdf",
+        "norm": "bdfa571b08c63ec933cbbe7c8a7fc39ecda47e83894d8cee2428dfde818aaab3",
+        "steps": 8000000,
+        "weights": "8789ed1565b35cd0a7e90861476e5abc3858096db436039381bf4f5943ecc9f3"
+      },
+      {
+        "model": "758e4a9eaac460a660ecdf493f84a2a0d3eb1893aee884551b433fbb7b9596cd",
+        "norm": "3e571d3fd55e24f62c8d69521103c05e779b851f64255a101d538107b39afa4e",
+        "steps": 10000000,
+        "weights": "994e5cf45ba77d4bc25849a40d870d84f4c586ad120de1c7b9d94b44f16778af"
+      },
+      {
+        "model": "aebde5d46bc73f6a404f08617a09045df050794a4656c261fb0a27e3ee960cc1",
+        "norm": "dd0d08c4a606f4402abf0a147010bd40526cac9cfa4df211063687fbdd1df127",
+        "steps": 12000000,
+        "weights": "c31bd8e1eda4902d65059ed7e08061366b1b2c6fb2321ffb45c34e205e3acd3e"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 4000000,
+        "command_gain": 1.0,
+        "discount_after": 10000000,
+        "discount_cap": 0.5,
+        "discount_slope": 1.35,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 1.25,
+        "fast_weight": 2.0,
+        "slow_weight": 3.0,
+        "variant": "Paired",
+        "window": 25
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 1.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 711001,
+      "restart_at": 10000000,
+      "rollout": 50,
+      "seed": 710002,
+      "steps": 12000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 937560,
+      "checkpoint_verified": true,
+      "common_rollout": "8d966a00a8b06fd26fd7c0ce8abbc381a3669c7aa7a481e96dc6d2c9dadbfe7d",
+      "discount_hits": 430313,
+      "extra_cost_steps": 8000000,
+      "first_rollout": "822b989d0f05462041e42406ca4d005a5ab2127b31e328ddcd177bffcafa6c17",
+      "initial": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88",
+      "initial_adam_hash": "9ba4425efa576800819b06ee93bbefb70417970ac3c119e24c33f62a0c86e438",
+      "initial_norm": "4c216548ab55fa7c1f4d02a85a7cbb095bc468fa1e8930dec57173138267df43",
+      "iterations": 1878,
+      "matched_start": true,
+      "penalty_hits": 3009140,
+      "restart_rollout": "085876e8febe9808398420a86d0bfd28270968edf76ea9026a7436905871992c",
+      "restart_verified": true,
+      "steps": 12000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 1,
+      "initial_hashes": [
+        "0eb5feb35ceb7dd8fc532713979cfef53eb7770979e8d6ab3ac49412b7d38d60",
+        "60469546a428d5f7179058a398806aadd339fe44262219466dfd94650dc02e53",
+        "3a3036042c701e1eea78f3516343524df21704676b0cf515403a21e38efe68f6",
+        "9939f913c96ba29f0abde0cb0b8b3171c5b0b6df0f123114188e1faa96a7bb21",
+        "fdb7596accb44965752555c6c2ca061294657ec12a963183c8a69eabca658e32",
+        "ce1751cc10e6216e68ed411dbd79e407c0617d379d083f9b54d832d783394a68",
+        "1e765baa930b255921b897a4c79bd9cd5a1c1f82f41d15c32c6667406303a882",
+        "b4d7a7d4e1ca7bf41e03911698e0039a3ca8c12f54ff82461f394cd1dacc16ef",
+        "77ece436921a84cd7354fdd937552cd0b4f6f27c178e72d30e665f0ca7330ff5",
+        "ce20935e1f5df54c0ec19ceda2139ea4624dcf165c322daee9302d3708bc2b23",
+        "bf84964849fb906c554adb33a219b70883061f682c5a338589822bb970655c04",
+        "0d83281d101ae36befd5b71dbccaf189ce62a37be9afc132cc40f3365825dc28",
+        "111bc9dc2770cbac4f4426115c91ed89acefc49e5bf9a453f58f502bdf5199ec",
+        "24273f26c90c7268f28bf9cde775ff1df421af3b6006e23ea5bf2858753a024f",
+        "fddca47e54409e94b9dcf3b388688181fce9c522a077c129ae6fbcf95c873839",
+        "79119774d591fe7d1586edcba69e5fc0617d0ffca5868883c381726affcdcafa",
+        "3501f5cb910353d71758ffc91ed20a8107f535ad3443ec25d5ca2d13ecd47ac3",
+        "aee095733b8583836c23bb9dad47fb1b0e71805b533913cf7280a65ae303e483",
+        "ac2aa236a1f62af089592ff4a33f0fc706cd3183155de4f1c3ea7a618657ac2f",
+        "a44bafce88f678083593a130ca82f23cce979db46aed20563fa5ccfea8352554"
+      ],
+      "joint": 19,
+      "mae_m_s": 0.09862224813169145,
+      "passed": true,
+      "response_m_s": 0.20202970475983195,
+      "score_hash": "9e937a0d64fb8ae3cd16e6e452c78deaed9f82702b2dd2f564cf1dc5a7ffb816",
+      "starts": [
+        68010000,
+        68010001,
+        68010002,
+        68010003,
+        68010004,
+        68010005,
+        68010006,
+        68010007,
+        68010008,
+        68010009,
+        68010010,
+        68010011,
+        68010012,
+        68010013,
+        68010014,
+        68010015,
+        68010016,
+        68010017,
+        68010018,
+        68010019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "22ec6937175cf540f1d59467c636e19edc2cd732c911fef935cb0e95e8f67e99",
+      "tracking": 19,
+      "unscored": 0,
+      "walking": 19
+    }
+  },
+  "Rapid-U": {
+    "checkpoints": [
+      {
+        "model": "f1b3d1f0644ad285c1216339629c4e4aea1005d873a796e89b80cc34baafa767",
+        "norm": "c6d250f4ae1c41335ed01c880d6b1a19f576ccf5e8e0850db9c0252d4e8dc473",
+        "steps": 0,
+        "weights": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88"
+      },
+      {
+        "model": "7c8e318fba6909411bb7abd780c347371d7981cfcd48fd3e50aaee0f7469d70d",
+        "norm": "3f947448c695bd52ce12c81f95b8ae8acf2bab339b3e27943902d37c84cf7a9c",
+        "steps": 2000000,
+        "weights": "fae124fb1035ccd8eb72962fb55171c267a7faec21cb889609ec81d9c0640e53"
+      },
+      {
+        "model": "429e1520fad3cf545fade71b49739d7d65567f91e8cd4f4c3bd4b6150183aabe",
+        "norm": "6ddca0374fcdcc858915c7542e153c77769db9218ee0d16b11264735138b626e",
+        "steps": 4000000,
+        "weights": "72d16d0de24d5c7a5d0d93d48664944b8c87c724999401d54ae9d6bff263285e"
+      },
+      {
+        "model": "e7f6b86b28bde7248c4b87fefe52f8fbb41ac877fff60071a0102c9cfa815b5a",
+        "norm": "17324459360d388e598a3431f53bd562ad0ec194ba142b7d1261c20d7ff507a6",
+        "steps": 6000000,
+        "weights": "53416a0bf6544441c23de88b472a7b86efb9db0ac7fcc124c4ba33af5427b315"
+      },
+      {
+        "model": "b0905d7c735227bee430b7b75ef1574021a04984e76a37aaeb76eb3a74a1916d",
+        "norm": "b46d04553de073e14e2796ad19b435a84b146e3aa97b0ed43ca766d52438334b",
+        "steps": 8000000,
+        "weights": "90cd7ea602d62b9a5d7b65104867acbd164f69a11e7415827ebc58a38a397cdd"
+      },
+      {
+        "model": "2789cc6c7c5a1b0e5e8001bd79e67b09859264526312c6776e6f799e0facb53d",
+        "norm": "c2ddfa375b553c67bcd342e76c1ef936fca07b7733754c01cfa689b1b315a12a",
+        "steps": 10000000,
+        "weights": "8f4243d23f8ffcb5c2dc65c1464b45fec1dfcff9ba584c34b05e61709999691b"
+      },
+      {
+        "model": "60f5cb82c40074d6e10c78611934165dbb46e9e409ce3789f75cc6693e68a9f7",
+        "norm": "53005197769ca38c719947bd93a5d17f474a03a99851271801a07bee8c4fd3b9",
+        "steps": 12000000,
+        "weights": "16ea4331e1e1cd7d3f612786b154ed704e4c4ea3d89f8d3f00250de46dd507bd"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 4000000,
+        "command_gain": 1.0,
+        "discount_after": 10000000,
+        "discount_cap": 0.5,
+        "discount_slope": 1.35,
+        "dynamic_gait": false,
+        "enabled": false,
+        "eval_command_gain": 1.25,
+        "fast_weight": 2.0,
+        "slow_weight": 3.0,
+        "variant": "Paired",
+        "window": 25
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 0.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 711001,
+      "restart_at": 10000000,
+      "rollout": 50,
+      "seed": 710002,
+      "steps": 12000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 937560,
+      "checkpoint_verified": true,
+      "common_rollout": "8d966a00a8b06fd26fd7c0ce8abbc381a3669c7aa7a481e96dc6d2c9dadbfe7d",
+      "discount_hits": 0,
+      "extra_cost_steps": 0,
+      "first_rollout": "822b989d0f05462041e42406ca4d005a5ab2127b31e328ddcd177bffcafa6c17",
+      "initial": "cc039ee29e4d716b281baf94ed05e3778ff8e8cd2886688836b092a25b1a4c88",
+      "initial_adam_hash": "9ba4425efa576800819b06ee93bbefb70417970ac3c119e24c33f62a0c86e438",
+      "initial_norm": "4c216548ab55fa7c1f4d02a85a7cbb095bc468fa1e8930dec57173138267df43",
+      "iterations": 1878,
+      "matched_start": true,
+      "penalty_hits": 0,
+      "restart_rollout": "197700d7da029781627da2c83d59a554baa702d0ae38d7335e5a7c49a32fa3f1",
+      "restart_verified": true,
+      "steps": 12000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "0eb5feb35ceb7dd8fc532713979cfef53eb7770979e8d6ab3ac49412b7d38d60",
+        "60469546a428d5f7179058a398806aadd339fe44262219466dfd94650dc02e53",
+        "3a3036042c701e1eea78f3516343524df21704676b0cf515403a21e38efe68f6",
+        "9939f913c96ba29f0abde0cb0b8b3171c5b0b6df0f123114188e1faa96a7bb21",
+        "fdb7596accb44965752555c6c2ca061294657ec12a963183c8a69eabca658e32",
+        "ce1751cc10e6216e68ed411dbd79e407c0617d379d083f9b54d832d783394a68",
+        "1e765baa930b255921b897a4c79bd9cd5a1c1f82f41d15c32c6667406303a882",
+        "b4d7a7d4e1ca7bf41e03911698e0039a3ca8c12f54ff82461f394cd1dacc16ef",
+        "77ece436921a84cd7354fdd937552cd0b4f6f27c178e72d30e665f0ca7330ff5",
+        "ce20935e1f5df54c0ec19ceda2139ea4624dcf165c322daee9302d3708bc2b23",
+        "bf84964849fb906c554adb33a219b70883061f682c5a338589822bb970655c04",
+        "0d83281d101ae36befd5b71dbccaf189ce62a37be9afc132cc40f3365825dc28",
+        "111bc9dc2770cbac4f4426115c91ed89acefc49e5bf9a453f58f502bdf5199ec",
+        "24273f26c90c7268f28bf9cde775ff1df421af3b6006e23ea5bf2858753a024f",
+        "fddca47e54409e94b9dcf3b388688181fce9c522a077c129ae6fbcf95c873839",
+        "79119774d591fe7d1586edcba69e5fc0617d0ffca5868883c381726affcdcafa",
+        "3501f5cb910353d71758ffc91ed20a8107f535ad3443ec25d5ca2d13ecd47ac3",
+        "aee095733b8583836c23bb9dad47fb1b0e71805b533913cf7280a65ae303e483",
+        "ac2aa236a1f62af089592ff4a33f0fc706cd3183155de4f1c3ea7a618657ac2f",
+        "a44bafce88f678083593a130ca82f23cce979db46aed20563fa5ccfea8352554"
+      ],
+      "joint": 0,
+      "mae_m_s": 0.17797545830647085,
+      "passed": false,
+      "response_m_s": 0.013593962865634046,
+      "score_hash": "fa4abe130d812c1093f2160048501dc5cf4ea3caca3c1447654e857e80cc8060",
+      "starts": [
+        68010000,
+        68010001,
+        68010002,
+        68010003,
+        68010004,
+        68010005,
+        68010006,
+        68010007,
+        68010008,
+        68010009,
+        68010010,
+        68010011,
+        68010012,
+        68010013,
+        68010014,
+        68010015,
+        68010016,
+        68010017,
+        68010018,
+        68010019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "0b4414c61882613e39e64443e1884173fa2ddcafbd2469961c29d87bf5f1f9e4",
+      "tracking": 0,
+      "unscored": 0,
+      "walking": 20
+    }
+  },
+  "Toe-C": {
+    "checkpoints": [
+      {
+        "model": "9dbd3bb1d3f3055815fc0df0fadbd06f24c0f040c3c12c5178a67372ae61c73d",
+        "norm": "a5808be654a130118d1fe9d7088a9ce151168f5a20534c3aa2232bf9f6e40eea",
+        "steps": 0,
+        "weights": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002"
+      },
+      {
+        "model": "92cf99b61ffc28a832b544d83e0449b48ad327915378d93e01a1f0d9ad26095d",
+        "norm": "7baf8e1eb2a52ae5878ef550915064da3949b6badc63cc323d51986d2592ec6f",
+        "steps": 2000000,
+        "weights": "f583f9f170953907509d44645dc63ebfd5668af0e62d6cb1ce5781ce4342d671"
+      },
+      {
+        "model": "357582b8b9a3916668780432c496608dea6982fe09c548a367c70ec7cb7afa95",
+        "norm": "11a9cfd5d7077b74df86e299b89681b555b42a36bb22c8e2241f317bda04b62d",
+        "steps": 4000000,
+        "weights": "cdfffe30f55b9cc79134fd25d1a5acaf854ee8fd8795f6fc28f100993933342e"
+      },
+      {
+        "model": "15dd79d944106cc9b7ef9004eccab1e3efbb286946f68e932e5e23c8f0b70012",
+        "norm": "aa3fe9e25e82aab6841ac7639cb4368fc87c7322e4c5c241757799b66584730a",
+        "steps": 6000000,
+        "weights": "dcff432f454d0a20dd20682d957ebff7c7725ae22790e3d878b5dbbe97dcfc39"
+      },
+      {
+        "model": "88e871214d1a978b903484130667fa62b57d3cfb44c3dd718a8e215a2265e70d",
+        "norm": "8ceccefa870aa8f1c2f76ceaf419b1162a8acb5bac0e7e17d76511f0b8b202ec",
+        "steps": 8000000,
+        "weights": "aeae901799d639ece92d895fef71836299e22f223cd199c75469ddbdacc9d2ed"
+      },
+      {
+        "model": "5a00c09d6f0407c36e4160bd41c4672c53415652efcf37f385d7feb98bdd5703",
+        "norm": "d14e0336224c69125bcee80f2f1a1c23ae7af04c4ae67a021a3b14d9c1f5ccc2",
+        "steps": 10000000,
+        "weights": "0870dd573e09c80c04764a3ee4a31ac0314508975e14d8c216d3afff3af72655"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 2000000,
+        "command_gain": 1.0,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 2.0,
+        "extra_fast": 0.5,
+        "extra_tracking": 0.5,
+        "skip_steps": 250,
+        "variant": "Paired"
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 0.8
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 840001,
+      "restart_at": null,
+      "rollout": 50,
+      "seed": 840001,
+      "steps": 10000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 703170,
+      "checkpoint_verified": true,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "discount_hits": 0,
+      "extra_cost_steps": 5980429,
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "initial_adam_hash": "31cdc6e6cc5d5d26c59a1cc67670d8bcfbf2672a4204cdc453aae446a6095994",
+      "initial_norm": "44ed060898fe15181de4c395eb84a58b806286f79f5039faff33dad75be8db71",
+      "iterations": 1565,
+      "matched_start": true,
+      "penalty_hits": 5980429,
+      "steps": 10000000
+    },
+    "verified": {
+      "decision": "unassessable",
+      "falls": 2,
+      "initial_hashes": [
+        "f4bef8d155971cc4af291d98cffdf8227d74e3483975ca9c254de0d3263f3a7c",
+        "94448874fed87fba664acecf69f49026e415030348d988ca6e5e19ab978402b0",
+        "40535564820df92820765b21c6516c14c7e3fce8b672d2d814774ae0f6e46c7f",
+        "406d40db58ec9e736e3e5e8a44afc92dbca4a3a84b853777cfb4d5b12f67b9e0",
+        "4dc063d19e578fdb5837999786dfd03afb912e2ce393c5a3b362bb61fffb6e37",
+        "0ebea0fc126d5b30e519bfb0a1d64fdebe4313f269d080635c5f846fb296430d",
+        "18c63198b199d67d2ed071a1a6d8ebae068db71c3971f7c3099974c05d9154b6",
+        "ef1c8b9aca529676e382a95a1dcbe1db173bd24d1d745a176fa2c445b720ee03",
+        "c75f0a2b789a5e2b210d1b90e4afcbccf3414fec77e648bf2d472dea345a6e9b",
+        "f3dd93570a52e20a48f8ca70a33754008964c75c3a8b983d62f51babac3f6001",
+        "4038f724ed7042e0f2d6bc981e5d64bcc577aacb55aa31b92e70ea3d2cc53f7a",
+        "9838ef5d59683b705a8be80413568d34f0496d2e911added47ee3ce6cdbc4edf",
+        "d4f22fd88deb53582e7fd55fa66c62bc2e34936e7fe550c17adb4f5979ea86cd",
+        "29cc290467188539eeb598da2c92deb6caa44c32339e285c0bc52373e16d82a3",
+        "d0aaaf4dc46fa42cd98ad800579941fe9cb144c3c6064bb577834bb6bf48c476",
+        "ef895af8f80659364ccd1d7b61b388d61d5d7fd8bd74ed9fdb552082d39fd337",
+        "508510132306d522931e127f24d8a9542d25958b9cad82ba4128c6e584e4a4bd",
+        "6b4cda5cf488c2f140d85ce78af3538f7cf133319e92f24eee2f93ced6c7bc85",
+        "f841c1f8ebd6b169b458893c93a27d6ce53353f729b9734dc92aafbd9f9d3925",
+        "9a078c3b7c3c8e07f84bb9f4fd40779e0ecb06945b2c5b76a342a22e23cb24d9"
+      ],
+      "joint": 13,
+      "mae_m_s": 0.0477631265885099,
+      "passed": false,
+      "response_m_s": 0.4042705247923494,
+      "score_hash": "ac8ebf08f8dfbbb1ea8106131717e3e4f94e17676dc9c4e726f32d8c7ddb1081",
+      "starts": [
+        68020000,
+        68020001,
+        68020002,
+        68020003,
+        68020004,
+        68020005,
+        68020006,
+        68020007,
+        68020008,
+        68020009,
+        68020010,
+        68020011,
+        68020012,
+        68020013,
+        68020014,
+        68020015,
+        68020016,
+        68020017,
+        68020018,
+        68020019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "3b639ba9a71b3fc3ba3f34c863bda7e9442ac92f920307c8317c41d6948996cf",
+      "tracking": 13,
+      "unscored": 0,
+      "walking": 13
+    }
+  },
+  "Toe-F": {
+    "checkpoints": [
+      {
+        "model": "566740c15994b08ff972c3720cc286b32f7117ff434138b7f76db9806fd8f7f8",
+        "norm": "a5808be654a130118d1fe9d7088a9ce151168f5a20534c3aa2232bf9f6e40eea",
+        "steps": 0,
+        "weights": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002"
+      },
+      {
+        "model": "9116bdf9f8cce79830936509988d947fcdb74c5b8e3d85fd1ce93ba5ddb9c031",
+        "norm": "9dd1b09bb526799213abfce523bd5ff44127a584a0cb1b160bfdbec435f511d9",
+        "steps": 2000000,
+        "weights": "8d6159d50545d6a1b5dea19438d0d65b63399a09027111b99e256f0db3619eb7"
+      },
+      {
+        "model": "1a1aa5f3f15bfae234cbf9c0594271b928810a6147ebbfcdff41cc21fc795580",
+        "norm": "60dbc334663207c33a2664b25b20ba6aea2fc2d40bcbcb195f7e26da28b9eeaa",
+        "steps": 4000000,
+        "weights": "b4e1ad4a063fd36774c12a7617cb2e4699aea5f80a5fa83c025ff1b78e9db459"
+      },
+      {
+        "model": "c05177f25b7c00226f70821fc59fd6932b6b2018964dbf40e791a482d06fbe73",
+        "norm": "a760f149ff598fc03be426f71bfdf0596ab976d170cd836781dc54647bba4c20",
+        "steps": 6000000,
+        "weights": "ddf046af3eba57d7ca073f9a3835c4ec9c130aa4e18a2db2607571567bb70f71"
+      },
+      {
+        "model": "7676e0bc5e13771f829b14b1f333638b712a9321220262e85f70990a44ee795b",
+        "norm": "28278d871c34b8cdc97f63924e2c7ec2ffcb7a0399e2821179a59c3dd2107a7a",
+        "steps": 8000000,
+        "weights": "3400b7782fdb65d8bcefeda87d0f247f511e521639938fc07941a19623517ce9"
+      },
+      {
+        "model": "4e073aad51d0d1d03810859c970df58a2f9dbe94a665ffff2d2e5754c5c980ee",
+        "norm": "b047d8c4ea50b8356ea5709bba9f93c3335d3cc1259827e351b07bf2e107ee9d",
+        "steps": 10000000,
+        "weights": "8e3ac7edcc53890b78c7e3cffe612c60c0590f8f95d3101164fe6d3898586f5d"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 2000000,
+        "command_gain": 1.0,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 2.0,
+        "extra_fast": 0.5,
+        "extra_tracking": 0.5,
+        "skip_steps": 250,
+        "variant": "Paired"
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 1.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 840001,
+      "restart_at": null,
+      "rollout": 50,
+      "seed": 840001,
+      "steps": 10000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 703170,
+      "checkpoint_verified": true,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "discount_hits": 0,
+      "extra_cost_steps": 5992862,
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "initial_adam_hash": "31cdc6e6cc5d5d26c59a1cc67670d8bcfbf2672a4204cdc453aae446a6095994",
+      "initial_norm": "44ed060898fe15181de4c395eb84a58b806286f79f5039faff33dad75be8db71",
+      "iterations": 1565,
+      "matched_start": true,
+      "penalty_hits": 5992862,
+      "steps": 10000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "f4bef8d155971cc4af291d98cffdf8227d74e3483975ca9c254de0d3263f3a7c",
+        "94448874fed87fba664acecf69f49026e415030348d988ca6e5e19ab978402b0",
+        "40535564820df92820765b21c6516c14c7e3fce8b672d2d814774ae0f6e46c7f",
+        "406d40db58ec9e736e3e5e8a44afc92dbca4a3a84b853777cfb4d5b12f67b9e0",
+        "4dc063d19e578fdb5837999786dfd03afb912e2ce393c5a3b362bb61fffb6e37",
+        "0ebea0fc126d5b30e519bfb0a1d64fdebe4313f269d080635c5f846fb296430d",
+        "18c63198b199d67d2ed071a1a6d8ebae068db71c3971f7c3099974c05d9154b6",
+        "ef1c8b9aca529676e382a95a1dcbe1db173bd24d1d745a176fa2c445b720ee03",
+        "c75f0a2b789a5e2b210d1b90e4afcbccf3414fec77e648bf2d472dea345a6e9b",
+        "f3dd93570a52e20a48f8ca70a33754008964c75c3a8b983d62f51babac3f6001",
+        "4038f724ed7042e0f2d6bc981e5d64bcc577aacb55aa31b92e70ea3d2cc53f7a",
+        "9838ef5d59683b705a8be80413568d34f0496d2e911added47ee3ce6cdbc4edf",
+        "d4f22fd88deb53582e7fd55fa66c62bc2e34936e7fe550c17adb4f5979ea86cd",
+        "29cc290467188539eeb598da2c92deb6caa44c32339e285c0bc52373e16d82a3",
+        "d0aaaf4dc46fa42cd98ad800579941fe9cb144c3c6064bb577834bb6bf48c476",
+        "ef895af8f80659364ccd1d7b61b388d61d5d7fd8bd74ed9fdb552082d39fd337",
+        "508510132306d522931e127f24d8a9542d25958b9cad82ba4128c6e584e4a4bd",
+        "6b4cda5cf488c2f140d85ce78af3538f7cf133319e92f24eee2f93ced6c7bc85",
+        "f841c1f8ebd6b169b458893c93a27d6ce53353f729b9734dc92aafbd9f9d3925",
+        "9a078c3b7c3c8e07f84bb9f4fd40779e0ecb06945b2c5b76a342a22e23cb24d9"
+      ],
+      "joint": 16,
+      "mae_m_s": 0.04366311146473769,
+      "passed": true,
+      "response_m_s": 0.33173850673544053,
+      "score_hash": "4f4e91d9cf0a88e6fc78a2e27f6a87ffdd8c18979970d155bd094421dcf5cf36",
+      "starts": [
+        68020000,
+        68020001,
+        68020002,
+        68020003,
+        68020004,
+        68020005,
+        68020006,
+        68020007,
+        68020008,
+        68020009,
+        68020010,
+        68020011,
+        68020012,
+        68020013,
+        68020014,
+        68020015,
+        68020016,
+        68020017,
+        68020018,
+        68020019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "56cbd708124744f296969d9be9110b89a26c2115f3e6b3ecdea564777fcaf694",
+      "tracking": 16,
+      "unscored": 0,
+      "walking": 16
+    }
+  },
+  "Toe-H": {
+    "checkpoints": [
+      {
+        "model": "53576f1590857f9e187dc0a32e685e3187dbb66cf16b4b03fc75fa092377ecc2",
+        "norm": "a5808be654a130118d1fe9d7088a9ce151168f5a20534c3aa2232bf9f6e40eea",
+        "steps": 0,
+        "weights": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002"
+      },
+      {
+        "model": "78f146d05a56bb3fcffb58b66e9f0e8fd1d2167c05249a4d66db145d45d209e0",
+        "norm": "9dd1b09bb526799213abfce523bd5ff44127a584a0cb1b160bfdbec435f511d9",
+        "steps": 2000000,
+        "weights": "8d6159d50545d6a1b5dea19438d0d65b63399a09027111b99e256f0db3619eb7"
+      },
+      {
+        "model": "76a5f2826ee19280209031c31c77e47dc786319f4a0daa46ed35ad8568dad292",
+        "norm": "60dbc334663207c33a2664b25b20ba6aea2fc2d40bcbcb195f7e26da28b9eeaa",
+        "steps": 4000000,
+        "weights": "b4e1ad4a063fd36774c12a7617cb2e4699aea5f80a5fa83c025ff1b78e9db459"
+      },
+      {
+        "model": "f4ba66a8001648d0d38b26c261fe816702760bfb86bafbc500d6791dcfd954a6",
+        "norm": "a760f149ff598fc03be426f71bfdf0596ab976d170cd836781dc54647bba4c20",
+        "steps": 6000000,
+        "weights": "ddf046af3eba57d7ca073f9a3835c4ec9c130aa4e18a2db2607571567bb70f71"
+      },
+      {
+        "model": "8b73207fb2745945609524878a15507bd47c933bac0b52de3bc67d785ce7516a",
+        "norm": "28278d871c34b8cdc97f63924e2c7ec2ffcb7a0399e2821179a59c3dd2107a7a",
+        "steps": 8000000,
+        "weights": "3400b7782fdb65d8bcefeda87d0f247f511e521639938fc07941a19623517ce9"
+      },
+      {
+        "model": "06817d78c156fb94b16df25859c4599354ad38c50ab25ddf5753975028a4d00c",
+        "norm": "b047d8c4ea50b8356ea5709bba9f93c3335d3cc1259827e351b07bf2e107ee9d",
+        "steps": 10000000,
+        "weights": "8e3ac7edcc53890b78c7e3cffe612c60c0590f8f95d3101164fe6d3898586f5d"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 2000000,
+        "command_gain": 1.0,
+        "dynamic_gait": true,
+        "enabled": true,
+        "eval_command_gain": 2.0,
+        "extra_fast": 0.5,
+        "extra_tracking": 0.5,
+        "skip_steps": 250,
+        "variant": "Paired"
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 1.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 840001,
+      "restart_at": null,
+      "rollout": 50,
+      "seed": 840001,
+      "steps": 10000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 703170,
+      "checkpoint_verified": true,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "discount_hits": 0,
+      "extra_cost_steps": 5992862,
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "initial_adam_hash": "31cdc6e6cc5d5d26c59a1cc67670d8bcfbf2672a4204cdc453aae446a6095994",
+      "initial_norm": "44ed060898fe15181de4c395eb84a58b806286f79f5039faff33dad75be8db71",
+      "iterations": 1565,
+      "matched_start": true,
+      "penalty_hits": 5992862,
+      "steps": 10000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "f4bef8d155971cc4af291d98cffdf8227d74e3483975ca9c254de0d3263f3a7c",
+        "94448874fed87fba664acecf69f49026e415030348d988ca6e5e19ab978402b0",
+        "40535564820df92820765b21c6516c14c7e3fce8b672d2d814774ae0f6e46c7f",
+        "406d40db58ec9e736e3e5e8a44afc92dbca4a3a84b853777cfb4d5b12f67b9e0",
+        "4dc063d19e578fdb5837999786dfd03afb912e2ce393c5a3b362bb61fffb6e37",
+        "0ebea0fc126d5b30e519bfb0a1d64fdebe4313f269d080635c5f846fb296430d",
+        "18c63198b199d67d2ed071a1a6d8ebae068db71c3971f7c3099974c05d9154b6",
+        "ef1c8b9aca529676e382a95a1dcbe1db173bd24d1d745a176fa2c445b720ee03",
+        "c75f0a2b789a5e2b210d1b90e4afcbccf3414fec77e648bf2d472dea345a6e9b",
+        "f3dd93570a52e20a48f8ca70a33754008964c75c3a8b983d62f51babac3f6001",
+        "4038f724ed7042e0f2d6bc981e5d64bcc577aacb55aa31b92e70ea3d2cc53f7a",
+        "9838ef5d59683b705a8be80413568d34f0496d2e911added47ee3ce6cdbc4edf",
+        "d4f22fd88deb53582e7fd55fa66c62bc2e34936e7fe550c17adb4f5979ea86cd",
+        "29cc290467188539eeb598da2c92deb6caa44c32339e285c0bc52373e16d82a3",
+        "d0aaaf4dc46fa42cd98ad800579941fe9cb144c3c6064bb577834bb6bf48c476",
+        "ef895af8f80659364ccd1d7b61b388d61d5d7fd8bd74ed9fdb552082d39fd337",
+        "508510132306d522931e127f24d8a9542d25958b9cad82ba4128c6e584e4a4bd",
+        "6b4cda5cf488c2f140d85ce78af3538f7cf133319e92f24eee2f93ced6c7bc85",
+        "f841c1f8ebd6b169b458893c93a27d6ce53353f729b9734dc92aafbd9f9d3925",
+        "9a078c3b7c3c8e07f84bb9f4fd40779e0ecb06945b2c5b76a342a22e23cb24d9"
+      ],
+      "joint": 16,
+      "mae_m_s": 0.04366311146473769,
+      "passed": true,
+      "response_m_s": 0.33173850673544053,
+      "score_hash": "4f4e91d9cf0a88e6fc78a2e27f6a87ffdd8c18979970d155bd094421dcf5cf36",
+      "starts": [
+        68020000,
+        68020001,
+        68020002,
+        68020003,
+        68020004,
+        68020005,
+        68020006,
+        68020007,
+        68020008,
+        68020009,
+        68020010,
+        68020011,
+        68020012,
+        68020013,
+        68020014,
+        68020015,
+        68020016,
+        68020017,
+        68020018,
+        68020019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "56cbd708124744f296969d9be9110b89a26c2115f3e6b3ecdea564777fcaf694",
+      "tracking": 16,
+      "unscored": 0,
+      "walking": 16
+    }
+  },
+  "Toe-U": {
+    "checkpoints": [
+      {
+        "model": "0a8b9095fb92a09ab8fadc51063c2cd6b89c1e1577194fb495fb834f6eb754f9",
+        "norm": "a5808be654a130118d1fe9d7088a9ce151168f5a20534c3aa2232bf9f6e40eea",
+        "steps": 0,
+        "weights": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002"
+      },
+      {
+        "model": "c3d9431539fb19bada91b12349ef33395e7e7ac775b94c87e96764c304aa9ee6",
+        "norm": "1e899d3fdee5e82f2d9b41d660ffb03e616139609f762f57c90dbc97ad1a309b",
+        "steps": 2000000,
+        "weights": "262631a9eefde4358e0b4f80a745b317be5cb94e94e9ee63152c2b04d6c353cd"
+      },
+      {
+        "model": "4c100d6a337ba5ea171950f50a200fc664e0a177cbd85c7142b2e7c8cb1ff152",
+        "norm": "4202b5c87b9b9203bb43be3d8095976ee68ae701d7a4120c8b7b2b0582cb127c",
+        "steps": 4000000,
+        "weights": "f8f7d2e4d7c6fd1b20a0fc441ccddc30d7adafb148fda5edf77716d504ab95bc"
+      },
+      {
+        "model": "dc9f3cfa82c864b3bdf246ad94a7e8d855d36747f22773d62ce9837d3407f074",
+        "norm": "59347e3b104ba8c91786e3a6550e0d58e2dde992e32b95d9bddce63304cd0600",
+        "steps": 6000000,
+        "weights": "fc142af399d0d5d826c0abd61229cbf0dfb5bdcf07e3baf6dabec5553e82e7f5"
+      },
+      {
+        "model": "3e250bbb6849208d44a35a0be4040a7352fcb63c86ec289bd3f588d4237c0bcd",
+        "norm": "b1335bea1473b755db22e04445756b0a5ab2178d7cbe650d986837d7d4d539c1",
+        "steps": 8000000,
+        "weights": "71c270f2da8d5622bea175ae49e0670e29c9f8a28789c0b88de5cf54620a7173"
+      },
+      {
+        "model": "1b87d18e5a24f0e6da5fc9b2a8ce6c173d000acf970951febae13864826424ac",
+        "norm": "e35026c83949faccaa6e08f3c953f7d02206097ea26ed4c84952791c3071b2ef",
+        "steps": 10000000,
+        "weights": "afa484a9f65e02e96b96d1d6f157f08c863f4e6d1ffd2147a1dacd0c7d2e9814"
+      }
+    ],
+    "config": {
+      "adjustment": {
+        "activate_after_steps": 2000000,
+        "command_gain": 1.0,
+        "dynamic_gait": false,
+        "enabled": false,
+        "eval_command_gain": 2.0,
+        "extra_fast": 0.5,
+        "extra_tracking": 0.5,
+        "skip_steps": 250,
+        "variant": "Paired"
+      },
+      "batch_size": 256,
+      "edit": {
+        "motion_weight": 0.0,
+        "speed_weight": 0.0
+      },
+      "envs": 128,
+      "epochs": 10,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "last_of_each_2M": 25,
+      "lr": 7.5e-05,
+      "reset_base": 840001,
+      "restart_at": null,
+      "rollout": 50,
+      "seed": 840001,
+      "steps": 10000000,
+      "task": "Walker2d-v5",
+      "versions": {
+        "gymnasium": "1.4.0",
+        "mujoco": "3.5.0",
+        "numpy": "2.5.5",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cu130"
+      },
+      "workers": 4
+    },
+    "training": {
+      "adam_steps": 703170,
+      "checkpoint_verified": true,
+      "common_rollout": "763801666736fd58d9faf9c1a24c5d065c93eaa32c0fa78d118e75a498e5038c",
+      "discount_hits": 0,
+      "extra_cost_steps": 0,
+      "first_rollout": "b92fe49d761d8b1102a71be307e6f1365d3a8bd505318f767088db0b8eea4acc",
+      "initial": "20d05ce1a93b20189035f2757e7229d6c8dd33052a5586d05950406f23afd002",
+      "initial_adam_hash": "31cdc6e6cc5d5d26c59a1cc67670d8bcfbf2672a4204cdc453aae446a6095994",
+      "initial_norm": "44ed060898fe15181de4c395eb84a58b806286f79f5039faff33dad75be8db71",
+      "iterations": 1565,
+      "matched_start": true,
+      "penalty_hits": 0,
+      "steps": 10000000
+    },
+    "verified": {
+      "decision": "maintained",
+      "falls": 0,
+      "initial_hashes": [
+        "f4bef8d155971cc4af291d98cffdf8227d74e3483975ca9c254de0d3263f3a7c",
+        "94448874fed87fba664acecf69f49026e415030348d988ca6e5e19ab978402b0",
+        "40535564820df92820765b21c6516c14c7e3fce8b672d2d814774ae0f6e46c7f",
+        "406d40db58ec9e736e3e5e8a44afc92dbca4a3a84b853777cfb4d5b12f67b9e0",
+        "4dc063d19e578fdb5837999786dfd03afb912e2ce393c5a3b362bb61fffb6e37",
+        "0ebea0fc126d5b30e519bfb0a1d64fdebe4313f269d080635c5f846fb296430d",
+        "18c63198b199d67d2ed071a1a6d8ebae068db71c3971f7c3099974c05d9154b6",
+        "ef1c8b9aca529676e382a95a1dcbe1db173bd24d1d745a176fa2c445b720ee03",
+        "c75f0a2b789a5e2b210d1b90e4afcbccf3414fec77e648bf2d472dea345a6e9b",
+        "f3dd93570a52e20a48f8ca70a33754008964c75c3a8b983d62f51babac3f6001",
+        "4038f724ed7042e0f2d6bc981e5d64bcc577aacb55aa31b92e70ea3d2cc53f7a",
+        "9838ef5d59683b705a8be80413568d34f0496d2e911added47ee3ce6cdbc4edf",
+        "d4f22fd88deb53582e7fd55fa66c62bc2e34936e7fe550c17adb4f5979ea86cd",
+        "29cc290467188539eeb598da2c92deb6caa44c32339e285c0bc52373e16d82a3",
+        "d0aaaf4dc46fa42cd98ad800579941fe9cb144c3c6064bb577834bb6bf48c476",
+        "ef895af8f80659364ccd1d7b61b388d61d5d7fd8bd74ed9fdb552082d39fd337",
+        "508510132306d522931e127f24d8a9542d25958b9cad82ba4128c6e584e4a4bd",
+        "6b4cda5cf488c2f140d85ce78af3538f7cf133319e92f24eee2f93ced6c7bc85",
+        "f841c1f8ebd6b169b458893c93a27d6ce53353f729b9734dc92aafbd9f9d3925",
+        "9a078c3b7c3c8e07f84bb9f4fd40779e0ecb06945b2c5b76a342a22e23cb24d9"
+      ],
+      "joint": 0,
+      "mae_m_s": 0.1232753924991502,
+      "passed": false,
+      "response_m_s": 0.0011578590059985517,
+      "score_hash": "4b4b93b5ece8f5da47fb6ce622ed6c27acacaaf39ecf19cc257f8f8dd1d6ca12",
+      "starts": [
+        68020000,
+        68020001,
+        68020002,
+        68020003,
+        68020004,
+        68020005,
+        68020006,
+        68020007,
+        68020008,
+        68020009,
+        68020010,
+        68020011,
+        68020012,
+        68020013,
+        68020014,
+        68020015,
+        68020016,
+        68020017,
+        68020018,
+        68020019
+      ],
+      "symptom_n": 0,
+      "trace_sha256": "396249818cb441d64e3ddfeb80766b3c70256b5674418b1fd8ebed1b9f0768da",
+      "tracking": 0,
+      "unscored": 0,
+      "walking": 20
+    }
+  }
+}

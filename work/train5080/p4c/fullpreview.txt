@@ -1,0 +1,23 @@
+import sample,tempfile
+f=safe(p/'results/p4walk01/diagnostics/s6103-load1-10M.npz')
+with np.load(f,allow_pickle=False) as z:
+ actions=z['a150200'].copy()
+class Replay:
+ def __init__(self):self.i=0
+ def predict(self,o,deterministic):
+    i=self.i
+    self.i+=1
+    return actions[i],None
+ def normalize_obs(self,o):return o
+with tempfile.TemporaryDirectory(dir=safe(p/'results')) as temp:
+ a=Replay()
+ row=sample.preview(a,a,0,Path(temp),seed=150200)
+ print('Actual preview',row)
+ assert row['preview_full'] and not row['gait'] and row['right_ahead']==1.
+ json.dumps(row,allow_nan=False)
+ a=Replay()
+ actions[:]=0.
+ row=sample.preview(a,a,0,Path(temp),seed=150200)
+ print('Short preview',row['preview_steps'])
+ assert not row['preview_full']
+ json.dumps(row,allow_nan=False)

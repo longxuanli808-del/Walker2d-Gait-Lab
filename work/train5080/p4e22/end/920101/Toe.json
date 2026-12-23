@@ -1,0 +1,1 @@
+{"status": "no baseline", "walking_status": "unavailable", "walks": [20, null], "passed": false, "target_text": "T1 skipped", "secondary_text": "-", "screened": {"walking": 20, "symptom_n": 0, "unscored": 0, "eligible": false}, "arms": ["920101-T0", "920101-T1"], "track": "Toe", "seed": 920101}

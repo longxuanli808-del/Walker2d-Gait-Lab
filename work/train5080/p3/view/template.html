@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gait comparison · Phase 3</title>
+<style>
+:root{--ink:#13294b;--muted:#506582;--rule:#dde5ef;--right:#ff812e;--left:#4ea9ff;--gap:clamp(10px,1.3vw,20px);--in:clamp(12px,1.4vw,20px)}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fa;color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+main{max-width:1550px;margin:auto;padding:0 clamp(10px,2.6vw,45px) 18px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(21px,1.9vw,30px);font-weight:750;letter-spacing:-.035em}
+h2{font-size:clamp(16px,1.3vw,20px);line-height:1.25}
+small,.sub,footer{font-size:12px;color:var(--muted)}
+.row,.group{display:flex;align-items:center;gap:10px}
+.row{justify-content:space-between}
+header{min-height:70px;padding-block:14px}
+header .sub{border-left:1px solid #ccd6e4;padding-left:14px;font-weight:550;font-size:13px}
+#status{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:650;padding:6px 11px;border-radius:20px;background:#e3ebf5;white-space:nowrap}
+#status:before{content:'';display:block;width:7px;height:7px;background:currentColor;border-radius:50%}
+#status.active{color:#126f53;background:#e0f2e9}
+#status.alert,#warning{color:#993f12;background:#fff0df}
+#warning{padding:8px 12px;border-radius:10px;margin-bottom:10px}
+.dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+article,.controls{background:white;border:1px solid var(--rule);border-radius:15px;overflow:hidden;box-shadow:0 2px 4px #1d456305}
+[data-arm=a]{--accent:#2461aa;--tint:#e4eefb}
+[data-arm=b]{--accent:#bf4d0d;--tint:#ffede0}
+.title{padding:13px var(--in);border-bottom:3px solid var(--accent)}
+.letter{font:800 20px/1.8 "Segoe UI",sans-serif;color:var(--accent);background:var(--tint);min-width:36px;text-align:center;border-radius:10px}
+.desc{font-size:12px;color:var(--muted);margin-top:2px}
+.window{position:relative;aspect-ratio:16/9;width:100%;background:linear-gradient(#eef4fb,#fafcfe)}
+canvas{width:100%;height:100%;display:block}
+.wait{position:absolute;inset:0;display:grid;place-content:center;color:var(--muted);font-size:13px;text-align:center}
+.reset{position:absolute;top:12px;right:12px;padding:4px 9px;border-radius:8px;background:#13294be6;color:white;font-size:12px}
+[hidden]{display:none!important}
+.instant{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:11px var(--in);gap:6px;text-align:center;border-block:1px solid var(--rule)}
+.instant>div+div{border-left:1px solid var(--rule)}
+.instant b{display:block;font-size:clamp(15px,1.28vw,21px);line-height:1.42;white-space:nowrap}
+.instant small{display:block}
+.instant .contact{color:var(--accent)}
+.strips{display:flex;align-items:center;gap:10px;padding:12px var(--in)}
+.strips small{font-size:11px;line-height:15px;font-weight:700;text-align:right}
+.strips .signal{flex:1;display:flex;flex-direction:column;gap:4px;position:relative;padding-block:3px}
+.signal svg{background:#e7eef6;height:10px;width:100%;display:block}
+.bar{position:absolute;inset:0 auto 0 0;width:2px;background:var(--ink);box-shadow:0 0 0 1px #fff;transform:translateX(-50%)}
+.controls{display:flex;align-items:center;gap:14px;margin:var(--gap) 0;padding:12px var(--in);flex-wrap:wrap}
+.fields{display:flex;align-items:center;gap:20px;margin:0 0 12px;flex-wrap:wrap}
+label{font-size:12px;font-weight:600;color:var(--muted);display:flex;gap:6px;align-items:center}
+button,select,input{font:inherit;font-size:13px;font-weight:600;color:var(--ink);border:0;cursor:pointer;touch-action:manipulation}
+button,select{border-radius:8px;padding:7px 10px;background:#eaf0f7;white-space:nowrap}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2880be;outline-offset:2px}
+button:hover:not(:disabled){filter:brightness(.94)}
+button:disabled,input:disabled,select:disabled{opacity:.48;cursor:default}
+#play{display:flex;align-items:center;justify-content:center;gap:6px;min-width:76px;color:white;background:var(--ink)}
+#seek{width:100%;min-width:20px;flex:1;margin:0;accent-color:#e75209;height:24px}
+#clock{white-space:nowrap;font-size:12px}
+#follow[aria-pressed=true]{background:#dfeafb;color:#174d8f}
+.segment{display:inline-flex;align-items:center;background:#edf2f8;border-radius:10px;padding:3px;gap:1px}
+.segment button{padding:5px 9px;border-radius:8px;font-size:12px;background:none}
+.segment button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #13294b23}
+#rates button[aria-pressed=true]{background:var(--ink);color:white}
+.shared{gap:8px;min-width:0;flex:1}
+#source{font-size:13px;font-weight:600;margin-left:auto;color:var(--ink)}
+.legend{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;font-size:12px;color:#425978}
+.legend span{display:flex;align-items:center;gap:6px}.legend i{background:var(--left);height:4px;width:17px;border-radius:3px}.legend span:nth-child(2) i{background:var(--right)}.legend span:nth-child(3) i{background:#16bd84}
+footer{margin-top:10px;text-align:center;max-width:105ch;margin-inline:auto}
+@media(max-width:950px){
+ .fields,.controls{gap:9px}.segment button{padding-inline:6px}
+ .desc,.instant small{font-size:11px}
+ .letter{font-size:18px;min-width:32px}
+ .title{gap:7px}
+ .instant{grid-template-columns:1fr 1fr;gap:5px 3px}
+ .instant>div:nth-child(3){border-left:0}
+ .controls .shared{flex-basis:100%;order:-1}
+ .controls #mode{margin-left:auto}
+ #source{font-size:12px}
+}
+@media(max-width:765px){
+ main{padding-inline:8px}
+ header{min-height:0;padding:12px 1px}
+ header svg{width:27px;height:27px}
+ header .sub,.desc{display:none}
+ #status{padding:4px 7px}
+ h1{font-size:18px}
+ .fields{gap:7px}
+ label{font-size:11px;gap:3px}
+ #source{margin:0;flex-basis:100%;text-align:left;padding-left:2px}
+ .dual{gap:6px}article,.controls{border-radius:11px}
+ .title{padding:7px;gap:5px;min-height:54px}
+ h2{font-size:clamp(12px,3.4vw,15px);line-height:1.15}
+ .letter{font-size:14px;min-width:20px;line-height:22px;border-radius:6px}
+ .instant{padding:7px 3px}
+ .instant small{font-size:10px;min-height:23px;display:grid;place-items:center;line-height:1.15}
+ .instant b{font-size:clamp(10px,3.45vw,14px);letter-spacing:-.015em}
+ .controls{gap:5px;padding:8px}button,select{font-size:11px;padding:6px}
+ #play{min-width:58px}.wait{font-size:11px}.reset{font-size:10px;top:4px;right:4px;padding:1px 4px}
+ .segment button{font-size:11px;padding:4px 5px}
+ .legend,footer,#status{font-size:11px}.legend{gap:4px 12px}
+ .strips{padding:7px;gap:5px}.strips small{font-size:10px}
+}
+@media(max-width:520px){
+ .fields{gap:7px 5px}
+ label{flex-direction:column;align-items:stretch;flex:1 1 0;line-height:1.25}
+ label:nth-child(2){flex-grow:1.6}
+ #follow{align-self:end}
+ header svg{display:none}
+}
+@media(max-width:365px){
+ .fields label{min-width:45%}
+ .fields #follow{order:5}
+ #source{flex:1;font-size:10px}
+ .controls{padding:5px}.segment button{font-size:10px;padding:5px 4px}
+ #clock{font-size:10px}
+ h1{font-size:15px}
+ .legend{column-gap:7px;font-size:10px}
+}
+</style>
+</head>
+<body><main>
+<header class="row">
+<div class="group"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="#13294b" rx="10"/><path d="M6 23L14 11H20L12 23Z" fill="#88b9fe"/><path d="M16 23L24 11H30L22 23Z" fill="#ff741e"/></svg>
+<h1>Gait comparison</h1><span class="sub">Phase 3 · Walker2d-v5 / PPO</span></div>
+<span id="status" role="status">Loading</span>
+</header>
+<p id="warning" hidden role="alert"></p>
+<div class="fields">
+<label>Training seed<select id="seed" disabled><option>—</option></select></label>
+<label>Steps per policy<select id="step" disabled><option>—</option></select></label>
+<button id="follow" disabled aria-pressed="true">Follow latest</button>
+<div id="source">Waiting for paired clips</div>
+</div>
+<div class="dual" id="players"></div>
+<div class="controls">
+<div class="group shared">
+<button id="play" disabled><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path id="icon" d="M3 2h4v12H3zm7 0h4v12h-4z"/></svg><span id="playText">Pause</span></button>
+<input type="range" id="seek" aria-label="Seek both clips. Use arrow keys to move one frame at a time." min="0" max="199" step="1" value="0" disabled>
+<span id="clock">0.00 / 8.00 s</span></div>
+<div class="segment" id="rates" role="group" aria-label="Playback speed"><button data-v=".25" aria-pressed="false">0.25×</button><button data-v=".5" aria-pressed="false">0.5×</button><button data-v="1" aria-pressed="true">1×</button></div>
+<div class="segment" id="mode" role="group" aria-label="Display"><button data-v="both" aria-pressed="true">Both</button><button data-v="b2" aria-pressed="false">Avatar</button><button data-v="raw" aria-pressed="false">Skeleton</button></div>
+</div>
+<div class="legend"><span><i></i>Left leg</span><span><i></i>Right leg</span><span><i></i>Ground contact</span></div>
+<footer>Each avatar and skeleton share one simulated motion. Head and arm motion is illustrative. The two strips mark foot contact at 25 Hz. They do not measure load. Episodes reset independently.</footer>
+</main>
+<script id="bundle" type="application/json">/*__BUNDLE__*/</script>
+<script>/*__ART__*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),set=(id,text)=>$(id).textContent=text;
+const fmt=n=>n.toLocaleString('en-US');
+const groups=['a','b'];
+const bundle=JSON.parse($('bundle').textContent),seed=$('seed'),step=$('step'),seek=$('seek');
+let pairs=[],current=null,loading='',serial=0,following=true,playing=true,mode='both',speed=1,elapsed=0,last=0,frame=-1,complete=!!bundle;
+for(const k of groups){
+ const label=k.toUpperCase();
+ $('players').insertAdjacentHTML('beforeend',`<article data-arm="${k}">
+ <div class="group title"><div class="letter">${label}</div><div><h2>${k==='a'?'Original reward':'Gait-shaped reward'}</h2><div class="desc">${k==='a'?'Default Walker2d-v5 objective':'1.30 m/s target · Upright, alternating gait'}</div></div></div>
+ <div class="window"><canvas id="scene${k}" width="960" height="540" aria-label="Policy ${label} gait replay"></canvas><div class="wait" id="wait${k}">Waiting for both clips</div><div class="reset" id="reset${k}" hidden>Episode reset</div></div>
+ <div class="instant">${['Episode','Velocity (m/s)','Torso tilt','Foot contact'].map((t,i)=>`<div><small>${t}</small><b class="${i===3?'contact':''}" id="v${k}${i}">—</b></div>`).join('')}</div>
+ <div class="strips"><small>Left<br>Right</small><div class="signal" aria-label="Sampled left and right foot contact"><svg id="left${k}" viewBox="0 0 200 1" preserveAspectRatio="none" fill="var(--left)"></svg><svg id="right${k}" viewBox="0 0 200 1" preserveAspectRatio="none" fill="var(--right)"></svg><div class="bar" hidden id="bar${k}"></div></div></div>
+ </article>`);
+}
+function warning(text){set('warning',text);$('warning').hidden=!text}
+function status(text,kind=''){set('status',text);$('status').className=kind}
+function controls(){
+ $('play').disabled=seek.disabled=!current;
+ $('follow').disabled=!pairs.length;
+ $('icon').setAttribute('d',playing?'M3 2h4v12H3zm7 0h4v12h-4z':'M3 1L15 8 3 15Z');
+ set('playText',playing?'Pause':'Play');
+ set('follow',complete?'Latest pair':'Follow latest');
+ $('follow').setAttribute('aria-pressed',String(following));
+}
+function repaint(){
+ for(const k of groups){
+  const c=$('scene'+k),density=Math.min(2,window.devicePixelRatio||1);
+  c.width=Math.max(1,Math.round(c.clientWidth*density));
+  c.height=Math.max(1,Math.round(c.clientHeight*density));
+ }
+ frame=-1;draw();
+}
+function strips(k){
+ const frames=current.clips[k].frames;
+ for(const [name,index] of [['left',1],['right',0]]){
+   const runs=[];
+   for(let j=0;j<frames.length;j++){
+    if(!frames[j].contact[index])continue;
+    const start=j;
+    while(frames[j+1]?.contact[index])j++;
+    runs.push('<rect x="'+start+'" width="'+(j-start+1)+'" height="1"/>');
+   }
+   $(name+k).innerHTML=runs.join('');
+ }
+ $('bar'+k).hidden=false;
+}
+function draw(){
+ if(!current)return;
+ const i=Math.min(199,Math.floor(elapsed*25+1e-6));
+ if(i===frame)return;
+ frame=i;seek.value=i;
+ set('clock',(i/25).toFixed(2)+' / 8.00 s');
+ for(const k of groups){
+  const c=$('scene'+k),frames=current.clips[k].frames;
+  const f=frames[i],feet=f.contact;
+  try{window.drawAB(c.getContext('2d'),c.width,c.height,f,mode)}
+  catch(e){warning('Unable to draw the replay. '+e.message);return}
+  const tilt=Math.abs(f.tilt)<.05?'Upright':(f.tilt<0?'Back ':'Fwd ')+Math.abs(f.tilt).toFixed(1)+'°';
+  const label=feet[0]?(feet[1]?'Both':'Right'):(feet[1]?'Left':'Airborne');
+  [f.episode,f.speed.toFixed(2),tilt,label].forEach((value,j)=>set('v'+k+j,value));
+  $('bar'+k).style.left=((i+.5)*.5)+'%';
+  $('reset'+k).hidden=frames[Math.max(0,i-8)].episode===f.episode;
+  $('wait'+k).hidden=true;
+ }
+}
+function tick(t){
+ if(playing&&current){
+  if(last)elapsed=(elapsed+Math.min(150,t-last)*speed/1000)%8;
+  draw();
+ }
+ last=t;
+ requestAnimationFrame(tick);
+}
+function options(box,values,chosen){
+ const stamp=values.join(',');
+ if(box.dataset.list!==stamp){
+   box.replaceChildren(...values.map(n=>new Option(box===step?fmt(n):String(n),String(n))));
+   box.dataset.list=stamp;
+ }
+ box.value=String(chosen);box.disabled=false;
+}
+function choices(s,t){
+ const entry=pairs.find(p=>p.seed===s);
+ if(!entry)return;
+ options(seed,pairs.map(p=>p.seed),s);
+ options(step,entry.steps,t);
+}
+async function get(path){
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),12000);
+ try{
+  const res=await fetch(path,{cache:'no-store',signal:controller.signal});
+  if(!res.ok)throw Error('HTTP '+res.status);
+  return await res.json();
+ }finally{clearTimeout(timer)}
+}
+async function pick(s,t){
+ const key=s+'/'+t;
+ if(loading===key)return;
+ const ticket=++serial;
+ choices(s,t);
+ loading=key;
+ set('source','Loading matched clips…');
+ try{
+  const clips=bundle?bundle.clips[key]:Object.fromEntries(await Promise.all(groups.map(async k=>[k,await get('p3'+k+s+'/clip-'+t+'.json')])));
+  if(ticket!==serial)return;
+  if(!clips||groups.some(k=>clips[k]?.steps!==t||clips[k].fps!==25||clips[k].frames?.length!==200)||clips.a.seed!==clips.b.seed)throw Error('The clips do not match.');
+  current={key,s,t,clips};
+  elapsed=last=0;frame=-1;
+  for(const k of groups)strips(k);
+  warning('');controls();draw();
+  set('source','Independent evaluation clip · 8 s');
+ }catch(e){
+  if(ticket!==serial)return;
+  if(current){choices(current.s,current.t);set('source','Independent evaluation clip · 8 s')}
+  else set('source','Waiting for paired clips');
+  warning('Unable to load the selected pair. '+e.message);
+ }finally{if(ticket===serial)loading=''}
+}
+function latest(force){
+ if(!pairs.length)return;
+ const p=pairs[pairs.length-1],s=p.seed,t=p.steps[p.steps.length-1];
+ if(!force&&current?.key===s+'/'+t){choices(s,t);return}
+ return pick(s,t);
+}
+function manual(){following=false;playing=true;controls()}
+seed.onchange=()=>{
+ manual();
+ const p=pairs.find(q=>q.seed===Number(seed.value));
+ if(p)pick(p.seed,p.steps.includes(Number(step.value))?Number(step.value):p.steps[p.steps.length-1]);
+};
+step.onchange=()=>{manual();pick(Number(seed.value),Number(step.value))};
+$('play').onclick=()=>{playing=!playing;if(!playing)following=false;controls()};
+$('follow').onclick=()=>{following=complete||!following;if(following){playing=true;latest(true)}controls()};
+seek.oninput=()=>{if(current){playing=false;following=false;elapsed=Number(seek.value)/25;draw();controls()}};
+for(const id of ['rates','mode'])$(id).onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ for(const x of $(id).children)x.setAttribute('aria-pressed',String(x===b));
+ if(id==='rates')speed=Number(b.dataset.v);else{mode=b.dataset.v;frame=-1;draw()}
+};
+const valid=n=>Number.isSafeInteger(n)&&n>=0;
+async function poll(){
+ let repeat=!bundle;
+ try{
+  const m=bundle||await get('manifest.json');
+  const next=m.pairs.filter(p=>valid(p?.seed)&&Array.isArray(p.steps)).map(p=>({seed:p.seed,steps:[...new Set(p.steps.filter(valid))].sort((a,b)=>a-b)})).filter(p=>p.steps.length);
+  complete=!!bundle||m.status==='done';
+  if(m.status==='failed')status('Interrupted','alert');
+  else if(bundle)status('Offline replay');
+  else if(complete)status('Complete');
+  else status(next.length?'Live updates':'Waiting',next.length?'active':'');
+  if(next.length){
+   pairs=next;
+   if(following||!current)await latest(false);
+   else if(!loading)choices(current.s,current.t);
+   if(complete&&current&&!loading&&!$('warning').textContent)repeat=false;
+  } else if(complete){warning('No matching evaluation clips.');repeat=false}
+  controls();
+ }catch(e){
+  status(current?'Cached replay':'Connecting','alert');
+  if(!current)warning('Waiting for the clip index. '+e.message);
+ }finally{if(repeat)setTimeout(poll,2500)}
+}
+new ResizeObserver(repaint).observe($('scenea'));
+window.addEventListener('ab-ready',repaint);
+repaint();controls();requestAnimationFrame(tick);poll();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "Rapid-Variant": {
+    "steps": 2000000,
+    "model": "5dfb1b102b0c1ff102144327a6899211cba2bb6a25af5f69f808f6bb1b336275",
+    "norm": "0218c870cd3c9c65368d4387c3956f12bae47b31d21654e599acd431c78b39ce",
+    "weights": "9af858c76a75cde5e5b331e2c560c3ee15f9a336febe533d936a0b9c80a5379f",
+    "seed": 710002,
+    "path": "checkpoints/p5pair/Rapid-Variant/step-2000000",
+    "cumulative_steps": 18000000
+  },
+  "Rapid-Control": {
+    "steps": 2000000,
+    "model": "eea5e10f6c15d74fddb14024bca06816aa4cbdaa46937910ffc4c847458d21c0",
+    "norm": "3f7a1422393ae36de91e8ae3291f1c6522ed1cf57446953a7a9dc050c4c907a7",
+    "weights": "2728162f068f33233447985d49ae6772d6a765b2d1b98d59a9c2a906e99efb0f",
+    "seed": 710002,
+    "path": "checkpoints/p5focus/Rapid-Control/step-2000000",
+    "cumulative_steps": 18000000
+  },
+  "Toe-Control": {
+    "steps": 2000000,
+    "model": "7ef9f1f08d55cf9fdee67da66680b4b911f8d0692d47d54da743056720b8fbc0",
+    "norm": "27ca1d7f3d8a5ec4b78220536821541dc44b61a8b59220d24c16de25a749df3b",
+    "weights": "1df59afe4e3d7f7ec01d065a7bb333f9c0f980c53f749d3d28c1c05567912abc",
+    "seed": 840001,
+    "path": "checkpoints/p5focus/Toe-Control/step-2000000",
+    "cumulative_steps": 14000000
+  },
+  "Toe-Variant": {
+    "steps": 2000000,
+    "model": "7ef9f1f08d55cf9fdee67da66680b4b911f8d0692d47d54da743056720b8fbc0",
+    "norm": "27ca1d7f3d8a5ec4b78220536821541dc44b61a8b59220d24c16de25a749df3b",
+    "weights": "1df59afe4e3d7f7ec01d065a7bb333f9c0f980c53f749d3d28c1c05567912abc",
+    "seed": 840001,
+    "path": "checkpoints/p5focus/Toe-Control/step-2000000",
+    "cumulative_steps": 14000000
+  }
+}
