@@ -1,0 +1,47 @@
+{
+  "study": "p4e10",
+  "phase": "4 only",
+  "source": "p4e07/cadence1-47401",
+  "checkpoint": {
+    "steps": 8000000,
+    "model": "90809c465f0a0c0fbd4814166556c7a3b02a2e873250bf0d4be6b592f58c4a42",
+    "norm": "8105e3239d7b72ed13f3317b36b4bcb1d815c68362fa520c2f648a49ff8c6b5b"
+  },
+  "config_sha": "48f40bd5842999d598fd037ca159562c2b27dc94ada6ed3c0c2cfe41d4f5373d",
+  "reward_sha": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+  "seed": 47401,
+  "design": "Plan A, continuation of 4E.9. Restore each arm at +2M with its own policy, Adam state, counters and normalization statistics. Add 8M per arm for +10M total since the C 8M reference. CPU PPO, 128 environments, 50-step rollouts (25 at each 2M boundary), batch 256, 10 epochs, Adam at 0.000075. Both arms reset environments and random streams with seed 47401 because the earlier archives did not save in-flight physics and RNG state. The continuation is not bitwise equivalent to an uninterrupted run.",
+  "intervention": "U retains the exact C reward. H adds one bounded heel-lowering term averaged over feet with at least 5% body weight of normal force at the final physics substep. A sustained lowering bonus requires two consecutive loaded control samples with rear clearance at most 2 cm. The existing gait reward and evaluation code remain unchanged. Total foot force gates the geometry-based heel signal and does not measure heel pressure separately.",
+  "measurement": "Preserve all eleven gait checks and the rapid short step event above 5 steps/s AND median touchdown lead under 0.30 m. Observe last 7 s of complete 8 s trials. In each complete stance, use the rear capsule clearance at two consecutive 125 Hz samples each with at least 5% body weight on that foot. A lowering event requires both <=2 cm. Persistent toe support is flagged when >=80% of eligible stances on either side miss lowering (>=3 usable stances per leg). These exploratory simulation cutoffs describe foot pose and load, not heel pressure measurements. Record 1 cm and 3 cm sensitivity.",
+  "assessment": "20 fixed development starts (481000–481019) at C, +2M, +4M, +6M, +8M and +10M. Confirm C with >=16 walks and >=30% affected walking trials. Primary evaluation on 20 fresh held-out starts (510000–510019) after training at C, +2M and +10M. Independent of preview start 483000. No checkpoint selection or additional fits.",
+  "criteria": "For each source→arm pair require >=16 walks per fit, >=10 paired walks with speed gap <=0.20 m/s, >=30% source affected and <=10% arm affected on those pairs, and no new hard landings. Count previously absent rapid steps returning on matched walks separately, including the subset with toe correction. A failed walk is not a resolved event. Three-way comparisons require all three walks with speed range <=0.20 m/s. Report U and H to distinguish further training from reward adjustment. Scope remains exploratory.",
+  "steps": 10000000,
+  "lr": 7.5e-05,
+  "levels": [
+    4000000,
+    6000000,
+    8000000,
+    10000000
+  ],
+  "formula": "Per loaded foot let j count consecutive loaded ticks and h be ankle z minus .06 m. b=30*(.17-clamp(h,.02,.20)) + 1.5 when both current and previous samples are loaded and low, with only the first term otherwise. Multiply positive b by clip01(smoothed velocity/1.30), then multiply all values by clip01((28-j)/12). Average across loaded feet, zero if neither loaded. Range [-0.9,6].",
+  "resume": {
+    "heel0": {
+      "source": "p4e09/heel0-47401",
+      "checkpoint": {
+        "steps": 2000000,
+        "model": "8d705a3ab5fc0172113ec9077306919cad5fa1c5b1ae8098a8723f8bb61346d3",
+        "norm": "1e2d52936c89b95a0262eb760698831b103fcf53dcff0fd43d3150d058e2dd44"
+      },
+      "config_sha": "054c8194ceb7a68eaf3894c6dde8a45e7c240a8e579260211ded333b3324574f"
+    },
+    "heel1": {
+      "source": "p4e09/heel1-47401",
+      "checkpoint": {
+        "steps": 2000000,
+        "model": "d3d0ab36f04ed92b829b4999e13b0c31f01fa3a539306887275a25da1ee08d47",
+        "norm": "7b43534f1faebe13fa29aa5e9f22634f0603603d0f097877bb7e8819c93865d1"
+      },
+      "config_sha": "010731f3a097e7261b70fd55e9fa8271f13a7bc2938a4ef24a133be270dd87fa"
+    }
+  }
+}
