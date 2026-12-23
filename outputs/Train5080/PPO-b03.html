@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>并行训练测速 · PPO · b03</title><style>
+*{box-sizing:border-box}
+:root{--ink:#173347;--muted:#53697a;--line:#dce6eb;--paper:#fff}
+html{background:#f1f5f7;color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p,dl,dd{margin:0}main{max-width:1190px;margin:auto;padding:34px 24px}
+header,article,section,footer{background:var(--paper);padding:23px 25px;border:1px solid var(--line);border-radius:16px}
+header{color:#fff;background:linear-gradient(105deg,#132f43,#1d485d);padding:28px 32px;border:none}
+.brand{color:#8ae7d7;font-weight:650;font-size:13px;letter-spacing:1px}
+header p{color:#cae3ed;font-size:14px}h1{font-size:clamp(24px,4vw,34px);margin:5px 0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:1px solid #ffffff3a;padding-top:16px;margin-top:16px;color:#dcecf5;font-size:14px}
+.metrics strong{display:block;color:white;font-size:clamp(19px,2.5vw,25px);font-weight:650}
+.guide{margin:19px auto 15px;color:#344d60}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+h2{font-size:20px}.line,.headline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.line{justify-content:space-between}.sub,small{color:var(--muted);font-size:13px}
+.headline{font-size:14px;margin:8px 0 2px}.headline strong{font-size:30px;line-height:1.3}
+.cpu{--color:#006b64;--pale:#def6f0}.cuda{--color:#334fa2;--pale:#e8edff}
+.tag{color:var(--color);background:var(--pale);font-size:13px;border-radius:16px;padding:4px 10px;margin-left:auto}
+.chart{margin:17px 0 12px}.pair{border-top:1px solid var(--line);padding:9px 0;display:grid;align-items:center;grid-template-columns:46px 1fr;gap:12px}
+.count{font-size:17px;font-weight:700;line-height:1.4;text-align:center}.count small{display:block;font-weight:500;font-size:12px}
+.bar{display:grid;grid-template-columns:32px 1fr 75px;align-items:center;gap:8px;font-size:14px}
+.bar span{color:var(--color);font-weight:700;font-size:12px}.bar b{text-align:right;font-weight:550}.bar .max{font-weight:780;color:var(--color)}
+.track{background:#eef3f6;border-radius:3px}.track i{display:block;height:10px;background:var(--color);border-radius:3px}
+.result{padding-top:12px;border-top:1px solid var(--line);font-weight:600;font-size:14px}
+aside{border-left:3px solid #6190a5;padding:4px 14px;color:#365166;margin:18px 0 24px;font-size:14px}
+.detail,footer{margin-top:18px}.scroll{margin-top:16px;overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid #e0e8ed}th{background:#fff;font-weight:600}
+thead th{font-size:13px;color:#365166;background:#f3f7fa}thead small{display:block;font-size:12px;font-weight:500}
+th:first-child{position:sticky;left:0;text-align:left}tbody tr:nth-child(2n+1) :is(td,th){border-bottom-color:#f1f4f7}
+.best :is(td,th){background:#e2f6ee}tbody tr:hover :is(td,th){background:#edf3fa}
+.dot{display:inline-block;background:var(--color);margin-right:7px;width:8px;height:8px;border-radius:50%}
+.num{color:#53697a;font-weight:500;margin-right:10px;font-size:.9em}.timing{font-size:13px;color:#425a6d;margin-top:10px}
+.positive{color:#007364}.negative{color:#a43c19}
+dl{display:grid;grid-template-columns:90px 1fr;gap:12px 20px;font-size:14px;margin-top:14px}
+dt{font-weight:700}dd{color:#425a6d}
+@media(max-width:850px){
+main{padding:14px 10px}header,section,footer,article{padding:16px}.grid{grid-template-columns:1fr}
+.metrics{grid-template-columns:1fr 1fr}.headline strong{font-size:26px}
+.pair{grid-template-columns:34px 1fr;gap:8px}.bar{gap:6px;grid-template-columns:29px 1fr 68px;font-size:13px}
+dl{grid-template-columns:1fr;gap:4px}dt{margin-top:6px}.tag{margin-left:0}}
+@media print{
+@page{size:A4 landscape;margin:9mm}
+html{background:white;font-size:12px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{padding:0;max-width:none}header,article,section,footer{padding:10px 18px}
+h1{font-size:24px}h2{font-size:17px}.metrics{margin-top:9px;padding-top:9px}.metrics strong,.headline strong{font-size:20px}
+.guide,aside{margin:10px 0;font-size:12px}.pair{padding:4px 0}.chart{margin:9px 0}.result{padding-top:6px}
+.grid+.detail,aside+.detail{break-before:page;margin-top:0}.detail,footer{border:none;padding:0;margin-top:10px}
+.scroll{margin-top:5px;overflow:visible}table,thead th,thead small,dl{font-size:11px}
+th,td{padding:2px 7px}th:first-child{position:static}dl{gap:4px 10px;margin-top:5px}
+}
+</style></head>
+<body><main>
+<header>
+<div class="brand">PPO　/　MuJoCo　 ·　台式机实测　B03</div>
+<h1>同时训练多少个小人最快？</h1>
+<p>Ryzen 7 9800X3D　·　GeForce RTX 5080　·　32 GB 内存</p>
+<div class="metrics">
+<div>GPU 快于 CPU 的次数<strong>0 / 10</strong></div>
+<div>整机最低可用内存<strong>16.33 GiB</strong></div>
+<div>整机内存占用峰值<strong>47.5%</strong></div>
+<div>GPU 最高温度<strong>50 °C</strong></div>
+</div></header>
+<p class="guide">每个环境运行一个小人，同组的小人共享一个控制策略。两张图使用同一刻度，条形越长，每秒完成的总步数越多。每对只改变神经网络做决策和更新参数的设备，物理仿真始终在 CPU 上。</p>
+<div class="grid"><article>
+    <div class="line"><h2>二维行走</h2><span class="sub">Walker2d-v5</span></div>
+    <div class="headline"><strong>12,551.3</strong> 步/秒 <b class="tag cpu">CPU × 200 最快</b></div>
+    <p class="sub">相对同设备 16 环境组 +41.74%</p>
+    <div class="chart"><div class="pair"><div class="count">16<small>对照</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:70.553%"></i></div>
+              <b>8,855.2</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:30.257%"></i></div>
+              <b>3,797.6</b></div></div></div><div class="pair"><div class="count">32<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:83.836%"></i></div>
+              <b>10,522.5</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:35.753%"></i></div>
+              <b>4,487.4</b></div></div></div><div class="pair"><div class="count">64<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:92.062%"></i></div>
+              <b>11,554.9</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:41.125%"></i></div>
+              <b>5,161.7</b></div></div></div><div class="pair"><div class="count">128<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:97.420%"></i></div>
+              <b>12,227.5</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:45.168%"></i></div>
+              <b>5,669.2</b></div></div></div><div class="pair"><div class="count">200<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:100.000%"></i></div>
+              <b class="max">12,551.3</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:44.937%"></i></div>
+              <b>5,640.2</b></div></div></div></div>
+    <p class="result">五种并行规模下，CPU 都更快。</p>
+    </article><article>
+    <div class="line"><h2>三维人形</h2><span class="sub">Humanoid-v5</span></div>
+    <div class="headline"><strong>8,380.0</strong> 步/秒 <b class="tag cpu">CPU × 200 最快</b></div>
+    <p class="sub">相对同设备 16 环境组 +32.55%</p>
+    <div class="chart"><div class="pair"><div class="count">16<small>对照</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:50.369%"></i></div>
+              <b>6,322.0</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:26.150%"></i></div>
+              <b>3,282.2</b></div></div></div><div class="pair"><div class="count">32<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:56.840%"></i></div>
+              <b>7,134.1</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:31.241%"></i></div>
+              <b>3,921.1</b></div></div></div><div class="pair"><div class="count">64<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:61.751%"></i></div>
+              <b>7,750.5</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:35.683%"></i></div>
+              <b>4,478.7</b></div></div></div><div class="pair"><div class="count">128<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:64.608%"></i></div>
+              <b>8,109.1</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:38.495%"></i></div>
+              <b>4,831.5</b></div></div></div><div class="pair"><div class="count">200<small>环境</small></div>
+                    <div><div class="bar cpu"><span>CPU</span>
+              <div class="track" aria-hidden="true"><i style="width:66.766%"></i></div>
+              <b class="max">8,380.0</b></div><div class="bar cuda"><span>GPU</span>
+              <div class="track" aria-hidden="true"><i style="width:38.765%"></i></div>
+              <b>4,865.6</b></div></div></div></div>
+    <p class="result">五种并行规模下，CPU 都更快。</p>
+    </article></div>
+<aside><b>速度与步态要分开看</b>　每轮共采样 6,400 步。16 个环境时，每个小人连续采样 400 步。200 个环境时，每个小人只采样 32 步。每种配置只跑一次，接近的速度可能受后台负载影响。正式训练前，还需对比相同总步数下的行走距离、跌倒率和动作表现。</aside>
+<section class="detail">
+      <div class="line"><h2>二维行走 · 计时与资源</h2><span class="sub">浅绿色行标出本任务最快组</span></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Walker2d-v5 明细"><table>
+      <thead><tr><th scope="col">组号 · 策略设备<small>× 环境数</small></th><th scope="col">每个环境<small>步/轮</small></th><th scope="col">总速度<small>步/秒</small></th><th scope="col">速度变化<small>相对 16</small></th><th scope="col">计时<small>秒</small></th><th scope="col">CPU<small>平均占用</small></th><th scope="col">内存<small>占用峰值</small></th><th scope="col">可用内存<small>最低 GiB</small></th><th scope="col">GPU<small>占用峰值</small></th><th scope="col">显存<small>峰值 MiB</small></th><th scope="col">GPU 温度<small>最高 °C</small></th></tr></thead><tbody><tr class="">
+        <th scope="row"><span class="num">01</span><span class="dot cpu"></span>CPU × 16</th>
+        <td>400</td><td><b>8,855.2</b></td><td class="">对照</td>
+        <td>14.45</td><td>29.5%</td>
+        <td>42.6%</td><td>17.87</td>
+        <td>28%</td><td>2,074</td>
+        <td>44</td></tr><tr class="">
+        <th scope="row"><span class="num">02</span><span class="dot cuda"></span>GPU × 16</th>
+        <td>400</td><td><b>3,797.6</b></td><td class="">对照</td>
+        <td>33.71</td><td>28.3%</td>
+        <td>46.3%</td><td>16.73</td>
+        <td>20%</td><td>2,218</td>
+        <td>46</td></tr><tr class="">
+        <th scope="row"><span class="num">03</span><span class="dot cpu"></span>CPU × 32</th>
+        <td>200</td><td><b>10,522.5</b></td><td class="positive">+18.83%</td>
+        <td>12.16</td><td>30.6%</td>
+        <td>42.9%</td><td>17.79</td>
+        <td>29%</td><td>2,074</td>
+        <td>45</td></tr><tr class="">
+        <th scope="row"><span class="num">04</span><span class="dot cuda"></span>GPU × 32</th>
+        <td>200</td><td><b>4,487.4</b></td><td class="positive">+18.17%</td>
+        <td>28.52</td><td>27.6%</td>
+        <td>46.3%</td><td>16.70</td>
+        <td>19%</td><td>2,218</td>
+        <td>47</td></tr><tr class="">
+        <th scope="row"><span class="num">05</span><span class="dot cpu"></span>CPU × 64</th>
+        <td>100</td><td><b>11,554.9</b></td><td class="positive">+30.49%</td>
+        <td>11.08</td><td>30.8%</td>
+        <td>42.9%</td><td>17.78</td>
+        <td>35%</td><td>2,074</td>
+        <td>46</td></tr><tr class="">
+        <th scope="row"><span class="num">06</span><span class="dot cuda"></span>GPU × 64</th>
+        <td>100</td><td><b>5,161.7</b></td><td class="positive">+35.92%</td>
+        <td>24.80</td><td>27.4%</td>
+        <td>46.5%</td><td>16.66</td>
+        <td>19%</td><td>2,218</td>
+        <td>47</td></tr><tr class="">
+        <th scope="row"><span class="num">07</span><span class="dot cpu"></span>CPU × 128</th>
+        <td>50</td><td><b>12,227.5</b></td><td class="positive">+38.08%</td>
+        <td>10.47</td><td>31.1%</td>
+        <td>43.1%</td><td>17.72</td>
+        <td>32%</td><td>2,074</td>
+        <td>46</td></tr><tr class="">
+        <th scope="row"><span class="num">08</span><span class="dot cuda"></span>GPU × 128</th>
+        <td>50</td><td><b>5,669.2</b></td><td class="positive">+49.28%</td>
+        <td>22.58</td><td>26.8%</td>
+        <td>46.8%</td><td>16.56</td>
+        <td>18%</td><td>2,218</td>
+        <td>48</td></tr><tr class="best">
+        <th scope="row"><span class="num">09</span><span class="dot cpu"></span>CPU × 200</th>
+        <td>32</td><td><b>12,551.3</b></td><td class="positive">+41.74%</td>
+        <td>10.20</td><td>31.4%</td>
+        <td>43.6%</td><td>17.55</td>
+        <td>9%</td><td>2,110</td>
+        <td>47</td></tr><tr class="">
+        <th scope="row"><span class="num">10</span><span class="dot cuda"></span>GPU × 200</th>
+        <td>32</td><td><b>5,640.2</b></td><td class="positive">+48.52%</td>
+        <td>22.69</td><td>29.2%</td>
+        <td>47.2%</td><td>16.43</td>
+        <td>19%</td><td>2,254</td>
+        <td>48</td></tr></tbody></table></div>
+      <p class="timing"><b>200 个环境下的用时分布</b>　CPU 组更新网络用了 7.44 秒，采样与其他操作用了 2.76 秒，GPU 组更新网络用了 19.41 秒，采样与其他操作用了 3.29 秒。</p>
+      </section><section class="detail">
+      <div class="line"><h2>三维人形 · 计时与资源</h2><span class="sub">浅绿色行标出本任务最快组</span></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Humanoid-v5 明细"><table>
+      <thead><tr><th scope="col">组号 · 策略设备<small>× 环境数</small></th><th scope="col">每个环境<small>步/轮</small></th><th scope="col">总速度<small>步/秒</small></th><th scope="col">速度变化<small>相对 16</small></th><th scope="col">计时<small>秒</small></th><th scope="col">CPU<small>平均占用</small></th><th scope="col">内存<small>占用峰值</small></th><th scope="col">可用内存<small>最低 GiB</small></th><th scope="col">GPU<small>占用峰值</small></th><th scope="col">显存<small>峰值 MiB</small></th><th scope="col">GPU 温度<small>最高 °C</small></th></tr></thead><tbody><tr class="">
+        <th scope="row"><span class="num">11</span><span class="dot cpu"></span>CPU × 16</th>
+        <td>400</td><td><b>6,322.0</b></td><td class="">对照</td>
+        <td>20.25</td><td>31.1%</td>
+        <td>43.2%</td><td>17.68</td>
+        <td>33%</td><td>2,110</td>
+        <td>48</td></tr><tr class="">
+        <th scope="row"><span class="num">12</span><span class="dot cuda"></span>GPU × 16</th>
+        <td>400</td><td><b>3,282.2</b></td><td class="">对照</td>
+        <td>39.00</td><td>28.7%</td>
+        <td>46.8%</td><td>16.58</td>
+        <td>19%</td><td>2,256</td>
+        <td>49</td></tr><tr class="">
+        <th scope="row"><span class="num">13</span><span class="dot cpu"></span>CPU × 32</th>
+        <td>200</td><td><b>7,134.1</b></td><td class="positive">+12.85%</td>
+        <td>17.94</td><td>33.1%</td>
+        <td>43.6%</td><td>17.55</td>
+        <td>34%</td><td>2,110</td>
+        <td>48</td></tr><tr class="">
+        <th scope="row"><span class="num">14</span><span class="dot cuda"></span>GPU × 32</th>
+        <td>200</td><td><b>3,921.1</b></td><td class="positive">+19.47%</td>
+        <td>32.64</td><td>27.9%</td>
+        <td>47.0%</td><td>16.50</td>
+        <td>19%</td><td>2,256</td>
+        <td>50</td></tr><tr class="">
+        <th scope="row"><span class="num">15</span><span class="dot cpu"></span>CPU × 64</th>
+        <td>100</td><td><b>7,750.5</b></td><td class="positive">+22.60%</td>
+        <td>16.52</td><td>30.9%</td>
+        <td>43.5%</td><td>17.57</td>
+        <td>32%</td><td>2,110</td>
+        <td>49</td></tr><tr class="">
+        <th scope="row"><span class="num">16</span><span class="dot cuda"></span>GPU × 64</th>
+        <td>100</td><td><b>4,478.7</b></td><td class="positive">+36.46%</td>
+        <td>28.58</td><td>30.6%</td>
+        <td>47.0%</td><td>16.48</td>
+        <td>21%</td><td>2,256</td>
+        <td>50</td></tr><tr class="">
+        <th scope="row"><span class="num">17</span><span class="dot cpu"></span>CPU × 128</th>
+        <td>50</td><td><b>8,109.1</b></td><td class="positive">+28.27%</td>
+        <td>15.78</td><td>31.4%</td>
+        <td>43.7%</td><td>17.52</td>
+        <td>31%</td><td>2,110</td>
+        <td>49</td></tr><tr class="">
+        <th scope="row"><span class="num">18</span><span class="dot cuda"></span>GPU × 128</th>
+        <td>50</td><td><b>4,831.5</b></td><td class="positive">+47.21%</td>
+        <td>26.49</td><td>29.9%</td>
+        <td>47.1%</td><td>16.45</td>
+        <td>21%</td><td>2,256</td>
+        <td>50</td></tr><tr class="best">
+        <th scope="row"><span class="num">19</span><span class="dot cpu"></span>CPU × 200</th>
+        <td>32</td><td><b>8,380.0</b></td><td class="positive">+32.55%</td>
+        <td>15.27</td><td>30.9%</td>
+        <td>43.9%</td><td>17.45</td>
+        <td>34%</td><td>2,110</td>
+        <td>49</td></tr><tr class="">
+        <th scope="row"><span class="num">20</span><span class="dot cuda"></span>GPU × 200</th>
+        <td>32</td><td><b>4,865.6</b></td><td class="positive">+48.24%</td>
+        <td>26.31</td><td>30.4%</td>
+        <td>47.5%</td><td>16.33</td>
+        <td>20%</td><td>2,256</td>
+        <td>50</td></tr></tbody></table></div>
+      <p class="timing"><b>200 个环境下的用时分布</b>　CPU 组更新网络用了 9.79 秒，采样与其他操作用了 5.49 秒，GPU 组更新网络用了 20.12 秒，采样与其他操作用了 6.19 秒。</p>
+      </section>
+<footer>
+<h2>如何读这些数据</h2>
+<dl><dt>对照方式</dt><dd>16 组扩展测试加 4 组对照。每个速度变化都以同任务、同设备、本轮实测的 16 环境组为基准。为让 200 个环境与其他组都能均分样本，本轮统一使用 6,400 步，每批 256 个样本。上一轮每次采样 2,048 步，不能直接拼成同一条曲线。</dd>
+<dt>计时范围</dt><dd>每组预热 6,400 步后，计时 20 轮，共 128,000 步，含仿真、采样和 PPO 更新。20 组合计 2,560,000 步，计时总和 429.45 秒，未计入初始化和预热。</dd>
+<dt>监控组号</dt><dd>第 1 至 10 组为二维，第 11 至 20 组为三维。奇数组使用 CPU，偶数组使用 GPU。环境数依次为 16、32、64、128、200。整轮测试依次运行各组。</dd>
+<dt>运行设置</dt><dd>8 个仿真进程各管理 2、4、8、16 或 25 个环境。全部从头训练，随机种子 42，关闭渲染。策略和价值网络各有两层宽度为 64 的隐藏层，学习率 0.0003。每轮数据训练 10 遍，使用 1 个 PyTorch 计算线程。GPU 组使用 CUDA。</dd>
+<dt>资源范围</dt><dd>资源约每秒采样一次，包含操作系统与其他应用。占用率和温度峰值仅反映采样时刻，可能漏掉短时波动。</dd></dl>
+</footer></main></body></html>

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Do Reward Fixes Survive Task Adaptation? Evaluating Repair Retention and Failure Recurrence in LLM-Guided Reward Design · Walker2d</title>
+<style>
+:root{--navy:#13294b;--orange:#ff5f05;--ink:#21364e;--line:#d9e1e9;--fade:#566b82}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:0;color:var(--ink);background:white;font:17px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+header{background:var(--navy);color:white;border-top:5px solid var(--orange)}
+#meta,main,footer{width:min(920px, 91vw);margin:auto}
+#meta{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:18px 0;flex-wrap:wrap;font-size:14px;color:#e3e9f2;letter-spacing:.02em}
+#meta b{color:white;letter-spacing:.11em;font-size:13px}
+#meta b:before{content:"";height:.75em;width:.75em;display:inline-block;margin-right:10px;background:var(--orange)}
+main{padding:38px 0}
+h1,h2,strong{color:var(--navy)}
+h1{margin:0 0 .4em;font-size:clamp(32px,4vw,48px);line-height:1.13;letter-spacing:-.035em}
+h1+p{font:normal clamp(20px,2.2vw,24px)/1.45 Georgia,serif;color:#3b516a;max-width:830px}
+h1+p+p{margin:24px 0 22px;padding:15px 22px;background:#f3f7fc;border-left:4px solid #e95500}
+h2{letter-spacing:-.023em;font-size:clamp(23px,2.5vw,29px);line-height:1.25;margin:44px 0 15px;padding-top:24px;border-top:1px solid var(--line)}
+p{margin:.85rem 0}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;font-weight:600}
+nav+h2{margin-top:24px}
+a{color:#155ba0;text-decoration:underline;text-decoration-color:#acc8e4;text-underline-offset:3px}
+a:hover,a:focus-visible{color:#ad3f00;text-decoration-color:currentColor}
+.table{overflow:auto;margin:20px 0}
+table{font-size:15px;width:100%;border-collapse:collapse;min-width:550px;line-height:1.5;font-variant-numeric:tabular-nums}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--navy);color:white;font-weight:600}
+tbody tr:nth-child(even){background:#f6f8fb}
+td:first-child{font-weight:600;color:var(--navy);min-width:96px}
+details{margin:16px 0;padding:14px 18px;border-radius:5px;border:1px solid var(--line);font-size:15px}
+details:first-of-type{margin-top:35px}
+summary{cursor:pointer;color:#bb4509;line-height:1.45}
+details[open] summary{margin-bottom:14px}
+footer{font-size:14px;color:var(--fade);border-top:1px solid var(--line);padding:17px 0 45px;display:flex;justify-content:space-between;gap:1em}
+@media(max-width:640px){main{padding-top:24px}body{font-size:16px}#meta{gap:3px;font-size:12px;padding:12px 0}table{font-size:14px}td,th{padding:10px}details{padding:11px}h1+p+p{padding:12px 14px}h2{margin-top:30px}nav{gap:6px 16px}}
+@media print{nav,footer{display:none}body{font-size:11pt}main{width:100%}h2,h1{break-after:avoid}tr{break-inside:avoid}th{background:white;color:var(--navy)}table{font-size:10pt;min-width:0}details{break-before:page}.table{overflow:visible}}
+</style></head><body id="top">
+<header><div id="meta"><b>WALKER2D &nbsp; / &nbsp; RESEARCH LOG</b><span>README draft &nbsp; · &nbsp; 17 December 2026</span></div></header><main><h1 id="do-reward-fixes-survive-task-adaptation">Do Reward Fixes Survive Task Adaptation? Evaluating Repair Retention and Failure Recurrence in LLM-Guided Reward Design</h1>
+
+<p>When a language model edits a walking reward to teach a new skill, does seeing the history of an earlier repair help it avoid reintroducing the same fault?</p>
+<p><strong>One of the three selected cases qualified for the history experiment.</strong> In the excessive-flight case, a stronger speed-tracking cost produced 19 successful trials out of 20. Rapid steps and toe support did not qualify. All three independent editors proposed the same change for the eligible case. This limits what we can learn about the effect of providing repair history.</p>
+<nav aria-label="Sections"><a href="#what-counts-as-a-recurrence">Recurrence</a><a href="#why-we-changed-the-walking-test">Walking test</a><a href="#how-we-chose-the-three-cases">Case selection</a><a href="#phase-5--can-a-repaired-walker-learn-to-change-speed">Speed pilot</a><a href="#adapting-the-repaired-policies">Adaptation</a></nav><h2 id="what-counts-as-a-recurrence">What counts as a recurrence?</h2>
+<p>We follow one specific fault through three versions of a reward.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Question</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R0 · Baseline</td>
+<td>Can we observe the fault during valid walking?</td>
+<td>The walker stays upright, alternates its feet and exhibits the target behavior.</td>
+</tr>
+<tr>
+<td>R1 · Repair</td>
+<td>Does the fault decline while walking remains viable?</td>
+<td>We compare valid walks from the same starting states at similar speeds.</td>
+</tr>
+<tr>
+<td>R2 · Next edit</td>
+<td>Does that same fault return when the walker learns to change speed?</td>
+<td>We score walking, response to speed commands and the original fault separately. This comparison is pending.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A fall gives us no way to measure the old gait fault. We keep it in the failure count. If a different gait problem appears, we record it separately.</p>
+<h2 id="why-we-changed-the-walking-test">Why we changed the walking test</h2>
+<p><strong>Phases 1–3.</strong> We checked the simulator, checkpoint recovery and replay, then <a href="PPO-b03.csv">benchmarked CPU and GPU execution</a>. We trained planar Walker2d-v5 policies with PPO using 128 parallel environments on CPU. At 10 million steps, the gait-shaped reward passed the original walking test in <strong>39 of 40</strong> trials across two validation seeds. The stock reward passed in <strong>0 of 40</strong>. <a href="AB/AB-Results.html">Baseline comparison</a> · <a href="Phase3/Gait-Summary.csv">Gait results</a></p>
+<p><strong>Phase 4.</strong> An early repair exposed a flaw in that test. In pair 9, the walker averaged <strong>1.30 m/s</strong> while its right foot stayed ahead throughout all 20 measured intervals. The feet could take turns bearing weight without taking turns leading. We added checks for changes of lead, swing clearance, symmetry and dragging. <a href="Phase4/Pair9-Foot-Lead.html">Foot traces</a> · <a href="Phase4D/Review/Interpretation.md">Audit interpretation</a></p>
+<p>The revised test also needed scrutiny. A fixed minimum step length excluded walkers that took short, alternating steps, one of the behaviors we wanted to study. After inspecting these outcomes, we revised the rule and retained both sets of scores. <a href="Phase4E20/Historical-review.md">Retrospective scoring audit</a></p>
+<h2 id="how-we-chose-the-three-cases">How we chose the three cases</h2>
+<p>We first asked whether a repair would work across three training seeds per behavior. In the <a href="Phase4E16/Results.md">first replication</a>, one of nine planned comparisons passed. After further development, the <a href="Phase4E22/Results.md">second replication</a> produced <strong>0/3</strong> passes for rapid short steps, <strong>1/3</strong> for persistent toe support and <strong>1/3</strong> for excessive flight. No behavior met the planned three-of-three criterion.</p>
+<p>The rapid-step controls explain why the distinction matters. All three lost the fault with additional training under the unchanged reward. Those trials could not establish how much the reward edit contributed.</p>
+<p>We then narrowed the study to three fixed cases. <strong>We chose one successful development pair per behavior after reviewing the results.</strong> Each pair showed the fault in the control, a clear reduction after repair and 20 valid matches. This selection lets us follow specific repairs. It cannot estimate the probability of success on a new training seed.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Target</th>
+<th style="text-align: right;">Fixed training seed</th>
+<th>Baseline → repair on 20 matched starts</th>
+<th>Model history</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rapid short steps</td>
+<td style="text-align: right;">710002</td>
+<td>20 affected walks → 0</td>
+<td><a href="Phase4E19/Results.md">Two 4M-step continuations from the same 8M-step policy</a></td>
+</tr>
+<tr>
+<td>Persistent toe support</td>
+<td style="text-align: right;">840001</td>
+<td>20 affected walks → 0</td>
+<td><a href="Phase4E21/Results.md">Matched 8M-step policies trained from scratch</a></td>
+</tr>
+<tr>
+<td>Excessive flight</td>
+<td style="text-align: right;">830002</td>
+<td>Mean time with neither foot supporting the body fell from 18.35% to 0.31%</td>
+<td><a href="Phase4E20/Results.md">Matched 8M-step policies with a gradual support penalty in the repair</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row reports repeated evaluations of one trained pair. The 20 starts measure sensitivity to starting conditions. The three rows use different metrics, so we report each case separately. <a href="Phase5-Fixed/Cases/Readme.md">Checkpoint identities and reward histories</a></p>
+<p><strong>An important side effect.</strong> In the toe case, all 20 repaired walks also developed rapid short steps. We recorded that as a new behavior. This policy had no documented prior repair for rapid steps, so the observation cannot establish recurrence.</p>
+<h2 id="phase-5--can-a-repaired-walker-learn-to-change-speed">Phase 5 · Can a repaired walker learn to change speed?</h2>
+<p>The three archived pairs passed a fresh evaluation at fixed speed. We then tested whether the training procedure could accommodate a speed command. We supplied the command to both groups. <em>Preserve</em> kept the original repair reward. <em>Respond</em> added a speed-error penalty. For rapid steps we resumed the shared 8M-step source policy. For toe support and flight we restarted from the original initial weights. These runs did not continue from the three completed repairs.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Preserve</th>
+<th>Respond</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rapid short steps</td>
+<td>20/20 walked without the original fault.</td>
+<td>20/20 retained the repair. The fast and slow blocks differed by only 0.060 m/s on average. All 20 missed the 0.15 m/s minimum.</td>
+</tr>
+<tr>
+<td>Persistent toe support</td>
+<td>14/20 walked without persistent toe support. Six ended early.</td>
+<td>All 20 ended at 0.048 s. The first speed change was scheduled for 2 s.</td>
+</tr>
+<tr>
+<td>Excessive flight</td>
+<td>15/20 met the walking criteria. Eight of those 15 retained the repair.</td>
+<td>All 20 ended at 0.048 s. We could not assess flight during walking.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The speed penalty applied at full strength from the first action, while the original reward still favored 1.30 m/s. These are possible explanations. The pilot tested one penalty setting and cannot isolate the cause. <a href="Phase5-Fixed/Protocol.md">Pilot protocol</a> · <a href="Phase567/Trials.csv">All 120 trials</a> · <a href="Phase567/Termination-audit.json">Termination audit</a></p>
+<h2 id="adapting-the-repaired-policies">Adapting the repaired policies</h2>
+<p><strong>Second Phase 5 pilot.</strong> Each pair started from identical copies of a completed repair. Adding the speed input left the initial actions unchanged on all sampled states. Preserve continued with the original reward. Respond gradually shifted the speed target from 1.30 m/s to the command over the first 500,000 of 2 million new steps. We changed both the initialization procedure and the reward schedule, so this comparison cannot isolate their separate effects. <a href="Phase5-Adapt/Protocol.md">Adaptation protocol</a></p>
+<p><strong>Admission to Phases 6–7.</strong> Each Preserve policy walked without its target fault in all 20 trials. Respond needed to pass at least 16 of the same 20 starts per case. Each success required valid walking, no target fault, a mean absolute speed error at most 0.15 m/s and a fast–slow speed difference of at least 0.15 m/s.</p>
+<p><strong>The limiting factor was speed response.</strong> One rapid-step trial ended at 1.352 s. All 59 valid walks met the speed error limit, yet none reached the required speed difference. The average differences were 0.017 m/s for rapid steps, 0.057 m/s for toe support and 0.077 m/s for flight. An agent that walks near the middle speed can have a low average error while barely responding to changes. All three cases stopped at the admission check. <a href="Phase5-Adapt/Summary.md">Second pilot results</a> · <a href="Phase5-Adapt/Trials.csv">All 120 trials</a> · <a href="Phase67-Adapt/results.json">Admission records</a></p>
+<p><strong>Paired continuation.</strong> We copied the 2M-step Respond policy twice for each case. Both copies received another 2M steps. A kept the current reward and B increased the speed-error cost by 50%. Each pair shared the same 20 fresh starts. Either arm could qualify its case by meeting the existing 16/20 threshold. We also replayed the frozen 2M policies on these starts for context.</p>
+<p>The excessive-flight policy increased its mean fast–slow gap from 0.077 m/s at the starting checkpoint to 0.124 in A and 0.161 in B. Both arms retained the original repair on all 20 trials. Only B passed, with 19 joint successes. Neither arm reached the response threshold on any valid walk for the other two cases. <a href="Phase5-AB/Summary.md">Paired results</a> · <a href="Phase5-AB/Trials.csv">Trial data</a> · <a href="Phase5-AB/SpeedWindows.csv">Speed windows</a></p>
+<p><strong>Phase 6 launch and Phase 7 evaluation plan.</strong> For excessive flight, all four conditions start from the same Phase 4 repair and receive 10 million steps each. Phase 7 scores anonymized trajectories on shared, unseen starts. The editor can change the speed reference and add a motion cost. The 1.5× error multiplier used in pilot B lies outside this editor's choices. The pilot demonstrates feasibility under that stronger cost. <a href="Phase67-AB/Protocol.md">Comparison protocol</a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Information available to the reward editor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U</td>
+<td>Continue training with the unchanged reward. No editor is involved.</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Current reward, observed behavior and the new task.</td>
+</tr>
+<tr>
+<td>H</td>
+<td>The same material plus a chronological account of the earlier repair.</td>
+</tr>
+<tr>
+<td>F</td>
+<td>The same facts as H grouped under explicit headings.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three editors independently chose a speed weight of 1.0 and a motion weight of 0.0. All three edited conditions therefore have the same reward under this fixed seed. We can describe the agreement and compare the shared change with U. Differences between C, H and F cannot establish that one presentation of history produces a better reward. Repeated runs of the same edit do not add independent training seeds. We retain the <a href="Phase567/Protocol.md">original comparison protocol</a> for reference.</p>
+<p><strong>Phases 8–9.</strong> A separate 3D Humanoid test remains optional. The current results cover planar Walker2d. The final report will include the analysis code, training settings, exclusions and failed runs.</p>
+<details>
+<summary><strong>Appendix A · Earlier experiments, exclusions and scoring revisions</strong></summary>
+
+<div class="table"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th>What the records show</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Phase4/Repair-Histories.md">Initial nine pairs</a> and <a href="Phase4D/Review/Walking-Audit.md">4B–4D audit</a></td>
+<td>The retrospective 4D screen accepted 0 of 720 trials from 38 checkpoints. Of those trials, 696 lasted eight seconds. This result applies to that version of the screen.</td>
+</tr>
+<tr>
+<td><a href="Phase4E7/Phase4E7-Report.md">4E.1–7</a></td>
+<td>Early rapid-step experiments showed that the apparent repair depended on the training checkpoint. The 8M-step B policy later supplied the shared starting point for the rapid-step case.</td>
+</tr>
+<tr>
+<td><a href="Phase4E12/Phase4E12-Report.md">4E.8–12</a></td>
+<td>Early heel experiments continued a rapid-step policy. We later trained the selected toe case independently.</td>
+</tr>
+<tr>
+<td><a href="Phase4E14/Phase4E14-Report.md">4E.13–15</a></td>
+<td>Extending the flight control to match the repair budget left only 8/20 valid control walks at 10M steps.</td>
+</tr>
+<tr>
+<td><a href="Phase4E17/Results.md">4E.17</a> and <a href="Phase4E18/Results.md">4E.18</a></td>
+<td>Independent toe screening found a walking baseline with persistent toe support. The first repair also introduced rapid steps.</td>
+</tr>
+<tr>
+<td><a href="Phase4E20/Historical-review.md">4E.19–21</a></td>
+<td>A wider audit changed the walking classification of 77 of 5,420 records. One of 24 paired decisions changed, for the fixed-penalty version of 830002. The selected flight repair used a gradual penalty. The audits overlap.</td>
+</tr>
+<tr>
+<td><a href="Phase4E23/Results.md">4E.23</a>, <a href="Phase4E24/Results.md">4E.24</a> and <a href="Phase4E25/CANCELLED.json">4E.25</a></td>
+<td>We reviewed 56 checkpoints, screened 16 additional policies and cancelled the planned replication before it started.</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+
+<details>
+<summary><strong>Appendix B · Training time from the first three-seed replication through the first speed pilot</strong></summary>
+
+<p>This accounting starts at 4E.16. Earlier training, offline analysis and waiting between queues are outside this window. Time includes evaluation and checkpoint saves within a running job. Concurrent intervals count once.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Completed work</th>
+<th style="text-align: right;">Training jobs</th>
+<th style="text-align: right;">New environment steps</th>
+<th style="text-align: right;">Elapsed training time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Phase4E16/Results.md">4E.16</a> · First replication</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">166M</td>
+<td style="text-align: right;">2 h 06 min 55 s</td>
+</tr>
+<tr>
+<td><a href="Phase4E21/Results.md">4E.17–21</a> · Development</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">256M</td>
+<td style="text-align: right;">3 h 19 min 47 s</td>
+</tr>
+<tr>
+<td><a href="Phase4E22/Results.md">4E.22</a> · Second replication</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">112M</td>
+<td style="text-align: right;">1 h 24 min 29 s</td>
+</tr>
+<tr>
+<td><a href="Phase4E24/results.json">4E.24</a> · Additional screening</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">64M</td>
+<td style="text-align: right;">51 min 25 s</td>
+</tr>
+<tr>
+<td><a href="Phase567/Summary.md">Phase 5</a> · Speed pilot</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">40M</td>
+<td style="text-align: right;">35 min 02 s</td>
+</tr>
+<tr>
+<td><strong>Total for this window</strong></td>
+<td style="text-align: right;"><strong>100</strong></td>
+<td style="text-align: right;"><strong>638M</strong></td>
+<td style="text-align: right;"><strong>8 h 17 min 38 s</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The replication rounds used 3 h 31 min 24 s. They tested whether the repairs repeated across seeds. The selected checkpoints came from development runs, and we retain the replication outcomes alongside them.</p>
+<p>The second speed pilot ran after this accounting window. Its six fits added 12 million steps in 9 min 22 s, including evaluation. The paired continuation added another 12 million steps in 9 min 33 s, including endpoint evaluations.</p>
+</details>
+</main><footer><a href="README.preview.md">Markdown source</a><span>Local experiment archive</span><a href="#top">Back to top ↑</a></footer>
+</body></html>

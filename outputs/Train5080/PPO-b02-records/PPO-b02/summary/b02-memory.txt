@@ -1,0 +1,15 @@
+固件上报的系统内存合计   32 GiB
+Windows 可管理的总内存   31.13 GiB
+
+主板内存槽记录（SMBIOS 3.6）
+主板上报槽位数 4
+已映射容量 32.0 GiB
+   P0 CHANNEL A DIMM 0     未识别到内存
+   P0 CHANNEL A DIMM 1     16 GiB
+   P0 CHANNEL B DIMM 0     未识别到内存
+   P0 CHANNEL B DIMM 1     16 GiB
+已识别的内存条数 2
+
+显卡显存（单独统计）
+NVIDIA GeForce RTX 5080, 16303 MiB
+以上是固件和系统的报告，无法仅凭软件判断实际插入的条数。

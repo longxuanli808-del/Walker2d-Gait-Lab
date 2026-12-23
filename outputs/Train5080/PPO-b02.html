@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPO 并行基准测试 · 32 GB · b02</title><style>
+*{box-sizing:border-box}
+:root{--ink:#173347;--muted:#53697a;--line:#dce6eb;--paper:#fff}
+html{background:#f1f5f7;color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p,dl,dd{margin:0}main{max-width:1190px;margin:auto;padding:34px 24px}
+header,article,section,footer{background:var(--paper);padding:23px 25px;border:1px solid var(--line);border-radius:16px}
+header{color:#fff;background:linear-gradient(105deg,#132f43,#1d485d);padding:28px 32px;border:none}
+.brand{color:#8ae7d7;font-weight:650;font-size:13px;letter-spacing:1px}
+header p{color:#cae3ed;font-size:14px}h1{font-size:clamp(24px,4vw,34px);margin:5px 0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:1px solid #ffffff3a;padding-top:16px;margin-top:16px;color:#dcecf5;font-size:14px}
+.metrics strong{display:block;color:white;font-size:clamp(19px,2.5vw,25px);font-weight:650}
+.guide{margin:19px auto 15px;color:#344d60}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+h2{font-size:20px}.line,.headline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.line{justify-content:space-between}.sub,small{color:var(--muted);font-size:13px}
+.headline{font-size:14px;margin:8px 0 2px}.headline strong{font-size:30px;line-height:1.3}
+.cpu{--color:#006b64;--pale:#def6f0}.cuda{--color:#334fa2;--pale:#e8edff}
+.tag{color:var(--color);background:var(--pale);font-size:13px;border-radius:16px;padding:4px 10px;margin-left:auto}
+.chart{margin:17px 0 12px}.pair{border-top:1px solid var(--line);padding:9px 0;display:grid;align-items:center;grid-template-columns:46px 1fr;gap:12px}
+.count{font-size:17px;font-weight:700;line-height:1.4;text-align:center}.count small{display:block;font-weight:500;font-size:12px}
+.bar{display:grid;grid-template-columns:32px 1fr 75px;align-items:center;gap:8px;font-size:14px}
+.bar span{color:var(--color);font-weight:700;font-size:12px}.bar b{text-align:right;font-weight:550}.bar .max{font-weight:780;color:var(--color)}
+.track{background:#eef3f6;border-radius:3px}.track i{display:block;height:10px;background:var(--color);border-radius:3px}
+.result{padding-top:12px;border-top:1px solid var(--line);font-weight:600;font-size:14px}
+aside{border-left:3px solid #6190a5;padding:4px 14px;color:#365166;margin:18px 0 24px;font-size:14px}
+.detail,footer{margin-top:18px}.scroll{margin-top:16px;overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:9px 8px;border-bottom:1px solid #e0e8ed}th{background:#fff;font-weight:600}
+thead th{font-size:13px;color:#365166;background:#f3f7fa}thead small{display:block;font-size:12px;font-weight:500}
+th:first-child{position:sticky;left:0;text-align:left}tbody tr:nth-child(2n+1) :is(td,th){border-bottom-color:#f1f4f7}
+.best :is(td,th){background:#e2f6ee}tbody tr:hover :is(td,th){background:#edf3fa}
+.dot{display:inline-block;background:var(--color);margin-right:7px;width:8px;height:8px;border-radius:50%}
+.num{color:#53697a;font-weight:500;margin-right:10px;font-size:.9em}.timing{font-size:13px;color:#425a6d;margin-top:10px}
+.positive{color:#007364}.negative{color:#a43c19}
+dl{display:grid;grid-template-columns:90px 1fr;gap:12px 20px;font-size:14px;margin-top:14px}
+dt{font-weight:700}dd{color:#425a6d}
+@media(max-width:850px){
+main{padding:14px 10px}header,section,footer,article{padding:16px}.grid{grid-template-columns:1fr}
+.metrics{grid-template-columns:1fr 1fr}.headline strong{font-size:26px}
+.pair{grid-template-columns:34px 1fr;gap:8px}.bar{gap:6px;grid-template-columns:29px 1fr 68px;font-size:13px}
+dl{grid-template-columns:1fr;gap:4px}dt{margin-top:6px}.tag{margin-left:0}}
+@media print{
+@page{size:A4 landscape;margin:9mm}
+html{background:white;font-size:12px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{padding:0;max-width:none}header,article,section,footer{padding:10px 18px}
+h1{font-size:24px}h2{font-size:17px}.metrics{margin-top:9px;padding-top:9px}.metrics strong,.headline strong{font-size:20px}
+.guide,aside{margin:10px 0;font-size:12px}.pair{padding:4px 0}.chart{margin:9px 0}.result{padding-top:6px}
+.grid+.detail,aside+.detail{break-before:page;margin-top:0}.detail,footer{border:none;padding:0;margin-top:10px}
+.scroll{margin-top:5px;overflow:visible}table,thead th,thead small,dl{font-size:11px}
+th,td{padding:2px 7px}th:first-child{position:static}dl{gap:4px 10px;margin-top:5px}
+}
+
+.bar{grid-template-columns:32px 1fr 88px}
+</style></head><body><main><header><div class="brand">PPO　/　MuJoCo　 ·　台式机实测　B02</div>
+<h1>行走仿真与训练速度</h1><p>Ryzen 7 9800X3D　·　GeForce RTX 5080　·　32 GB 内存</p>
+<div class="metrics"><div>16 组累计计时<strong>471.39 秒</strong></div>
+<div>最低可用内存<strong>17.71 GiB</strong></div>
+<div>内存占用峰值<strong>43.1%</strong></div>
+<div>GPU 最高温度<strong>47 °C</strong></div></div></header>
+<p class="guide">条形长度表示每秒完成的环境总步数，两张图刻度相同。CPU 和 GPU 表示策略计算使用的设备，物理仿真均在 CPU 上运行。</p>
+<div class="grid"><article><div class="line"><h2>二维行走</h2><span class="sub">Walker2d-v5</span></div>
+<div class="headline"><strong>9,034.27</strong> 步/秒 <b class="tag cpu">CPU × 16 最快</b></div>
+<div class="chart"><div class="pair"><div class="count">1<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:31.379%"></i></div><b>2,834.84</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:8.313%"></i></div><b>751.06</b></div></div></div><div class="pair"><div class="count">4<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:56.182%"></i></div><b>5,075.64</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:20.479%"></i></div><b>1,850.16</b></div></div></div><div class="pair"><div class="count">8<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:78.338%"></i></div><b>7,077.24</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:30.617%"></i></div><b>2,766.05</b></div></div></div><div class="pair"><div class="count">16<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:100.000%"></i></div><b>9,034.27</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:40.645%"></i></div><b>3,671.98</b></div></div></div></div>
+<p class="result">按最快组的速度估算，每百万步约需 1.84 分钟。</p></article><article><div class="line"><h2>三维人形</h2><span class="sub">Humanoid-v5</span></div>
+<div class="headline"><strong>6,402.05</strong> 步/秒 <b class="tag cpu">CPU × 16 最快</b></div>
+<div class="chart"><div class="pair"><div class="count">1<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:22.343%"></i></div><b>2,018.51</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:7.514%"></i></div><b>678.86</b></div></div></div><div class="pair"><div class="count">4<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:41.979%"></i></div><b>3,792.45</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:18.457%"></i></div><b>1,667.44</b></div></div></div><div class="pair"><div class="count">8<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:57.962%"></i></div><b>5,236.41</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:26.989%"></i></div><b>2,438.22</b></div></div></div><div class="pair"><div class="count">16<small>环境</small></div><div><div class="bar cpu"><span>CPU</span><div class="track" aria-hidden="true"><i style="width:70.864%"></i></div><b>6,402.05</b></div><div class="bar cuda"><span>GPU</span><div class="track" aria-hidden="true"><i style="width:37.373%"></i></div><b>3,376.39</b></div></div></div></div>
+<p class="result">按最快组的速度估算，每百万步约需 2.60 分钟。</p></article></div>
+<aside>每组只跑一次。速度估算不含初始化、预热、评估、录像和保存。短时测速无法判断行走质量或长期收敛表现。</aside>
+<section class="detail"><div class="line"><h2>二维行走 · 计时与资源</h2><span class="sub">浅绿色行标出本任务最快组</span></div>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">组号 · 设备 × 环境</th><th scope="col">步/秒</th><th scope="col">计时<br>秒</th><th scope="col">CPU 均值<br>%</th><th scope="col">内存峰值<br>%</th><th scope="col">可用最低<br>GiB</th><th scope="col">GPU 峰值<br>%</th><th scope="col">显存峰值<br>MiB</th><th scope="col">GPU 最高<br>℃</th><th scope="col">张量峰值<br>MiB</th></tr></thead><tbody><tr class=""><th scope="row"><span class="num">1</span><span class="dot cpu"></span>CPU × 1</th>
+<td><b>2,834.84</b></td><td>23.12</td><td>17.65</td><td>34.2</td><td>20.48</td>
+<td>35</td><td>1,989</td><td>33</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">2</span><span class="dot cuda"></span>GPU × 1</th>
+<td><b>751.06</b></td><td>87.26</td><td>23.18</td><td>38.8</td><td>19.05</td>
+<td>18</td><td>2,180</td><td>38</td><td>64.66</td></tr><tr class=""><th scope="row"><span class="num">3</span><span class="dot cpu"></span>CPU × 4</th>
+<td><b>5,075.64</b></td><td>12.91</td><td>20.39</td><td>35.5</td><td>20.09</td>
+<td>9</td><td>2,036</td><td>37</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">4</span><span class="dot cuda"></span>GPU × 4</th>
+<td><b>1,850.16</b></td><td>35.42</td><td>23.18</td><td>39.1</td><td>18.95</td>
+<td>19</td><td>2,180</td><td>40</td><td>64.66</td></tr><tr class=""><th scope="row"><span class="num">5</span><span class="dot cpu"></span>CPU × 8</th>
+<td><b>7,077.24</b></td><td>9.26</td><td>23.56</td><td>35.9</td><td>19.95</td>
+<td>9</td><td>2,036</td><td>39</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">6</span><span class="dot cuda"></span>GPU × 8</th>
+<td><b>2,766.05</b></td><td>23.69</td><td>25.25</td><td>39.5</td><td>18.83</td>
+<td>19</td><td>2,180</td><td>41</td><td>64.66</td></tr><tr class="best"><th scope="row"><span class="num">7</span><span class="dot cpu"></span>CPU × 16</th>
+<td><b>9,034.27</b></td><td>7.25</td><td>29.37</td><td>36.3</td><td>19.84</td>
+<td>8</td><td>2,036</td><td>40</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">8</span><span class="dot cuda"></span>GPU × 16</th>
+<td><b>3,671.98</b></td><td>17.85</td><td>24.74</td><td>39.8</td><td>18.73</td>
+<td>19</td><td>2,180</td><td>41</td><td>64.66</td></tr></tbody></table></div></section><section class="detail"><div class="line"><h2>三维人形 · 计时与资源</h2><span class="sub">浅绿色行标出本任务最快组</span></div>
+<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">组号 · 设备 × 环境</th><th scope="col">步/秒</th><th scope="col">计时<br>秒</th><th scope="col">CPU 均值<br>%</th><th scope="col">内存峰值<br>%</th><th scope="col">可用最低<br>GiB</th><th scope="col">GPU 峰值<br>%</th><th scope="col">显存峰值<br>MiB</th><th scope="col">GPU 最高<br>℃</th><th scope="col">张量峰值<br>MiB</th></tr></thead><tbody><tr class=""><th scope="row"><span class="num">9</span><span class="dot cpu"></span>CPU × 1</th>
+<td><b>2,018.51</b></td><td>32.47</td><td>18.53</td><td>35.5</td><td>20.06</td>
+<td>55</td><td>2,036</td><td>41</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">10</span><span class="dot cuda"></span>GPU × 1</th>
+<td><b>678.86</b></td><td>96.54</td><td>23.36</td><td>43.1</td><td>17.71</td>
+<td>20</td><td>2,182</td><td>44</td><td>66.31</td></tr><tr class=""><th scope="row"><span class="num">11</span><span class="dot cpu"></span>CPU × 4</th>
+<td><b>3,792.45</b></td><td>17.28</td><td>23.54</td><td>38.2</td><td>19.25</td>
+<td>10</td><td>2,036</td><td>44</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">12</span><span class="dot cuda"></span>GPU × 4</th>
+<td><b>1,667.44</b></td><td>39.30</td><td>22.90</td><td>41.6</td><td>18.18</td>
+<td>19</td><td>2,182</td><td>46</td><td>66.32</td></tr><tr class=""><th scope="row"><span class="num">13</span><span class="dot cpu"></span>CPU × 8</th>
+<td><b>5,236.41</b></td><td>12.52</td><td>26.65</td><td>38.4</td><td>19.18</td>
+<td>8</td><td>2,036</td><td>45</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">14</span><span class="dot cuda"></span>GPU × 8</th>
+<td><b>2,438.22</b></td><td>26.88</td><td>25.25</td><td>41.9</td><td>18.09</td>
+<td>19</td><td>2,182</td><td>46</td><td>66.33</td></tr><tr class="best"><th scope="row"><span class="num">15</span><span class="dot cpu"></span>CPU × 16</th>
+<td><b>6,402.05</b></td><td>10.24</td><td>30.11</td><td>38.5</td><td>19.15</td>
+<td>8</td><td>2,036</td><td>46</td><td>—</td></tr><tr class=""><th scope="row"><span class="num">16</span><span class="dot cuda"></span>GPU × 16</th>
+<td><b>3,376.39</b></td><td>19.41</td><td>27.13</td><td>42.2</td><td>17.98</td>
+<td>18</td><td>2,182</td><td>47</td><td>66.35</td></tr></tbody></table></div></section>
+<footer><h2>测量方法</h2><dl>
+<dt>计时范围</dt><dd>每组独立初始化，先预热 2,048 步，再计时 32 轮，每轮合计 2,048 步。每组 65,536 步，全批共 1,048,576 步，包含采样、仿真与 PPO 更新。</dd>
+<dt>运行设置</dt><dd>随机种子 42，小批量 256，每轮训练 10 遍，PyTorch 计算线程数为 1。单环境直接在主进程中仿真，4、8、16 个环境依次使用 4、8、8 个仿真子进程。各组均通过参数有限性及权重更新检查。</dd>
+<dt>读数说明</dt><dd>整机资源读数包括其他程序。显存峰值指整张显卡的采样峰值，张量峰值指 PyTorch 记录的 CUDA 分配峰值。破折号表示不适用。</dd>
+</dl></footer></main></body></html>
