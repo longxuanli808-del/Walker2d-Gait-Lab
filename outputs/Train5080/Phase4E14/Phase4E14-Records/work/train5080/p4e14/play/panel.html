@@ -1,0 +1,25 @@
+<article class="panel arm%ID%" aria-labelledby="name%ID%">
+  <div class="panelTitle">
+    <h2 id="name%ID%"><span class="key">%ARM%</span> <span>%TITLE% · <span id="stepCount%ID%">%INITIAL%M</span></span></h2>
+    <span class="episode" id="ep%ID%">Episode 1</span>
+  </div>
+  <div class="scene">
+    <canvas class="motion" id="scene%ID%" width="1000" height="600" aria-label="%ARM% side view. The skeleton on the right follows the avatar on the left."></canvas>
+    <div class="stamp" id="reset%ID%" hidden>Episode reset</div>
+  </div>
+  <div class="telemetry">
+    <dl>
+      <div><dt>Speed <span>m/s</span></dt><dd id="speed%ID%">—</dd></div>
+      <div><dt>Contact</dt><dd id="contact%ID%">—</dd></div>
+      <div><dt>Height <span>m</span></dt><dd id="height%ID%">—</dd></div>
+      <div><dt>Torso tilt</dt><dd id="tilt%ID%">—</dd></div>
+    </dl>
+    <div class="events">
+      <div class="sides"><span>L</span><span>R</span></div>
+      <div class="strips">
+        <canvas id="ribbon%ID%" width="1000" height="42" title="Select a frame on the foot-contact timeline" aria-label="%ARM% left and right foot contacts over eight seconds"></canvas>
+        <i class="cursor" id="cursor%ID%"></i>
+      </div>
+    </div>
+  </div>
+</article>

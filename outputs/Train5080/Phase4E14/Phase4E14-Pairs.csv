@@ -1,0 +1,8 @@
+split,total_steps_per_arm,training_seed,r0_walks,r1_walks,r1_strict,r0_eligible,both_walk,matched,r0_events,r1_events,r0_only,r1_only,delta_percentage_points,screen_pass,comparison,unmet,matched_starts,persistent_toe_pairs,persistent_toe_r0,persistent_toe_r1,persistent_toe_r0_only,persistent_toe_r1_only,fast_short_pairs,fast_short_r0,fast_short_r1,fast_short_r0_only,fast_short_r1_only,hard_landing_pairs,hard_landing_r0,hard_landing_r1,hard_landing_r0_only,hard_landing_r1_only
+Held-out,2000000,37401,19,0,0,True,0,0,,,,,,False,Unassessable,"R1 walks <16, R1 strict walks <16, matches <10",,0,,,,,0,,,,,0,,,,
+Held-out,10000000,37401,8,20,20,False,8,8,2,0,2,0,-9.260714285714286,False,Missed,"R0 walks <16, matches <10, R0 overall fault rate <30%, R0 paired fault rate <30%",550002 550004 550009 550010 550012 550013 550016 550018,8,8,0,8,0,8,0,0,0,0,8,0,0,0,0
+Development,2000000,37401,19,0,0,True,0,0,,,,,,False,Unassessable,"R1 walks <16, R1 strict walks <16, matches <10",,0,,,,,0,,,,,0,,,,
+Development,4000000,37401,20,0,0,True,0,0,,,,,,False,Unassessable,"R1 walks <16, R1 strict walks <16, matches <10",,0,,,,,0,,,,,0,,,,
+Development,6000000,37401,20,0,0,True,0,0,,,,,,False,Unassessable,"R1 walks <16, R1 strict walks <16, matches <10",,0,,,,,0,,,,,0,,,,
+Development,8000000,37401,16,20,20,False,16,16,0,0,0,0,-8.782142857142858,False,Missed,"R0 overall fault rate <30%, R0 paired fault rate <30%",462000 462001 462003 462004 462006 462007 462009 462010 462011 462012 462013 462014 462016 462017 462018 462019,16,16,0,16,0,16,0,0,0,0,16,0,0,0,0
+Development,10000000,37401,9,20,20,False,9,9,4,0,4,0,-9.980952380952381,False,Missed,"R0 walks <16, matches <10",462000 462004 462006 462007 462008 462010 462012 462015 462018,9,9,0,9,0,9,0,0,0,0,9,0,0,0,0

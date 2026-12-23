@@ -1,0 +1,74 @@
+{
+  "study": "p4e14",
+  "phase": "4 only",
+  "parent": "p4e06",
+  "seed": 37401,
+  "task": "Walker2d-v5",
+  "resume": 2000000,
+  "steps": 10000000,
+  "levels": [
+    2000000,
+    4000000,
+    6000000,
+    8000000,
+    10000000
+  ],
+  "dev": 462000,
+  "hold": 550000,
+  "preview": 406000,
+  "role": "Retrospective matched-budget control. Extend only the original R0 to 10M, keeping its original reward. Compare to archived 4E.13 R1. Single seed 37401. No selection or new optimization on evaluation starts.",
+  "source": "Restore R0 from 4E.06 flight0-37401 at 2M, identical to 4E.03 cadence1-37401. Keep policy, value, optimizer, counters and normalization. Fresh episodes and random streams at 2M as in R1.",
+  "design": "Use the exact 4E.13 20 development starts at each 2M boundary. Compare the original 2M and prespecified 10M endpoints on the same 20 held-out starts as 4E.13. These starts have already been inspected for R1. Do not select a preferred checkpoint. Unassessable walks stay in the denominator. Original models and scoring are frozen.",
+  "flight": "Use the original 4E.03 cadence1 code for flight0, including its base flight cost. R1 also penalizes loss of effective foot support by 0.50. Neither targets toe posture. Require the fault in R0 at equal budget before claiming a 10M repair. Report secondary toe, rapid step and gait outcomes separately.",
+  "gates": "Preserve eleven checks, full 8 seconds, score last 7. Each arm needs >=16/20 walks and R1 also needs >=16 strict. Match same starts when both walk within 0.20 m/s speed difference. Need >=10 matches, R0 target rate >=30%, R1 <=10%. No matches means unassessable. Do not count a non-walk as an absent fault.",
+  "thresholds": "The flight-specific screen uses the original 20% ceiling on unsupported time to permit detection above 10%. Strict walking uses 10%. The unchanged detector uses normal load, not inferred foot height. Inheriting protocol.py preserves the earlier scoring functions. The execution budget and case selection come from this study.",
+  "checkpoints": {
+    "flight0-37401": {
+      "steps": 2000000,
+      "model": "ea459d8c68b1c7add4f454c38b647a063ade02fd775ca472ad9e6136269fd306",
+      "norm": "058a715fd82c24db517a0e2dd1e34f86e16d998f6291fc2042e699639f3b64f4"
+    },
+    "flight1-37401": {
+      "steps": 2000000,
+      "model": "01b5abb8e29248f2af6ad5e3c70eeee9389eaab339bcbb161aaa154f926c02c4",
+      "norm": "26ba364f693ae5b662f604905a03251235b24941c8b2bf449f215cec4e478c1c"
+    }
+  },
+  "configs": {
+    "flight0-37401": "a60b6ac747bc980c1fa8a700f1f8bee39fe57fa2e7cd53a692e92550e9ba5b35",
+    "flight1-37401": "9b6a8395603998325711c7df7dde59b271502ea4ac369702b5c66dc50e25605f"
+  },
+  "requirements": "aebcef0ffd6b4f13b8290ac6483762e1bc6ab574c4bae8f006bf035e583894b2",
+  "reward_arm": "cadence1",
+  "reward_sha": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa",
+  "comparison": "p4e13/flight1-37401",
+  "comparison_scores": "d552f32765f9a595b8a0789477a1d05e4636d0d608ee57476003b5e4469bba0d",
+  "comparison_config": "a7a2465aa84d2888a4e78dd11fc24fa1eba695217adabe43cdfcdcca0561a498",
+  "comparison_models": [
+    {
+      "steps": 2000000,
+      "model": "01b5abb8e29248f2af6ad5e3c70eeee9389eaab339bcbb161aaa154f926c02c4",
+      "norm": "26ba364f693ae5b662f604905a03251235b24941c8b2bf449f215cec4e478c1c"
+    },
+    {
+      "steps": 4000000,
+      "model": "47bc71cd71615565ee7fdd699a846436a1c9a31e2a7a8711f02e48f0a9ffb056",
+      "norm": "aa183a54285aa105528fe4bff1f0ae069bd74fe83209e584677fc26bb307b905"
+    },
+    {
+      "steps": 6000000,
+      "model": "22096505209033fd40db3ff20a393c1cebb78c07ae89d25a8cb85c5cf25e0699",
+      "norm": "b77a447d25d216104bd8b8a053bf971734e73f6ef6674aeb099acd507d0fdb6d"
+    },
+    {
+      "steps": 8000000,
+      "model": "d17db0f41fabf168ad525392d4818fe52230b413422c6ea1930d4ce2a689fb01",
+      "norm": "ebb7140fee08e6620db0475b0f50443b1bc32fa1218fb43908799d8e7e9886c6"
+    },
+    {
+      "steps": 10000000,
+      "model": "cc4733292f19f3c0cdd86764ef2978079cfc40dc9a3c9d6a48832fc8b7c51680",
+      "norm": "d4c0eb03687abc6c33ee95d5cb2cbae28140b160b5fe921f58bc8e33529cd1da"
+    }
+  ]
+}
