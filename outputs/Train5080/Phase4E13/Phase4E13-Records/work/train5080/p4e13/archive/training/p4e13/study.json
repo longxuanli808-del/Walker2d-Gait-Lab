@@ -1,0 +1,42 @@
+{
+  "study": "p4e13",
+  "phase": "4 only",
+  "parent": "p4e06",
+  "seed": 37401,
+  "task": "Walker2d-v5",
+  "resume": 2000000,
+  "steps": 10000000,
+  "levels": [
+    2000000,
+    4000000,
+    6000000,
+    8000000,
+    10000000
+  ],
+  "dev": 462000,
+  "hold": 550000,
+  "preview": 406000,
+  "role": "One exploratory extension of the failed R1. Continue its unchanged PPO and reward to 10M total, not a new repair. R0 remains the 2M frozen reference. Unequal training budgets do not identify a reward effect. One training seed. No Phase 5.",
+  "source": "Both checkpoints are the archived Phase 4E.6 flight pair. R0 was selected retrospectively from 4E.3. Restore R1 policy, value, Adam, counters and normalizers. Reset episodes and randomness at continuation. No bitwise equivalence to uninterrupted training is asserted.",
+  "design": "Replay the original 20 development starts at both 2M snapshots and every R1 2M boundary. Only 10M is the extended endpoint. Use a fresh set of 20 starts for all three comparisons of fixed R0, R1 at 2M and R1 at 10M. Score complete trajectories only. Old failures remain in the results. Preview resets are independent.",
+  "flight": "Reclassify a frozen 4E.3 coverage policy, formerly a cadence repair, as an exploratory flight R0. Apply the 4D flight-specific 20% ceiling to both arms. A fault requires >10% time without support. Also report strict walking <=10% for every arm. R1 adds a 0.50 penalty when neither foot individually bears 5% body weight on the first substep. Independent scoring uses the original 500 Hz traces.",
+  "gates": "Preserve eleven checks, full 8 seconds, score last 7. Each arm needs >=16/20 walks and R1 also needs >=16 strict. Match same starts when both walk within 0.20 m/s speed difference. Need >=10 matches, R0 target rate >=30%, R1 <=10%. No matches means unassessable. Do not count a non-walk as an absent fault.",
+  "thresholds": "The flight-specific screen uses the original 20% ceiling on unsupported time to permit detection above 10%. Strict walking uses 10%. The unchanged detector uses normal load, not inferred foot height. Inheriting protocol.py preserves the earlier scoring functions. The execution budget and case selection come from this study.",
+  "checkpoints": {
+    "flight0-37401": {
+      "steps": 2000000,
+      "model": "ea459d8c68b1c7add4f454c38b647a063ade02fd775ca472ad9e6136269fd306",
+      "norm": "058a715fd82c24db517a0e2dd1e34f86e16d998f6291fc2042e699639f3b64f4"
+    },
+    "flight1-37401": {
+      "steps": 2000000,
+      "model": "01b5abb8e29248f2af6ad5e3c70eeee9389eaab339bcbb161aaa154f926c02c4",
+      "norm": "26ba364f693ae5b662f604905a03251235b24941c8b2bf449f215cec4e478c1c"
+    }
+  },
+  "configs": {
+    "flight0-37401": "a60b6ac747bc980c1fa8a700f1f8bee39fe57fa2e7cd53a692e92550e9ba5b35",
+    "flight1-37401": "9b6a8395603998325711c7df7dde59b271502ea4ac369702b5c66dc50e25605f"
+  },
+  "requirements": "aebcef0ffd6b4f13b8290ac6483762e1bc6ab574c4bae8f006bf035e583894b2"
+}

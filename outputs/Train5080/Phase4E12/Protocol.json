@@ -1,0 +1,29 @@
+{
+  "study": "p4e12",
+  "phase": "4 only",
+  "source": "p4e11/heel1-47401",
+  "checkpoint": {
+    "steps": 18000000,
+    "model": "9f41b3c8b4fc77b8af926776f3cb8a8534c865124c558e120ab92018624420f6",
+    "norm": "1a1cfb45315150e4bd0b19abb2f63b8d4b3fa7e2a4268af309027868bfa670ef"
+  },
+  "config_sha": "9846a3d1028b9360be0e2fef7908bfba450b010257700edc24cb0a779310d475",
+  "reward_sha": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+  "seed": 47401,
+  "design": "Phase 4 exploratory continuation. Start both arms at the identical prior V3 +18M snapshot, optimizer and normalization. New episodes and matched random streams. Same PPO settings and 47401 training seed as 4E.11. Add 8M transitions in each arm. Step counts relative to C at 8M. The H arm here applies H reward to V3 weights and is distinct from the previous H policy.",
+  "intervention": "H (heel0) uses original H. V4 (heel1) combines a startup term in the first 2 s and a loaded stance term derived from V3 with a flat foot and moderate knee bend. No changes to actions, observation, dynamics, initial states or gait detector. Differences are joint effects vs H, with no unchanged V3 training arm.",
+  "measurement": "Preserve all eleven gait checks and the rapid short step event above 5 steps/s AND median touchdown lead under 0.30 m. Observe last 7 s of complete 8 s trials. In each complete stance, use the rear capsule clearance at two consecutive 125 Hz samples each with at least 5% body weight on that foot. A lowering event requires both <=2 cm. Persistent toe support is flagged when >=80% of eligible stances on either side miss lowering (>=3 usable stances per leg). These exploratory simulation cutoffs describe foot pose and load, not heel pressure measurements. Record 1 cm and 3 cm sensitivity.",
+  "assessment": "Source development performance 13/20 walking, below 16. Keep all gates unchanged and explicitly use this for exploratory recovery only. Development starts 481000–481019 at +18M, 20M, 22M, 24M, 26M. Preview 483000. Fixed endpoint 26M plus shared 18M reference at fresh starts 540000–540019. All failures in walking denominator. No best checkpoint selection.",
+  "criteria": "For each source→arm pair require >=16 walks per fit, >=10 paired walks with speed gap <=0.20 m/s, >=30% source affected and <=10% arm affected on those pairs, and no new hard landings. Count previously absent rapid steps returning on matched walks separately, including the subset with toe correction. A failed walk is not a resolved event. Three-way comparisons require all three walks with speed range <=0.20 m/s. Report H and V4 to distinguish further training from reward adjustment. Scope remains exploratory.",
+  "steps": 26000000,
+  "lr": 7.5e-05,
+  "levels": [
+    20000000,
+    22000000,
+    24000000,
+    26000000
+  ],
+  "formula": "See gait_reward.py. V4 ramps loaded credit from tick 40 to 150 to deprioritize two-foot startup. Drop and tilt costs taper away at tick 250, with a bounded unsigned ankle separation bonus on ticks 13–149. Loaded reward in [0,6] combines near/held heel clearance, 2 cm event, torso ceiling, foot pitch and knee flexion near 0.16 rad. Progress and contact duration taper as in final V3. Stage_count and two_cm_count use 2 cm throughout. Training reads the last substep for load and stance geometry, then the post-step pose and velocity for startup costs.",
+  "prev_heel_sha": "465bdca271b87f69f0d93e11b02e3859b726428c0e91479c2d982d2175abdaf8",
+  "v4_sha": "63149b66cc31200bf601692af874a833b393036337129cba1d64562e0b9889f0"
+}
