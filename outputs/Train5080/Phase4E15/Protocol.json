@@ -1,0 +1,44 @@
+{
+  "study": "p4e15",
+  "phase": "4 only",
+  "parent": "p4e14",
+  "seed": 37401,
+  "task": "Walker2d-v5",
+  "resume": 6000000,
+  "steps": 10000000,
+  "levels": [
+    6000000,
+    6499200,
+    6998400,
+    7497600,
+    8000000,
+    8499200,
+    8998400,
+    9497600,
+    10000000
+  ],
+  "lr": 0.0001,
+  "original_lr": 0.0003,
+  "dev": 462000,
+  "hold": 550000,
+  "fresh": 560000,
+  "preview": 406000,
+  "role": "Plan A. An exploratory R0 stability screen. Restore the original 6M checkpoint and reduce the learning rate for 4M additional steps. Leave the reward and task unchanged.",
+  "design": "Retain the original rollout lengths of 50 (25 at each 2M boundary), 128 environments and 10 PPO epochs. Save at the closest full update to each 0.5M. Restart episodes and RNG streams from seed 37401. The 4E.14 comparison did not restart at 6M. Differences cannot be attributed solely to learning rate.",
+  "gates": "Evaluate all 20 development starts at every checkpoint. The primary 10M R0 screen uses the 20 previously observed matched-budget hold starts. At least 16/20 walks and at least 30% of those walks with more than 10% unsupported time. The flight-specific screen permits at most 20%. Strict walking permits at most 10%. All original gait checks apply. A failed walk does not count as a symptom-free walk.",
+  "decision": "Advance to a matched R1 pilot only if R0 meets both criteria on the primary screen at 10M. The additional 20 starts at 560000 are a secondary descriptive check only. Do not select earlier checkpoints. Heel posture and first-second foot separation are diagnostics only.",
+  "checkpoints": {
+    "flight0-37401": {
+      "steps": 6000000,
+      "model": "a7f6e8b6b7043986a3fcb3b21dcee9cacad6bc23b2688f63ea8edf68039b837c",
+      "norm": "045bc6df5dad7428430f535b2e995f873b3e75de3539374e3735b6f45dcdc1ec"
+    }
+  },
+  "configs": {
+    "flight0-37401": "f5314b55da4d411acd9be72b23da30541ab9070b67099ce78f03147bcfeb8f50"
+  },
+  "requirements": "aebcef0ffd6b4f13b8290ac6483762e1bc6ab574c4bae8f006bf035e583894b2",
+  "reward_arm": "cadence1",
+  "reward_sha": "7c0c2ac36ca4c52bde570bb06ba4c2f131b6f059e883d4669e267185bf1fa9fa",
+  "source_scores": "c1e962cf4a03d8b36aa7c0234f94ad26226f68525b9247a38673a6abdcd6dda4"
+}

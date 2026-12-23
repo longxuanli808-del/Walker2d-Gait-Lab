@@ -1,0 +1,1 @@
+{"steps":10000000,"group":"flight0","first_rollout":"26da0c6026634cd96096ca1badeef67562e54fe5fa2f0a3e92cd603bc2d2b348","metrics":{"action_check":true},"initial":"534c358c075bfa88c54c234f6b1d230204084e55beb1a1f78a6023e6f71e3573","updates":15650,"adam_steps":390650,"elapsed":941.6862685000087,"reloaded":true,"completed":"2026-12-16T08:03:22+00:00","episodes":7994}

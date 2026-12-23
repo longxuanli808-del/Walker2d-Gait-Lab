@@ -1,0 +1,134 @@
+[
+  {
+    "time": "2026-12-17T03:47:44+00:00",
+    "status": "running",
+    "pid": 34476,
+    "alive": true,
+    "manifest": "3bd4ae49e2f908d594d189e4d39bec8690a56fc7807f71962c55010e66af4ccd",
+    "start": "2026-12-17T03:46:13+00:00",
+    "age": 0.92,
+    "steps": 2035200,
+    "budget": 120000000,
+    "active": {
+      "910101-R0": {
+        "pid": 30596,
+        "steps": 678400,
+        "fps": 7768.9,
+        "status": "running",
+        "iterations": 106,
+        "reward": 3.6115967226028443,
+        "elapsed": 87.32,
+        "loss": 0.013719940558075905,
+        "kl": 0.012143658474087715,
+        "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+        "age": 1.51,
+        "live": true,
+        "checkpoints": []
+      },
+      "920101-T0": {
+        "pid": 17076,
+        "steps": 678400,
+        "fps": 7773.8,
+        "status": "running",
+        "iterations": 106,
+        "reward": 2.9890914249420164,
+        "elapsed": 87.27,
+        "loss": -0.006704362574964762,
+        "kl": 0.01158197969198227,
+        "initial": "e0c4cb6081654374e47b894825b14347b4084113d9fa86cc01e7f9b8371b6e0c",
+        "age": 1.56,
+        "live": true,
+        "checkpoints": [
+          0
+        ]
+      },
+      "930101-F0": {
+        "pid": 11300,
+        "steps": 678400,
+        "fps": 7767.8,
+        "status": "running",
+        "iterations": 106,
+        "reward": 2.6756167602539063,
+        "elapsed": 87.34,
+        "loss": -0.01885012350976467,
+        "kl": 0.011077307164669037,
+        "initial": "6cf4e7db91f134cc27c783549bed0ea34e107db43a871950adf49bd205b3b022",
+        "age": 1.49,
+        "live": true,
+        "checkpoints": [
+          0
+        ]
+      }
+    },
+    "ram": 16.2,
+    "done": [],
+    "failed": {},
+    "cases": {}
+  },
+  {
+    "time": "2026-12-17T03:47:54+00:00",
+    "status": "running",
+    "pid": 34476,
+    "alive": true,
+    "manifest": "3bd4ae49e2f908d594d189e4d39bec8690a56fc7807f71962c55010e66af4ccd",
+    "start": "2026-12-17T03:46:13+00:00",
+    "age": 0.85,
+    "steps": 2265600,
+    "budget": 120000000,
+    "active": {
+      "910101-R0": {
+        "pid": 30596,
+        "steps": 755200,
+        "fps": 7784.9,
+        "status": "running",
+        "iterations": 118,
+        "reward": 3.6149446821212767,
+        "elapsed": 97.01,
+        "loss": -0.000835770508274436,
+        "kl": 0.016257761046290398,
+        "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+        "age": 1.77,
+        "live": true,
+        "checkpoints": []
+      },
+      "920101-T0": {
+        "pid": 17076,
+        "steps": 755200,
+        "fps": 7799.9,
+        "status": "running",
+        "iterations": 118,
+        "reward": 2.8631365299224854,
+        "elapsed": 96.82,
+        "loss": -0.01164983306080103,
+        "kl": 0.011783664114773273,
+        "initial": "e0c4cb6081654374e47b894825b14347b4084113d9fa86cc01e7f9b8371b6e0c",
+        "age": 1.95,
+        "live": true,
+        "checkpoints": [
+          0
+        ]
+      },
+      "930101-F0": {
+        "pid": 11300,
+        "steps": 755200,
+        "fps": 7798.2,
+        "status": "running",
+        "iterations": 118,
+        "reward": 3.127322106361389,
+        "elapsed": 96.84,
+        "loss": -0.018727652728557587,
+        "kl": 0.01277333777397871,
+        "initial": "6cf4e7db91f134cc27c783549bed0ea34e107db43a871950adf49bd205b3b022",
+        "age": 1.93,
+        "live": true,
+        "checkpoints": [
+          0
+        ]
+      }
+    },
+    "ram": 16.2,
+    "done": [],
+    "failed": {},
+    "cases": {}
+  }
+]

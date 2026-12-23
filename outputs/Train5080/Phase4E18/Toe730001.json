@@ -1,0 +1,36 @@
+{
+  "seed": 730001,
+  "source_run": "p4e17",
+  "checkpoint": {
+    "steps": 8000000,
+    "model": "5faf5d25f903cf1567e684f75026ec33d754765f0782e064051fc4954cc83465",
+    "norm": "3e2360db0ba27361fad942422ae3956278ec74a98e7b0a698c73bbb82736c4b1",
+    "weights": "6ecf2ce9140dce99e427ecaea3baff6e6243181685ff3f73682414a8cd9166b2"
+  },
+  "exploratory": true,
+  "dev": {
+    "walking": 16,
+    "symptom_n": 16,
+    "eligible": true,
+    "unscored": 0,
+    "full": 17,
+    "rate": 1.0,
+    "unloaded": 0.04207142857142857,
+    "fast_short_n": 0,
+    "hard_landing_n": 0,
+    "trace_sha256": "8f77ad56ef9f13a33a388cc827e9136a67c849ef16174aeae4bd8b0abd95d6d0"
+  },
+  "endpoint": {
+    "walking": 17,
+    "symptom_n": 17,
+    "eligible": true,
+    "unscored": 0,
+    "full": 18,
+    "rate": 1.0,
+    "unloaded": 0.04532773109243698,
+    "fast_short_n": 0,
+    "hard_landing_n": 0,
+    "trace_sha256": "4a2988d7ce78464ac46d614610876bb056f386926e861fcbd3e9eecc7501aff3"
+  },
+  "both_panels": true
+}

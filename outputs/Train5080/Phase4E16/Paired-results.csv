@@ -1,0 +1,10 @@
+seed,case,control,repair,outcome,walks_control_of_20,walks_repair_of_20,strict_walks_repair_of_20,matched_walks,events_control_matched,events_repair_matched,unloaded_control_pct,unloaded_repair_pct,flight_drop_pp,flight_relative_drop_pct,toe_source_valid_of_20,toe_source_events_of_valid,unmet_checks
+610001,Rapid,B,C,missed,20,20,20,20,0,0,0.06,3.5,,,,,baseline_present | matched_baseline | cadence_drop | lead_gain
+610002,Rapid,B,C,missed,14,17,17,11,0,0,8.901299,4.732468,,,,,reference_walk | baseline_present | matched_baseline
+610003,Rapid,B,C,missed,19,0,0,0,,,,,,,,,repair_walk | strict_repair | enough_pairs | baseline_present | matched_baseline | matched_repair | no_new_impacts | cadence_drop | lead_gain
+610001,Toe,U,V4,ineligible,,,,,,,,,,,20,0,eligible_source
+610002,Toe,U,V4,missed,20,17,17,17,17,17,4.931092,4.801681,,,20,20,matched_repair | resolved_vs_source
+610003,Toe,U,V4,ineligible,,,,,,,,,,,0,,eligible_source
+610001,Flight,F0,F1,missed,19,0,0,0,,,,,,,,,repair_walk | strict_repair | enough_pairs | absolute_drop | relative_drop
+610002,Flight,F0,F1,passed,18,18,18,16,1,0,7.669643,0.578571,7.0910714285714285,92.456345,,,
+610003,Flight,F0,F1,missed,17,19,19,17,0,0,3.262185,0.008403,3.2537815126050424,99.742401,,,absolute_drop

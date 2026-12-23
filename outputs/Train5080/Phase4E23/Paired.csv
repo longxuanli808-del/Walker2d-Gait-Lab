@@ -1,0 +1,27 @@
+track,seed,steps,control_walks,repair_walks,matched,target,decision
+Rapid,910101,2000000,20,20,20,1->0 /20,no baseline
+Rapid,910101,4000000,18,20,18,0->0 /18,no baseline
+Rapid,911101,2000000,20,20,20,20->0 /20,missed
+Rapid,911101,4000000,19,20,19,0->0 /19,no baseline
+Rapid,912101,2000000,20,20,20,0->0 /20,no baseline
+Rapid,912101,4000000,20,20,20,0->0 /20,no baseline
+Toe,921101,2000000,16,20,16,16->0 /16,passed
+Toe,921101,4000000,20,20,20,20->0 /20,passed
+Toe,921101,6000000,19,19,18,18->0 /18,passed
+Toe,921101,8000000,20,20,20,20->0 /20,passed
+Toe,922101,2000000,20,0,0,-,gait failed
+Toe,922101,4000000,9,0,0,-,gait failed
+Toe,922101,6000000,15,0,0,-,gait failed
+Toe,922101,8000000,18,0,0,-,gait failed
+Flight,930101,2000000,13,20,13,0.0%->0.0%,gait failed
+Flight,930101,4000000,0,18,0,-,gait failed
+Flight,930101,6000000,8,20,8,0.2%->1.7%,gait failed
+Flight,930101,8000000,14,20,14,0.4%->1.0%,gait failed
+Flight,931101,2000000,14,20,14,4.1%->15.0%,gait failed
+Flight,931101,4000000,20,19,19,2.8%->12.7%,low baseline
+Flight,931101,6000000,19,17,16,5.7%->13.5%,missed
+Flight,931101,8000000,20,19,19,4.5%->13.1%,low baseline
+Flight,932101,2000000,20,19,19,10.7%->1.7%,passed
+Flight,932101,4000000,19,19,19,9.4%->1.1%,passed
+Flight,932101,6000000,19,20,19,9.0%->2.1%,passed
+Flight,932101,8000000,20,20,20,8.9%->2.1%,passed

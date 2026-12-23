@@ -1,0 +1,181 @@
+{
+  "queue": {
+    "start": "2026-12-17T00:46:34+00:00",
+    "status": "running",
+    "pid": 17056,
+    "parallelism": 3,
+    "planned_steps": 84000000,
+    "jobs": {
+      "710002-R3": {
+        "seed": 710002,
+        "stage": "R3",
+        "total": 4000000,
+        "status": "running",
+        "started": "2026-12-17T00:46:34+00:00",
+        "pid": 34408
+      },
+      "730001-T1": {
+        "seed": 730001,
+        "stage": "T1",
+        "total": 8000000,
+        "status": "running",
+        "started": "2026-12-17T00:46:34+00:00",
+        "pid": 29780
+      },
+      "830001-F0": {
+        "seed": 830001,
+        "stage": "F0",
+        "total": 8000000,
+        "status": "running",
+        "started": "2026-12-17T00:46:34+00:00",
+        "pid": 12724
+      },
+      "830001-F1": {
+        "seed": 830001,
+        "stage": "F1",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "820001-T0": {
+        "seed": 820001,
+        "stage": "T0",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "710003-R3": {
+        "seed": 710003,
+        "stage": "R3",
+        "total": 4000000,
+        "status": "waiting"
+      },
+      "830002-F0": {
+        "seed": 830002,
+        "stage": "F0",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "830002-F1": {
+        "seed": 830002,
+        "stage": "F1",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "710001-R3": {
+        "seed": 710001,
+        "stage": "R3",
+        "total": 4000000,
+        "status": "waiting"
+      },
+      "830003-F0": {
+        "seed": 830003,
+        "stage": "F0",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "830003-F1": {
+        "seed": 830003,
+        "stage": "F1",
+        "total": 8000000,
+        "status": "waiting"
+      },
+      "820001-T1": {
+        "seed": 820001,
+        "stage": "T1",
+        "total": 8000000,
+        "status": "waiting"
+      }
+    },
+    "cases": {},
+    "manifest": "fbb17ca4d6bc380de57184e96a98480f5bc051a1f25043bd6601642419557e34",
+    "controls": {
+      "710001-R0": {
+        "seed": 710001,
+        "stage": "R0",
+        "status": "done",
+        "origin": "p4e17/710001/R0",
+        "walking": 20,
+        "strict": 20,
+        "hits": 0,
+        "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+        "rollout": "c468e845eb5db0e5f73a9fb6161a57029a0c663f2b121c6f5d435650d23d27f6"
+      },
+      "710002-R0": {
+        "seed": 710002,
+        "stage": "R0",
+        "status": "done",
+        "origin": "p4e17/710002/R0",
+        "walking": 20,
+        "strict": 20,
+        "hits": 20,
+        "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+        "rollout": "9b7bc576d510950487634d4eb8fff6dc2858d251fc6e7964891e48ec8ed3c1cf"
+      },
+      "710003-R0": {
+        "seed": 710003,
+        "stage": "R0",
+        "status": "done",
+        "origin": "p4e17/710003/R0",
+        "walking": 20,
+        "strict": 20,
+        "hits": 20,
+        "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+        "rollout": "31970fdc0fc7483bb888070ef0dd899d43c8c6880107b7b9ed99f0dcdd674f73"
+      },
+      "730001-T0": {
+        "seed": 730001,
+        "stage": "T0",
+        "status": "done",
+        "origin": "p4e17/730001/F0",
+        "walking": 17,
+        "strict": 17,
+        "hits": 17,
+        "initial": "de9e342cc570ea516559b435922de2a39d3906df5ea2740d43fa471417961ea6",
+        "rollout": "38c0890baf90fc1e14f423ba2ff2555c0b6074a4bddae9e0e280be538ca7fb4e"
+      }
+    },
+    "source_walks": {
+      "Rapid": 20
+    },
+    "updated": "2026-12-17T00:46:52+00:00"
+  },
+  "checks": {
+    "R3": {
+      "seed": 710002,
+      "launcher": 34408,
+      "pid": 36192,
+      "step_samples": [
+        102400,
+        140800
+      ],
+      "fps": 7110.7,
+      "initial": "bc04b1b7ec01b2409505b209297e00e2d5fc052c67a72117c9ca9cfdf5067541",
+      "rollout": "9b7bc576d510950487634d4eb8fff6dc2858d251fc6e7964891e48ec8ed3c1cf"
+    },
+    "T1": {
+      "seed": 730001,
+      "launcher": 29780,
+      "pid": 28884,
+      "step_samples": [
+        102400,
+        140800
+      ],
+      "fps": 6848.0,
+      "initial": "de9e342cc570ea516559b435922de2a39d3906df5ea2740d43fa471417961ea6",
+      "rollout": "38c0890baf90fc1e14f423ba2ff2555c0b6074a4bddae9e0e280be538ca7fb4e"
+    },
+    "F0": {
+      "seed": 830001,
+      "launcher": 12724,
+      "pid": 35868,
+      "step_samples": [
+        102400,
+        140800
+      ],
+      "fps": 6956.2,
+      "initial": "648aadc04ff69f1a77509aeb23c0c67feaa0afd9222255fbef8f4d68efe55ef4",
+      "rollout": "11857d761505774c21bb83935d830d754675681ac81ad7d2507ce566077107b2"
+    }
+  },
+  "observed": "2026-12-17T08:46:58+08:00",
+  "ram_free": 16.242645263671875
+}

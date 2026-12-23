@@ -1,0 +1,13 @@
+seed,arm,trials,completed,basic_walks,target_eligible,failed_checks
+830001,reference,20,20,20,20,
+830001,fixed,20,0,0,0,
+830001,ramp,20,19,19,19,
+830002,reference,20,20,20,20,
+830002,fixed,20,18,18,18,
+830002,ramp,20,20,20,20,
+830003,reference,20,16,16,16,
+830003,fixed,20,0,0,0,
+830003,ramp,20,17,17,17,
+840001,toe_control,20,20,20,20,
+841001,toe_control,20,20,0,0,period_ok=11 | symmetry_ok=20
+842001,toe_control,20,20,20,20,

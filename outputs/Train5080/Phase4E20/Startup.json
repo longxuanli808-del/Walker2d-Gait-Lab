@@ -1,0 +1,79 @@
+{
+  "observed": "2026-12-17T02:31:46+00:00",
+  "start": "2026-12-17T02:30:48+00:00",
+  "host_time": "2026-12-17T10:31:46+08:00",
+  "status": "running",
+  "manifest": "0268198c7a294649c6be08d72adf04d8a24681b0ba989c8c0f0df10f69ae12ac",
+  "pid": 34152,
+  "actual": 1190400,
+  "free": 16.1,
+  "low": 15.9,
+  "rows": {
+    "830001": {
+      "pid": 2832,
+      "steps": 390400,
+      "status": "running",
+      "iterations": 61,
+      "initial": "648aadc04ff69f1a77509aeb23c0c67feaa0afd9222255fbef8f4d68efe55ef4",
+      "fps": 7201.2,
+      "elapsed": 54.21,
+      "common_rollout": "11857d761505774c21bb83935d830d754675681ac81ad7d2507ce566077107b2",
+      "restart_weights": null,
+      "walking": null,
+      "symptom_n": null,
+      "previous": 352000,
+      "snapshots": [
+        0
+      ],
+      "summary": null
+    },
+    "840001": {
+      "pid": 37512,
+      "steps": 409600,
+      "status": "running",
+      "iterations": 64,
+      "initial": "589d5d25f161c7ae3f1d6f9801eea19e68786cd277ebac8d91492f4ac4b9dfe3",
+      "fps": 7535.5,
+      "elapsed": 54.36,
+      "common_rollout": null,
+      "restart_weights": null,
+      "walking": null,
+      "symptom_n": null,
+      "previous": 371200,
+      "snapshots": [
+        0
+      ],
+      "summary": null
+    },
+    "830002": {
+      "pid": 36860,
+      "steps": 390400,
+      "status": "running",
+      "iterations": 61,
+      "initial": "2ca73a299984dd17922df77d7af6e086221e308b0aa7d1e692384e8159691688",
+      "fps": 7185.9,
+      "elapsed": 54.33,
+      "common_rollout": "e330776f597e18db0a363ee0b9b247f424c6be3a363730bd01fc6c5e2f080e20",
+      "restart_weights": null,
+      "walking": null,
+      "symptom_n": null,
+      "previous": 352000,
+      "snapshots": [
+        0
+      ],
+      "summary": null
+    },
+    "830003": {
+      "steps": 0,
+      "status": "waiting"
+    },
+    "841001": {
+      "steps": 0,
+      "status": "waiting"
+    },
+    "842001": {
+      "steps": 0,
+      "status": "waiting"
+    }
+  }
+}

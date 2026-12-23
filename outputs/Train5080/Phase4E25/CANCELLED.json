@@ -1,0 +1,15 @@
+{
+  "phase": "4E.25",
+  "status": "cancelled",
+  "reason": "Cancelled by the researcher before launch.",
+  "cancelled_utc": "2026-12-17T06:50:59+00:00",
+  "started": false,
+  "active_jobs": 0,
+  "pending_jobs": 0,
+  "resumable": false,
+  "training_steps": 0,
+  "planned_fits_cancelled": 18,
+  "planned_steps_cancelled": 144000000,
+  "prior_hold_sha256": "df3ddd71653e4ae1f7bd366f129be7225d01b4f138d645e13215a6bef8ac2395",
+  "screen_result_sha256": "565ff562bdb8e3b3447748761268b2c77af0b358b1d297c6171a8ee90b7494f9"
+}

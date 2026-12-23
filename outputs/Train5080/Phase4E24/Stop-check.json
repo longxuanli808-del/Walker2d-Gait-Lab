@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-17T06:37:03+00:00",
+  "screen": "done",
+  "fits_done": 16,
+  "active_pids": [],
+  "screen_finished_and_stopped": true,
+  "result_sha256": "565ff562bdb8e3b3447748761268b2c77af0b358b1d297c6171a8ee90b7494f9",
+  "phase25": "Held for review",
+  "phase25_started": false,
+  "phase25_steps": 0,
+  "marker": "HOLD-FOR-REVIEW.md",
+  "marker_sha256": "df3ddd71653e4ae1f7bd366f129be7225d01b4f138d645e13215a6bef8ac2395",
+  "manifest": "849072014888cef83acc88e8ba38ad0d654bfa15c5086a433d132879d46711e3",
+  "log_tail": "s\n2026-12-17T06:36:20+00:00 2431101-F0-F2 low baseline 4.4%->0.0%\n2026-12-17T06:36:20+00:00 Completed 24 {'Rapid': 0, 'Toe': 0, 'Flight': 0} {'Rapid': 'R0', 'Toe': 'T2', 'Flight': 'F2', 'rapid_ranks': {'R0': [1, 2, 20, 39, 1], 'RB': [0, 0, 0, 5, 0]}, 'flight_ranks': {'F1': [0, 0, 0, 1], 'F2': [0, 1, 4.368253968253969, 0]}}\nTraceback (most recent call last):\n  File \".\\training\\p4e24\\manage.py\", line 205, in <module>\n    stage(25,first['selection'])\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \".\\training\\p4e24\\manage.py\", line 137, in stage\n    assert not any(d.iterdir()) and not any(c.iterdir())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}
