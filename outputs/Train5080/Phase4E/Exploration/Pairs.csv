@@ -1,0 +1,17 @@
+series,case,stage,seed,steps_per_arm,use
+Phase4,lean,pilot,4101,2000000,Exploratory only
+Phase4,flight,pilot,4102,2000000,Exploratory only
+Phase4,load,pilot,4103,2000000,Exploratory only
+Phase4,lean,validation,5101,10000000,Exploratory only
+Phase4,flight,validation,5102,10000000,Exploratory only
+Phase4,load,validation,5103,10000000,Exploratory only
+Phase4,lean,validation,6101,10000000,Exploratory only
+Phase4,flight,validation,6102,10000000,Exploratory only
+Phase4,load,validation,6103,10000000,Exploratory only
+Phase4B,cadence,pilot,7101,2000000,Exploratory only
+Phase4B,impact,pilot,7102,2000000,Exploratory only
+Phase4B,cadence,validation,8101,10000000,Exploratory only
+Phase4C,cadence,pilot,7201,2000000,Exploratory only
+Phase4D,cadence,pilot,7301,2000000,Exploratory only
+Phase4D,impact,pilot,7302,2000000,Exploratory only
+Phase4D,flight,pilot,7303,2000000,Exploratory only

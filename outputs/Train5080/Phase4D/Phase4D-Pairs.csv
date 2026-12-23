@@ -1,0 +1,4 @@
+pair,case,stage,seed,training_steps,walks_R0,walks_R1,matched,R0_events,R1_events,passed,missed
+1,cadence,pilot,7301,2000000,0,0,0,,,False,"R0_walk, R1_walk, matched, observed, resolved"
+2,impact,pilot,7302,2000000,18,0,0,,,False,"R1_walk, matched, observed, resolved"
+3,flight,pilot,7303,2000000,0,0,0,,,False,"R0_walk, R1_walk, matched, observed, resolved"

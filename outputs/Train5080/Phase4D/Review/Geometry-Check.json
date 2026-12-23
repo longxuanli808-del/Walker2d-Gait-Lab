@@ -1,0 +1,39 @@
+{
+  "scope": "Foot geometry only. This check cannot validate walking thresholds. These are existing trials.",
+  "method": "Compare calculated foot centers relative to the hip and lower capsule edges to MuJoCo forward positions for every recorded pose in each listed set.",
+  "script_sha256": "718a222b9bfb23e8140decefe60af31fc8d644c3d059e32873c048fdeb473c58",
+  "rows": [
+    {
+      "fit": "s101-B-10M",
+      "starts": 20,
+      "poses": 20020,
+      "source_sha256": "9b813574ce75214c1b47523193d1b3fe773e4c33f33963ac403d26e9815564aa",
+      "max_foot_x_error_m": 4.6074255521944e-15,
+      "max_floor_height_error_m": 7.494005416219807e-16
+    },
+    {
+      "fit": "s6103-load1-10M",
+      "starts": 20,
+      "poses": 20020,
+      "source_sha256": "9eaf8f79a32b3a64c557c71f7ec2ca36ae1ede1d2d5a9c9a488dca1c5c38dba2",
+      "max_foot_x_error_m": 4.6629367034256575e-15,
+      "max_floor_height_error_m": 7.494005416219807e-16
+    },
+    {
+      "fit": "s7302-impact0-2M",
+      "starts": 20,
+      "poses": 20020,
+      "source_sha256": "6632bd5744d57f964184389a5faa7db318aca6ba1e815f4b723ce60c4a7db2a4",
+      "max_foot_x_error_m": 4.6629367034256575e-15,
+      "max_floor_height_error_m": 7.216449660063518e-16
+    },
+    {
+      "fit": "s7302-impact1-2M",
+      "starts": 20,
+      "poses": 20020,
+      "source_sha256": "759bb74be63b569464fe5085255546a9ba50b23436dcf0aaed7a476c69e61edc",
+      "max_foot_x_error_m": 4.274358644806853e-15,
+      "max_floor_height_error_m": 7.771561172376096e-16
+    }
+  ]
+}

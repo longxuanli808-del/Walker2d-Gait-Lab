@@ -1,0 +1,5 @@
+pair,case,stage,seed,training_steps,arm,device,elapsed_s,iterations,min_available_gib,peak_rss_gib
+1,cadence,pilot,17401,2000000,R0,cpu,207.53976499999408,313,12.93,1.101
+1,cadence,pilot,17401,2000000,R1,cpu,207.98727179999696,313,12.82,1.101
+2,cadence,extension,18401,4000000,R0,cpu,410.3802127999952,626,13.24,1.111
+2,cadence,extension,18401,4000000,R1,cpu,411.24489220000396,626,13.25,1.111

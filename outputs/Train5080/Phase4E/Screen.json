@@ -1,0 +1,15 @@
+{
+  "run": "p4e01",
+  "study": {
+    "cadence": "NOT QUALIFIED"
+  },
+  "source_lock_sha256": "5ac4c9fc56b903b511c7611748729c0fa800ace612181a4c7d435ff24e4f143c",
+  "results_sha256": "11bc852c3009ff2070e0f046c179a513b20cbc660d2e8005f2f9761e36176197",
+  "eligible_for_motion_review": false,
+  "skipped": {
+    "3": "Development pair did not pass. No confirmation.",
+    "4": "Development pair did not pass. No confirmation."
+  },
+  "promotion": false,
+  "other_cases": false
+}
