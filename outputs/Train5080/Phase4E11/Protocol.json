@@ -1,0 +1,29 @@
+{
+  "study": "p4e11",
+  "phase": "4 only",
+  "source": "p4e10/heel1-47401",
+  "checkpoint": {
+    "steps": 10000000,
+    "model": "b7ab77e515f57644b0256288ad5bf0c87ddd51b54d0c9c5346624a2ef8a44a24",
+    "norm": "f51bb2a71e31424fb3f4c9bfbd0429379c98b220dfbdb9b628b78489861ee31c"
+  },
+  "config_sha": "1ccede3b4e322246678d283676e9ce7e1478ed1fc31d57f99405d2f20da4b048",
+  "reward_sha": "be9a8bc80a3a4a4a1076257b1950bd1ce84828b1b8670e259add21de62311702",
+  "seed": 47401,
+  "design": "Phase 4 only. Branch twice from the same H +10M policy (relative to C at 8M), Adam state and observation and return statistics. Add 8M steps per arm. Fresh episode and RNG streams with the same seed 47401. CPU PPO, 128 environments, 50-step rollouts (25 at each 2M boundary), batch 256, 10 epochs, Adam at 0.000075. Only the loaded heel reward differs. This tests refinement of H with one training seed.",
+  "intervention": "heel0 retains the exact H reward. heel1 replaces only its loaded foot term with V3. Four fixed 2M blocks use heel targets 11, 8, 5, 2 cm and torso root ceilings 1.275, 1.245, 1.215, 1.185 m. No action overrides, model edits, physics changes or altered gait tests. Read the final substep pose and force at the same instant. The full V3 package is the intervention. Components are not identified separately.",
+  "measurement": "Preserve all eleven gait checks and the rapid short step event above 5 steps/s AND median touchdown lead under 0.30 m. Observe last 7 s of complete 8 s trials. In each complete stance, use the rear capsule clearance at two consecutive 125 Hz samples each with at least 5% body weight on that foot. A lowering event requires both <=2 cm. Persistent toe support is flagged when >=80% of eligible stances on either side miss lowering (>=3 usable stances per leg). These exploratory simulation cutoffs describe foot pose and load, not heel pressure measurements. Record 1 cm and 3 cm sensitivity.",
+  "assessment": "Development starts 481000–481019 at shared +10M and at +12M, +14M, +16M, +18M per arm. Verify source >=16 walks and >=30% persistent toe before training. Preview 483000. Primary comparison at +18M on 20 fresh matched held-out starts 530000–530019 for H at +10M, H and V3 at +18M. No early checkpoint selection. Terminations and non-walks excluded from symptom rates and counted as walking failures.",
+  "criteria": "For each source→arm pair require >=16 walks per fit, >=10 paired walks with speed gap <=0.20 m/s, >=30% source affected and <=10% arm affected on those pairs, and no new hard landings. Count previously absent rapid steps returning on matched walks separately, including the subset with toe correction. A failed walk is not a resolved event. Three-way comparisons require all three walks with speed range <=0.20 m/s. Report U and H to distinguish further training from reward adjustment. Scope remains exploratory.",
+  "steps": 18000000,
+  "lr": 7.5e-05,
+  "levels": [
+    12000000,
+    14000000,
+    16000000,
+    18000000
+  ],
+  "formula": "For foot load >=0.05 BW let h=rear clearance (m), z=torso root height, m=max(h,current preceding height on same loaded foot). E(x,t,w)=exp(-max(0,x-t)/w). V3 = 1.2 clip01((.17-h)/.15) + 1.3 E(h,heel_target,.036) + 1.2 E(z,root_ceiling,.045) + 1.3 E(m,heel_target,.018) + I(m<=.02). Both terms using m are zero on the first loaded sample. Multiply by clip01(smoothed velocity/1.3) and clip01((44-loaded_ticks)/16), average over loaded feet or zero if none. Range [0,6]. H retains the 4E.10 formula and its original age taper. Per-environment curriculum clock persists across resets.",
+  "prev_heel_sha": "91d95b5c2c83c0ca77e806ed0540f09b90d1ffefeab89ba5bbe9b7949ed6f9ee",
+  "v3_sha": "465bdca271b87f69f0d93e11b02e3859b726428c0e91479c2d982d2175abdaf8"
+}
